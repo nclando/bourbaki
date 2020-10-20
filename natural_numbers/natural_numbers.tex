@@ -2,7 +2,7 @@
 \sbasic
 
 \sinput{../sets/macros.tex}
-\sinput{../cartesian_product/macros.tex}
+\sinput{../ordered_pairs/macros.tex}
 \sinput{../relations/macros.tex}
 
 \input{../natural_numbers/macros.tex}
@@ -13,7 +13,7 @@
 
 \ssection{Why}
 
-We want to count.
+We want to count, forever.
 
 \ssection{Definition}
 
@@ -69,10 +69,5 @@ As an exercise in the notation assumed so far, we can write Peano's axioms: $N$ 
   \item There does not exist $n \in N$ such that $s(n) = 1$.
   \item If $T \subset N$, $1 \in T$, and $s(n) \in T$ for all $n \in T$, then $T = N$.
 \end{enumerate}
-
-\ssection{Order}
-
-Let $\preceq$ be a relation on $N$ where $a \preceq b$, $a, b \in N$ if we can obtain $b$ by applying the successor function to $a$ finitely many times.
-It happens that $\preceq$ is a total order, so $(N, \preceq)$ is a lattice.
 
 \strats
