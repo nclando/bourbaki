@@ -3,7 +3,6 @@ digraph G {
   "Integer Numbers" -> "Solving Equations"
   "Metric Convergence" -> "Metrics"
   "Metric Convergence" -> "Real Convergence"
-  "Metric Convergence" -> "Sequences"
   "Metrics" -> "Real Numbers"
   "Metrics" -> "Length Common Notions"
   "Natural Numbers" -> "Functions"
