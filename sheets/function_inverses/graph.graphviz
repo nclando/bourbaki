@@ -5,9 +5,14 @@ digraph G {
   
   "Function Inverses" [ href="https://bourbakiproject.com/sheets/function_inverses.html"; color = red ]
   "Function Inverses" -> "Function Composition"
+  "Function Inverses" -> "Injective Functions"
+  "Function Inverses" -> "Surjective Functions"
   
   "Functions" [ href="https://bourbakiproject.com/sheets/functions.html"; color = red ]
   "Functions" -> "Relations"
+  
+  "Injective Functions" [ href="https://bourbakiproject.com/sheets/injective_functions.html"; color = red ]
+  "Injective Functions" -> "Functions"
   
   "Sets" [ href="https://bourbakiproject.com/sheets/sets.html"; color = red ]
   
@@ -19,5 +24,8 @@ digraph G {
   
   "Sets" [ href="https://bourbakiproject.com/sheets/sets.html"; color = red ]
   "Sets" -> "Objects"
+  
+  "Surjective Functions" [ href="https://bourbakiproject.com/sheets/surjective_functions.html"; color = red ]
+  "Surjective Functions" -> "Functions"
   
 }
