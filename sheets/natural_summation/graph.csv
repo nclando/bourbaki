@@ -1,14 +1,22 @@
 name,need
 Natural Summation,Arithmetic
-Natural Summation,Direct Products
+Natural Summation,Family Operations
 Arithmetic,Natural Numbers
 Arithmetic,Operations
-Direct Products,Natural Numbers
-Direct Products,Subsets
+Family Operations,Algebras
+Family Operations,Families
 Natural Numbers,Functions
 Operations,Functions
-Subsets,Sets
+Algebras,Operations
+Families,Functions
+Families,Set Specification
+Families,Subsets
 Functions,Relations
-Sets,Objects
+Set Specification,Set Equality
+Subsets,Sets
 Relations,Ordered Pairs
+Set Equality,Identity
+Set Equality,Sets
+Sets,Objects
 Ordered Pairs,Sets
+Identity,Objects
