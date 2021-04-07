@@ -9,7 +9,7 @@ digraph G {
   "Arithmetic" -> "Operations"
   
   "Equations" [ href="https://bourbakiproject.com/sheets/equations.html"; color = white ]
-  "Equations" -> "Objects"
+  "Equations" -> "Identity"
   
   "Fields" [ href="https://bourbakiproject.com/sheets/fields.html"; color = white ]
   "Fields" -> "Groups"
@@ -20,6 +20,9 @@ digraph G {
   "Groups" [ href="https://bourbakiproject.com/sheets/groups.html"; color = white ]
   "Groups" -> "Algebras"
   "Groups" -> "Integer Numbers"
+  
+  "Identity" [ href="https://bourbakiproject.com/sheets/identity.html"; color = white ]
+  "Identity" -> "Objects"
   
   "Identity Matrices" [ href="https://bourbakiproject.com/sheets/identity_matrices.html"; color = white ]
   "Identity Matrices" -> "Matrices"
@@ -43,6 +46,7 @@ digraph G {
   
   "Positive Definite Matrices" [ href="https://bourbakiproject.com/sheets/positive_definite_matrices.html"; color = white ]
   "Positive Definite Matrices" -> "Quadratic Forms"
+  "Positive Definite Matrices" -> "Real Matrices"
   "Positive Definite Matrices" -> "Symmetric Matrices"
   
   "Quadratic Forms" [ href="https://bourbakiproject.com/sheets/quadratic_forms.html"; color = white ]
@@ -52,6 +56,10 @@ digraph G {
   
   "Rational Numbers" [ href="https://bourbakiproject.com/sheets/rational_numbers.html"; color = white ]
   "Rational Numbers" -> "Integer Numbers"
+  
+  "Real Matrices" [ href="https://bourbakiproject.com/sheets/real_matrices.html"; color = white ]
+  "Real Matrices" -> "Matrices"
+  "Real Matrices" -> "Real Numbers"
   
   "Real Numbers" [ href="https://bourbakiproject.com/sheets/real_numbers.html"; color = white ]
   "Real Numbers" -> "Rational Numbers"
