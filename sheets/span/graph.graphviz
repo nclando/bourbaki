@@ -34,12 +34,6 @@ digraph G {
   "Integer Numbers" [ href="https://bourbakiproject.com/sheets/integer_numbers.html"; color = white ]
   "Integer Numbers" -> "Equation Solutions"
   
-  "Linear Combinations" [ href="https://bourbakiproject.com/sheets/linear_combinations.html"; color = white ]
-  "Linear Combinations" -> "Vectors"
-  
-  "Linear Independence" [ href="https://bourbakiproject.com/sheets/linear_independence.html"; color = white ]
-  "Linear Independence" -> "Linear Combinations"
-  
   "Natural Numbers" [ href="https://bourbakiproject.com/sheets/natural_numbers.html"; color = white ]
   "Natural Numbers" -> "Empty Set"
   "Natural Numbers" -> "Set Intersections"
@@ -81,7 +75,10 @@ digraph G {
   "Sets" -> "Objects"
   
   "Span" [ href="https://bourbakiproject.com/sheets/span.html"; color = white ]
-  "Span" -> "Linear Independence"
+  "Span" -> "Subspaces"
+  
+  "Subspaces" [ href="https://bourbakiproject.com/sheets/subspaces.html"; color = white ]
+  "Subspaces" -> "Vectors"
   
   "Unordered Pairs" [ href="https://bourbakiproject.com/sheets/unordered_pairs.html"; color = white ]
   "Unordered Pairs" -> "Set Specification"

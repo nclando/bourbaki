@@ -1,7 +1,6 @@
 name,need
-Span,Linear Independence
-Linear Independence,Linear Combinations
-Linear Combinations,Vectors
+Span,Subspaces
+Subspaces,Vectors
 Vectors,Fields
 Fields,Groups
 Groups,Algebras
