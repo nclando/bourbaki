@@ -1,7 +1,7 @@
 name,need
 Projector Matrices,Matrix Squares
-Matrix Squares,Matrix Matrix Products
-Matrix Matrix Products,Matrices
+Matrix Squares,Matrix-Matrix Products
+Matrix-Matrix Products,Matrices
 Matrices,Vectors
 Vectors,Fields
 Vectors,N-Dimensional Space
