@@ -1,0 +1,52 @@
+# generated automatically by bbk_sheet
+
+.PHONY: make o spell s clean remake
+
+make:
+	make graph.pdf
+	make logical_statements.pdf
+
+logical_statements.tex: sheet.tex
+	bbk_sheet -mode c -in sheet.tex > logical_statements.tex
+
+logical_statements.pdf: ../../*.tex ../../trademark.pdf *.tex logical_statements.tex
+	# pdflatex --file-line-error -interaction=nonstopmode logical_statements.tex
+	../../latexrun logical_statements.tex
+	make terms
+
+graph.csv: sheet.tex
+	bbk_sheet -mode g -in sheet.tex > graph.csv
+
+graph.graphviz: graph.csv
+	bbk_graph --csv graph.csv --tmpl ../../graph/graph.tmpl > graph.graphviz
+
+graph.pdf: graph.graphviz
+	dot graph.graphviz -o graph.pdf -T pdf
+
+open: logical_statements.pdf
+	open logical_statements.pdf
+
+o:
+	make open
+
+terms: logical_statements.tex
+	bbk_sheet -mode ts logical_statements.tex
+
+spell:
+	aspell -c sheet.tex
+
+s:
+	make spell
+
+reset:
+	rm -f graph.pdf
+	rm -f graph.csv
+	rm -f graph.graphviz
+
+clean:
+	make reset
+
+remake:
+	rm -f logical_statements.*
+	make reset
+	bbk_sheet -mode mk > Makefile

@@ -4,14 +4,14 @@
 
 make:
 	make graph.pdf
-	make identity.pdf
+	make identities.pdf
 
-identity.tex: sheet.tex
-	bbk_sheet -mode c -in sheet.tex > identity.tex
+identities.tex: sheet.tex
+	bbk_sheet -mode c -in sheet.tex > identities.tex
 
-identity.pdf: ../../*.tex ../../trademark.pdf *.tex identity.tex
-	# pdflatex --file-line-error -interaction=nonstopmode identity.tex
-	../../latexrun identity.tex
+identities.pdf: ../../*.tex ../../trademark.pdf *.tex identities.tex
+	# pdflatex --file-line-error -interaction=nonstopmode identities.tex
+	../../latexrun identities.tex
 	make terms
 
 graph.csv: sheet.tex
@@ -23,14 +23,14 @@ graph.graphviz: graph.csv
 graph.pdf: graph.graphviz
 	dot graph.graphviz -o graph.pdf -T pdf
 
-open: identity.pdf
-	open identity.pdf
+open: identities.pdf
+	open identities.pdf
 
 o:
 	make open
 
-terms: identity.tex
-	bbk_sheet -mode ts identity.tex
+terms: identities.tex
+	bbk_sheet -mode ts identities.tex
 
 spell:
 	aspell -c sheet.tex
@@ -47,6 +47,6 @@ clean:
 	make reset
 
 remake:
-	rm -f identity.*
+	rm -f identities.*
 	make reset
 	bbk_sheet -mode mk > Makefile
