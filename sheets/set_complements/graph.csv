@@ -1,5 +1,8 @@
 name,need
-Set Complements,Set Specification
+Set Complements,Empty Set
+Set Complements,Set Differences
+Empty Set,Set Specification
+Set Differences,Set Specification
 Set Specification,Set Inclusion
 Set Inclusion,Definitions
 Set Inclusion,Standardized Accounts

@@ -9,7 +9,7 @@ make:
 set_complements.tex: sheet.tex
 	bbk_sheet -mode c -in sheet.tex > set_complements.tex
 
-set_complements.pdf: ../../*.tex ../../trademark.pdf *.tex set_complements.tex
+set_complements.pdf: ../../*.tex ../../trademark.pdf *.tex set_complements.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode set_complements.tex
 	../../latexrun set_complements.tex
 	make terms
