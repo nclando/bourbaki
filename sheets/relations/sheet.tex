@@ -40,7 +40,6 @@ Both the domain and range of $\emptyset$ are $\emptyset$.
 For another simple relation, consider the product of any two sets $X$ and $Y$.
 In $X \times Y$, all objects are related.
 The domain is $X$ and the range is $Y$.
-$\dom R = \ran R = X$.
 
 For a more interesting example, consider the set
 \[
@@ -48,6 +47,7 @@ For a more interesting example, consider the set
 \]
 This relation is the relation of equality (see \sheetref{identities}{Identities}) between two objects.
 Here $x\,R\,y \iff x = y$.
+$\dom R = \ran R = X$.
 Another similar example is if we consider the set $X$ and $\powerset{X}$, and the relation
 \[
   R := \Set{(x, y) \in X \times \powerset{X}}{x \in y}.
@@ -77,9 +77,9 @@ Often relations are defined over a single set, and there are a few useful proper
 
 A relation is \t{reflexive} if every element is related to itself.
 A relation is \t{symmetric} if two objects are related regardless of their order.
-A relation is \t{antisymmetric}{antisymmetric} if two different objects are related only in one order, and never both.
+% A relation is \t{antisymmetric}{antisymmetric} if two different objects are related only in one order, and never both.
 A relation is \t{transitive} if a first element is related to a second element and the second element is related to the third element, then the first and third element are related.
-Equality is reflixive, symmetric and transitive whereas belonging is neither.
+Equality is reflexive, symmetric and transitive whereas belonging is neither.
 Exercise: what is inclusion?
 
 
