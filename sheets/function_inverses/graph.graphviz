@@ -23,17 +23,12 @@ digraph G {
   
   "Function Inverses" [ href="https://bourbakiproject.com/sheets/function_inverses.html"; color = white ]
   "Function Inverses" -> "Function Composites"
-  "Function Inverses" -> "Injective Functions"
-  "Function Inverses" -> "Surjective Functions"
   
   "Functions" [ href="https://bourbakiproject.com/sheets/functions.html"; color = white ]
   "Functions" -> "Relations"
   
   "Identities" [ href="https://bourbakiproject.com/sheets/identities.html"; color = white ]
   "Identities" -> "Names"
-  
-  "Injective Functions" [ href="https://bourbakiproject.com/sheets/injective_functions.html"; color = white ]
-  "Injective Functions" -> "Functions"
   
   "Names" [ href="https://bourbakiproject.com/sheets/names.html"; color = white ]
   
@@ -44,10 +39,10 @@ digraph G {
   "Names" -> "Letters"
   "Names" -> "Objects"
   
-  "Names" [ href="https://bourbakiproject.com/sheets/names.html"; color = white ]
+  "Definitions" [ href="https://bourbakiproject.com/sheets/definitions.html"; color = white ]
   
   "Ordered Pairs" [ href="https://bourbakiproject.com/sheets/ordered_pairs.html"; color = white ]
-  "Ordered Pairs" -> "Unordered Triples"
+  "Ordered Pairs" -> "Unordered Pairs"
   
   "Pair Unions" [ href="https://bourbakiproject.com/sheets/pair_unions.html"; color = white ]
   "Pair Unions" -> "Set Unions"
@@ -81,9 +76,6 @@ digraph G {
   "Statements" [ href="https://bourbakiproject.com/sheets/statements.html"; color = white ]
   "Statements" -> "Identities"
   "Statements" -> "Sets"
-  
-  "Surjective Functions" [ href="https://bourbakiproject.com/sheets/surjective_functions.html"; color = white ]
-  "Surjective Functions" -> "Functions"
   
   "Unordered Pairs" [ href="https://bourbakiproject.com/sheets/unordered_pairs.html"; color = white ]
   "Unordered Pairs" -> "Set Specification"
