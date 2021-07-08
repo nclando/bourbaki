@@ -8,11 +8,11 @@ Unordered Triples,Pair Unions
 Cartesian Products,Ordered Pairs
 Cartesian Products,Set Powers
 Pair Unions,Set Unions
-Ordered Pairs,Unordered Triples
+Ordered Pairs,Unordered Pairs
 Set Unions,Empty Set
 Set Unions,Unordered Pairs
-Empty Set,Set Specification
 Unordered Pairs,Set Specification
+Empty Set,Set Specification
 Set Specification,Set Inclusion
 Set Inclusion,Definitions
 Set Inclusion,Standardized Accounts
