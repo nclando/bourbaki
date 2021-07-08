@@ -42,7 +42,6 @@ digraph G {
   
   "Inverses Unions Intersections and Complements" [ href="https://bourbakiproject.com/sheets/inverses_unions_intersections_and_complements.html"; color = white ]
   "Inverses Unions Intersections and Complements" -> "Family Unions and Intersections"
-  "Inverses Unions Intersections and Complements" -> "Set Complements"
   
   "Names" [ href="https://bourbakiproject.com/sheets/names.html"; color = white ]
   
@@ -53,7 +52,7 @@ digraph G {
   "Names" -> "Letters"
   "Names" -> "Objects"
   
-  "Names" [ href="https://bourbakiproject.com/sheets/names.html"; color = white ]
+  "Definitions" [ href="https://bourbakiproject.com/sheets/definitions.html"; color = white ]
   
   "Ordered Pairs" [ href="https://bourbakiproject.com/sheets/ordered_pairs.html"; color = white ]
   "Ordered Pairs" -> "Unordered Pairs"
