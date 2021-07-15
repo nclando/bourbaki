@@ -3,14 +3,19 @@ Metrics,Distance
 Metrics,Real Numbers
 Distance,Length Common Notions
 Real Numbers,Rational Numbers
+Length Common Notions,Real Line
 Rational Numbers,Integer Arithmetic
 Rational Numbers,Integer Numbers
+Real Line,Geometry
+Real Line,Real Order
 Integer Arithmetic,Integer Products
 Integer Arithmetic,Integer Sums
 Integer Arithmetic,Natural Additive Identity
 Integer Arithmetic,Natural Multiplicative Identity
 Integer Numbers,Equivalence Relations
 Integer Numbers,Natural Numbers
+Geometry,Sets
+Real Order,Real Numbers
 Integer Products,Integer Numbers
 Integer Products,Natural Products
 Integer Sums,Integer Numbers
@@ -24,6 +29,7 @@ Equivalence Relations,Relations
 Natural Numbers,Intersection of Empty Set
 Natural Numbers,Set Differences
 Natural Numbers,Successor Sets
+Sets,Names
 Natural Products,Natural Sums
 Natural Sums,Recursion Theorem
 Arithmetic,Natural Exponents
@@ -36,6 +42,8 @@ Intersection of Empty Set,Pair Unions
 Intersection of Empty Set,Set Intersections
 Set Differences,Set Specification
 Successor Sets,Pair Unions
+Names,Letters
+Names,Objects
 Recursion Theorem,Peano Axioms
 Natural Exponents,Natural Products
 Operations,Functions
@@ -67,6 +75,3 @@ Logical Statements,Statements
 Statements,Identities
 Statements,Sets
 Identities,Names
-Sets,Names
-Names,Letters
-Names,Objects
