@@ -58,7 +58,6 @@ digraph G {
   
   "Intervals" [ href="https://bourbakiproject.com/sheets/intervals.html"; color = white ]
   "Intervals" -> "Real Line"
-  "Intervals" -> "Real Order"
   
   "Names" [ href="https://bourbakiproject.com/sheets/names.html"; color = white ]
   
