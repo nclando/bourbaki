@@ -236,9 +236,9 @@ digraph G {
   "Normal Densities" -> "Probability Densities"
   "Normal Densities" -> "Real Square Roots"
   
-  "Normal Processes" [ href="https://bourbakiproject.com/sheets/normal_processes.html"; color = white ]
-  "Normal Processes" -> "Multivariate Normals"
-  "Normal Processes" -> "Random Variables"
+  "Normal Random Functions" [ href="https://bourbakiproject.com/sheets/normal_random_functions.html"; color = white ]
+  "Normal Random Functions" -> "Multivariate Normals"
+  "Normal Random Functions" -> "Random Functions"
   
   "Names" [ href="https://bourbakiproject.com/sheets/names.html"; color = white ]
   
@@ -303,10 +303,18 @@ digraph G {
   "Quantified Statements" [ href="https://bourbakiproject.com/sheets/quantified_statements.html"; color = white ]
   "Quantified Statements" -> "Logical Statements"
   
+  "Random Functions" [ href="https://bourbakiproject.com/sheets/random_functions.html"; color = white ]
+  "Random Functions" -> "Random Vectors"
+  
   "Random Variables" [ href="https://bourbakiproject.com/sheets/random_variables.html"; color = white ]
   "Random Variables" -> "Measurable Functions"
   "Random Variables" -> "Probability Measures"
   "Random Variables" -> "Topological Sigma Algebra"
+  
+  "Random Vectors" [ href="https://bourbakiproject.com/sheets/random_vectors.html"; color = white ]
+  "Random Vectors" -> "Matrices"
+  "Random Vectors" -> "N-Dimensional Space"
+  "Random Vectors" -> "Random Variables"
   
   "Rational Numbers" [ href="https://bourbakiproject.com/sheets/rational_numbers.html"; color = white ]
   "Rational Numbers" -> "Integer Arithmetic"

@@ -4,14 +4,14 @@
 
 make:
 	make graph.pdf
-	make normal_processes.pdf
+	make arrays.pdf
 
-normal_processes.tex: sheet.tex
-	bbk_sheet -mode c -in sheet.tex > normal_processes.tex
+arrays.tex: sheet.tex
+	bbk_sheet -mode c -in sheet.tex > arrays.tex
 
-normal_processes.pdf: ../../*.tex ../../trademark.pdf *.tex normal_processes.tex graph.pdf
-	# pdflatex --file-line-error -interaction=nonstopmode normal_processes.tex
-	../../latexrun normal_processes.tex
+arrays.pdf: ../../*.tex ../../trademark.pdf *.tex arrays.tex graph.pdf
+	# pdflatex --file-line-error -interaction=nonstopmode arrays.tex
+	../../latexrun arrays.tex
 	make terms
 
 graph.csv: sheet.tex
@@ -23,14 +23,14 @@ graph.graphviz: graph.csv
 graph.pdf: graph.graphviz
 	dot graph.graphviz -o graph.pdf -T pdf
 
-open: normal_processes.pdf
-	open normal_processes.pdf
+open: arrays.pdf
+	open arrays.pdf
 
 o:
 	make open
 
-terms: normal_processes.tex
-	bbk_sheet -mode ts normal_processes.tex
+terms: arrays.tex
+	bbk_sheet -mode ts arrays.tex
 
 spell:
 	aspell -c sheet.tex
@@ -47,6 +47,6 @@ clean:
 	make reset
 
 remake:
-	rm -f normal_processes.*
+	rm -f arrays.*
 	make reset
 	bbk_sheet -mode mk > Makefile

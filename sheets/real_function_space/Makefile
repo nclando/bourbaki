@@ -4,14 +4,14 @@
 
 make:
 	make graph.pdf
-	make supervised_learning.pdf
+	make real_function_space.pdf
 
-supervised_learning.tex: sheet.tex
-	bbk_sheet -mode c -in sheet.tex > supervised_learning.tex
+real_function_space.tex: sheet.tex
+	bbk_sheet -mode c -in sheet.tex > real_function_space.tex
 
-supervised_learning.pdf: ../../*.tex ../../trademark.pdf *.tex supervised_learning.tex graph.pdf
-	# pdflatex --file-line-error -interaction=nonstopmode supervised_learning.tex
-	../../latexrun supervised_learning.tex
+real_function_space.pdf: ../../*.tex ../../trademark.pdf *.tex real_function_space.tex graph.pdf
+	# pdflatex --file-line-error -interaction=nonstopmode real_function_space.tex
+	../../latexrun real_function_space.tex
 	make terms
 
 graph.csv: sheet.tex
@@ -23,14 +23,14 @@ graph.graphviz: graph.csv
 graph.pdf: graph.graphviz
 	dot graph.graphviz -o graph.pdf -T pdf
 
-open: supervised_learning.pdf
-	open supervised_learning.pdf
+open: real_function_space.pdf
+	open real_function_space.pdf
 
 o:
 	make open
 
-terms: supervised_learning.tex
-	bbk_sheet -mode ts supervised_learning.tex
+terms: real_function_space.tex
+	bbk_sheet -mode ts real_function_space.tex
 
 spell:
 	aspell -c sheet.tex
@@ -47,6 +47,6 @@ clean:
 	make reset
 
 remake:
-	rm -f supervised_learning.*
+	rm -f real_function_space.*
 	make reset
 	bbk_sheet -mode mk > Makefile
