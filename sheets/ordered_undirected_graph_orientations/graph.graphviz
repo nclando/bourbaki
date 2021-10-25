@@ -14,6 +14,9 @@ digraph G {
   "Direct Products" [ href="https://bourbakiproject.com/sheets/direct_products.html"; color = white ]
   "Direct Products" -> "Families"
   
+  "Directed Acyclic Graphs" [ href="https://bourbakiproject.com/sheets/directed_acyclic_graphs.html"; color = white ]
+  "Directed Acyclic Graphs" -> "Directed Paths"
+  
   "Directed Graphs" [ href="https://bourbakiproject.com/sheets/directed_graphs.html"; color = white ]
   "Directed Graphs" -> "Undirected Graphs"
   
@@ -94,7 +97,7 @@ digraph G {
   "Ordered Pairs" -> "Unordered Pairs"
   
   "Ordered Undirected Graph Orientations" [ href="https://bourbakiproject.com/sheets/ordered_undirected_graph_orientations.html"; color = white ]
-  "Ordered Undirected Graph Orientations" -> "Directed Paths"
+  "Ordered Undirected Graph Orientations" -> "Directed Acyclic Graphs"
   "Ordered Undirected Graph Orientations" -> "Ordered Undirected Graphs"
   
   "Ordered Undirected Graphs" [ href="https://bourbakiproject.com/sheets/ordered_undirected_graphs.html"; color = white ]
