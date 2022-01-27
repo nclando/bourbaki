@@ -4,14 +4,14 @@
 
 make:
 	make graph.pdf
-	make entropy.pdf
+	make discrete_entropy.pdf
 
-entropy.tex: sheet.tex
-	bbk_sheet -mode c -in sheet.tex > entropy.tex
+discrete_entropy.tex: sheet.tex
+	bbk_sheet -mode c -in sheet.tex > discrete_entropy.tex
 
-entropy.pdf: ../../*.tex ../../trademark.pdf *.tex entropy.tex graph.pdf
-	# pdflatex --file-line-error -interaction=nonstopmode entropy.tex
-	../../latexrun entropy.tex
+discrete_entropy.pdf: ../../*.tex ../../trademark.pdf *.tex discrete_entropy.tex graph.pdf
+	# pdflatex --file-line-error -interaction=nonstopmode discrete_entropy.tex
+	../../latexrun discrete_entropy.tex
 	make terms
 
 graph.csv: sheet.tex
@@ -23,14 +23,14 @@ graph.graphviz: graph.csv
 graph.pdf: graph.graphviz
 	dot graph.graphviz -o graph.pdf -T pdf
 
-open: entropy.pdf
-	open entropy.pdf
+open: discrete_entropy.pdf
+	open discrete_entropy.pdf
 
 o:
 	make open
 
-terms: entropy.tex
-	bbk_sheet -mode ts entropy.tex
+terms: discrete_entropy.tex
+	bbk_sheet -mode ts discrete_entropy.tex
 
 spell:
 	aspell -c sheet.tex
@@ -47,6 +47,6 @@ clean:
 	make reset
 
 remake:
-	rm -f entropy.*
+	rm -f discrete_entropy.*
 	make reset
 	bbk_sheet -mode mk > Makefile

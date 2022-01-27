@@ -1,6 +1,6 @@
 name,need
-Entropy,Logarithm
-Entropy,Probability Distributions
+Discrete Entropy,Logarithm
+Discrete Entropy,Probability Distributions
 Logarithm,Real Numbers
 Probability Distributions,Intervals
 Probability Distributions,Real Summation
