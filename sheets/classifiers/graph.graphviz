@@ -5,6 +5,7 @@ digraph G {
   "Accounts" -> "Deductions"
   
   "Classifiers" [ href="https://bourbakiproject.com/sheets/classifiers.html"; color = white ]
+  "Classifiers" -> "Factorials"
   "Classifiers" -> "Inductors"
   
   "Datasets" [ href="https://bourbakiproject.com/sheets/datasets.html"; color = white ]
@@ -27,6 +28,11 @@ digraph G {
   "Equivalent Sets" -> "Equivalence Relations"
   "Equivalent Sets" -> "Function Inverses"
   "Equivalent Sets" -> "Natural Order"
+  
+  "Factorials" [ href="https://bourbakiproject.com/sheets/factorials.html"; color = white ]
+  "Factorials" -> "Natural Products"
+  "Factorials" -> "Recursion Theorem"
+  "Factorials" -> "Sequences"
   
   "Families" [ href="https://bourbakiproject.com/sheets/families.html"; color = white ]
   "Families" -> "Functions"
@@ -86,6 +92,12 @@ digraph G {
   "Natural Order" [ href="https://bourbakiproject.com/sheets/natural_order.html"; color = white ]
   "Natural Order" -> "Peano Axioms"
   
+  "Natural Products" [ href="https://bourbakiproject.com/sheets/natural_products.html"; color = white ]
+  "Natural Products" -> "Natural Sums"
+  
+  "Natural Sums" [ href="https://bourbakiproject.com/sheets/natural_sums.html"; color = white ]
+  "Natural Sums" -> "Recursion Theorem"
+  
   "Names" [ href="https://bourbakiproject.com/sheets/names.html"; color = white ]
   
   "Ordered Pairs" [ href="https://bourbakiproject.com/sheets/ordered_pairs.html"; color = white ]
@@ -106,6 +118,9 @@ digraph G {
   
   "Quantified Statements" [ href="https://bourbakiproject.com/sheets/quantified_statements.html"; color = white ]
   "Quantified Statements" -> "Logical Statements"
+  
+  "Recursion Theorem" [ href="https://bourbakiproject.com/sheets/recursion_theorem.html"; color = white ]
+  "Recursion Theorem" -> "Peano Axioms"
   
   "Relations" [ href="https://bourbakiproject.com/sheets/relations.html"; color = white ]
   "Relations" -> "Set Products"

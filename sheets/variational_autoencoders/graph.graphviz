@@ -187,7 +187,6 @@ digraph G {
   "Joint Distributions" -> "Sequences"
   
   "Latent Generation Pairs" [ href="https://bourbakiproject.com/sheets/latent_generation_pairs.html"; color = white ]
-  "Latent Generation Pairs" -> "Neural Networks"
   "Latent Generation Pairs" -> "Parameterized Distribution Graphs"
   
   "Names" [ href="https://bourbakiproject.com/sheets/names.html"; color = white ]
@@ -308,9 +307,6 @@ digraph G {
   "Plane Distance" -> "Interval Length"
   "Plane Distance" -> "Real Plane"
   
-  "Probabilistic Models" [ href="https://bourbakiproject.com/sheets/probabilistic_models.html"; color = white ]
-  "Probabilistic Models" -> "Probability Measures"
-  
   "Probability Densities" [ href="https://bourbakiproject.com/sheets/probability_densities.html"; color = white ]
   "Probability Densities" -> "Probability Distributions"
   "Probability Densities" -> "Real Integrals"
@@ -319,10 +315,6 @@ digraph G {
   "Probability Distributions" -> "Intervals"
   "Probability Distributions" -> "Real Summation"
   "Probability Distributions" -> "Uncertain Outcomes"
-  
-  "Probability Measures" [ href="https://bourbakiproject.com/sheets/probability_measures.html"; color = white ]
-  "Probability Measures" -> "Event Probabilities"
-  "Probability Measures" -> "Measures"
   
   "Quantified Statements" [ href="https://bourbakiproject.com/sheets/quantified_statements.html"; color = white ]
   "Quantified Statements" -> "Logical Statements"
@@ -505,8 +497,6 @@ digraph G {
   "Variational Autoencoders" [ href="https://bourbakiproject.com/sheets/variational_autoencoders.html"; color = white ]
   "Variational Autoencoders" -> "Autoencoders"
   "Variational Autoencoders" -> "Neural Distribution Families"
-  "Variational Autoencoders" -> "Parameterized Distribution Graphs"
-  "Variational Autoencoders" -> "Probabilistic Models"
   
   "Vectors" [ href="https://bourbakiproject.com/sheets/vectors.html"; color = white ]
   "Vectors" -> "Fields"
