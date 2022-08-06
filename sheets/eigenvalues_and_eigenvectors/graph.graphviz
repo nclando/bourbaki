@@ -32,6 +32,7 @@ digraph G {
   
   "Eigenvalues and Eigenvectors" [ href="https://bourbakiproject.com/sheets/eigenvalues_and_eigenvectors.html"; color = white ]
   "Eigenvalues and Eigenvectors" -> "Matrix Determinants"
+  "Eigenvalues and Eigenvectors" -> "Monic Polynomials"
   "Eigenvalues and Eigenvectors" -> "Norms"
   "Eigenvalues and Eigenvectors" -> "Real Matrices"
   "Eigenvalues and Eigenvectors" -> "Real Vectors"
@@ -163,6 +164,9 @@ digraph G {
   "Matrix Determinants" -> "Permutations"
   "Matrix Determinants" -> "Real Matrices"
   
+  "Monic Polynomials" [ href="https://bourbakiproject.com/sheets/monic_polynomials.html"; color = white ]
+  "Monic Polynomials" -> "Polynomials"
+  
   "N-Dimensional Space" [ href="https://bourbakiproject.com/sheets/n-dimensional_space.html"; color = white ]
   "N-Dimensional Space" -> "Distance"
   
@@ -247,6 +251,7 @@ digraph G {
   "Plane Distance" -> "Real Plane"
   
   "Plane Norm" [ href="https://bourbakiproject.com/sheets/plane_norm.html"; color = white ]
+  "Plane Norm" -> "Absolute Value"
   "Plane Norm" -> "Plane Distance"
   "Plane Norm" -> "Plane Vectors"
   
@@ -255,6 +260,10 @@ digraph G {
   
   "Plane Vectors" [ href="https://bourbakiproject.com/sheets/plane_vectors.html"; color = white ]
   "Plane Vectors" -> "Real Plane"
+  
+  "Polynomials" [ href="https://bourbakiproject.com/sheets/polynomials.html"; color = white ]
+  "Polynomials" -> "Lists"
+  "Polynomials" -> "Rings"
   
   "Quantified Statements" [ href="https://bourbakiproject.com/sheets/quantified_statements.html"; color = white ]
   "Quantified Statements" -> "Logical Statements"
@@ -393,7 +402,6 @@ digraph G {
   
   "Vectors" [ href="https://bourbakiproject.com/sheets/vectors.html"; color = white ]
   "Vectors" -> "Fields"
-  "Vectors" -> "N-Dimensional Space"
   "Vectors" -> "Real Vectors"
   
 }
