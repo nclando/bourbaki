@@ -6,6 +6,9 @@ make:
 	make graph.pdf
 	make polynomials.pdf
 
+sheet.tex: sheet.lit
+	lit -in sheet.lit -out sheet.tex
+
 polynomials.tex: sheet.tex
 	bbk_sheet -mode c -in sheet.tex > polynomials.tex
 
