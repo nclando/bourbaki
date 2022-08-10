@@ -1,11 +1,14 @@
 name,need
 Quadratic Forms,Identity Matrices
 Quadratic Forms,Matrix Trace
+Quadratic Forms,Multivariate Polynomials
 Quadratic Forms,Real Vectors
 Identity Matrices,Matrices
 Matrix Trace,Matrix Transpose
 Matrix Trace,Real Matrices
 Matrix Trace,Real Matrix-Matrix Products
+Multivariate Polynomials,Multivariate Functions
+Multivariate Polynomials,Real Polynomials
 Real Vectors,N-Dimensional Space
 Real Vectors,Plane Vector Sums and Differences
 Real Vectors,Space Vectors
@@ -16,6 +19,8 @@ Matrix Transpose,Vectors as Matrices
 Real Matrices,Linear Equations
 Real Matrices,Real Vectors
 Real Matrix-Matrix Products,Real Matrix-Vector Products
+Multivariate Functions,N-Dimensional Space
+Real Polynomials,Real Arithmetic
 N-Dimensional Space,Distance
 Plane Vector Sums and Differences,Plane Vectors
 Space Vectors,Plane Vectors
@@ -30,6 +35,7 @@ Linear Equations,Linear Functions
 Linear Equations,Natural Equations
 Real Matrix-Vector Products,Real Linear Combinations
 Real Matrix-Vector Products,Vectors as Matrices
+Real Arithmetic,Real Multiplicative Inverses
 Distance,Space Distance
 Plane Vectors,Real Plane
 Fields,Rational Numbers
@@ -47,6 +53,8 @@ Natural Equations,Equations
 Natural Equations,Natural Order
 Natural Equations,Natural Sums
 Real Linear Combinations,Real Vectors
+Real Multiplicative Inverses,Rational Multiplicative Inverses
+Real Multiplicative Inverses,Real Products
 Space Distance,Plane Distance
 Space Distance,Real Space
 Real Plane,Geometry
@@ -68,6 +76,12 @@ Real Summation,Real Numbers
 Equations,Functions
 Natural Order,Peano Axioms
 Natural Sums,Recursion Theorem
+Rational Multiplicative Inverses,Integer Arithmetic
+Rational Multiplicative Inverses,Inverse Elements
+Rational Multiplicative Inverses,Rational Products
+Real Products,Rational Arithmetic
+Real Products,Real Additive Inverses
+Real Products,Real Order
 Plane Distance,Interval Length
 Plane Distance,Real Plane
 Real Space,Geometry
@@ -97,6 +111,14 @@ Real Numbers,Rational Numbers
 Functions,Relations
 Peano Axioms,Natural Induction
 Recursion Theorem,Peano Axioms
+Inverse Elements,Element Functions
+Inverse Elements,Function Inverses
+Rational Products,Integer Products
+Rational Products,Rational Numbers
+Rational Arithmetic,Integer Arithmetic
+Rational Arithmetic,Rational Products
+Rational Arithmetic,Rational Sums
+Real Additive Inverses,Real Sums
 Sets,Names
 Comparisons,Converse Relations
 Comparisons,Orders
@@ -124,6 +146,11 @@ Family Operations,Families
 Family Operations,Operations
 Relations,Set Products
 Natural Induction,Natural Numbers
+Element Functions,Operations
+Function Inverses,Function Composites
+Function Inverses,Function Images
+Rational Sums,Rational Numbers
+Real Sums,Real Numbers
 Names,Letters
 Names,Objects
 Converse Relations,Relations
@@ -138,7 +165,6 @@ Natural Products,Natural Sums
 Arithmetic,Natural Powers
 Arithmetic,Operations
 Identity Elements,Operations
-Real Arithmetic,Real Multiplicative Inverses
 Square Numbers,Natural Products
 Square Numbers,Squares
 Real Line,Integral Line
@@ -161,11 +187,11 @@ Set Products,Set Powers
 Natural Numbers,Intersection of Empty Set
 Natural Numbers,Set Differences
 Natural Numbers,Successor Sets
+Function Composites,Functions
+Function Images,Functions
 Equivalence Relations,Partitions
 Equivalence Relations,Relations
 Natural Powers,Natural Products
-Real Multiplicative Inverses,Rational Multiplicative Inverses
-Real Multiplicative Inverses,Real Products
 Squares,Geometry
 Integral Line,Geometry
 Integral Line,Integer Arithmetic
@@ -175,8 +201,6 @@ Set Complements,Set Differences
 Set Specification,Set Equality
 Set Unions,Empty Set
 Set Unions,Unordered Pairs
-Function Inverses,Function Composites
-Function Inverses,Function Images
 Set Symmetric Differences,Set Complements
 Set Symmetric Differences,Set Unions
 Ordered Pairs,Unordered Pairs
@@ -185,30 +209,11 @@ Set Differences,Set Specification
 Successor Sets,Pair Unions
 Partitions,Set Intersections
 Partitions,Set Unions
-Rational Multiplicative Inverses,Integer Arithmetic
-Rational Multiplicative Inverses,Inverse Elements
-Rational Multiplicative Inverses,Rational Products
-Real Products,Rational Arithmetic
-Real Products,Real Additive Inverses
-Real Products,Real Order
 Empty Set,Set Specification
 Set Equality,Set Inclusion
 Unordered Pairs,Set Specification
-Function Composites,Functions
-Function Images,Functions
 Unordered Triples,Pair Unions
-Inverse Elements,Element Functions
-Inverse Elements,Function Inverses
-Rational Products,Integer Products
-Rational Products,Rational Numbers
-Rational Arithmetic,Integer Arithmetic
-Rational Arithmetic,Rational Products
-Rational Arithmetic,Rational Sums
-Real Additive Inverses,Real Sums
 Set Inclusion,Standardized Accounts
-Element Functions,Operations
-Rational Sums,Rational Numbers
-Real Sums,Real Numbers
 Standardized Accounts,Accounts
 Accounts,Deductions
 Deductions,Quantified Statements
