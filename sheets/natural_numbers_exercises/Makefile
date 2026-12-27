@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 natural_numbers_exercises.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > natural_numbers_exercises.tex
 
-natural_numbers_exercises.pdf: ../../*.tex ../../trademark.pdf *.tex natural_numbers_exercises.tex graph.pdf
+natural_numbers_exercises.pdf: ../../*.tex ../../trademark.pdf natural_numbers_exercises.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode natural_numbers_exercises.tex
 	../../latexrun natural_numbers_exercises.tex
 	make terms

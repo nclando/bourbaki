@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 metric_space_examples.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > metric_space_examples.tex
 
-metric_space_examples.pdf: ../../*.tex ../../trademark.pdf *.tex metric_space_examples.tex graph.pdf
+metric_space_examples.pdf: ../../*.tex ../../trademark.pdf metric_space_examples.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode metric_space_examples.tex
 	../../latexrun metric_space_examples.tex
 	make terms

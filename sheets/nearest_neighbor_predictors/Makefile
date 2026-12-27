@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 nearest_neighbor_predictors.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > nearest_neighbor_predictors.tex
 
-nearest_neighbor_predictors.pdf: ../../*.tex ../../trademark.pdf *.tex nearest_neighbor_predictors.tex graph.pdf
+nearest_neighbor_predictors.pdf: ../../*.tex ../../trademark.pdf nearest_neighbor_predictors.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode nearest_neighbor_predictors.tex
 	../../latexrun nearest_neighbor_predictors.tex
 	make terms

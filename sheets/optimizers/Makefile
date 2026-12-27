@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 optimizers.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > optimizers.tex
 
-optimizers.pdf: ../../*.tex ../../trademark.pdf *.tex optimizers.tex graph.pdf
+optimizers.pdf: ../../*.tex ../../trademark.pdf optimizers.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode optimizers.tex
 	../../latexrun optimizers.tex
 	make terms

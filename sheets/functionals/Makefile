@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 functionals.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > functionals.tex
 
-functionals.pdf: ../../*.tex ../../trademark.pdf *.tex functionals.tex graph.pdf
+functionals.pdf: ../../*.tex ../../trademark.pdf functionals.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode functionals.tex
 	../../latexrun functionals.tex
 	make terms

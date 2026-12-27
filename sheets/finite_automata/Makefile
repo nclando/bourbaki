@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 finite_automata.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > finite_automata.tex
 
-finite_automata.pdf: ../../*.tex ../../trademark.pdf *.tex finite_automata.tex graph.pdf
+finite_automata.pdf: ../../*.tex ../../trademark.pdf finite_automata.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode finite_automata.tex
 	../../latexrun finite_automata.tex
 	make terms

@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 linear_transformation_products.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > linear_transformation_products.tex
 
-linear_transformation_products.pdf: ../../*.tex ../../trademark.pdf *.tex linear_transformation_products.tex graph.pdf
+linear_transformation_products.pdf: ../../*.tex ../../trademark.pdf linear_transformation_products.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode linear_transformation_products.tex
 	../../latexrun linear_transformation_products.tex
 	make terms

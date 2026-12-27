@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 characterizations_of_convex_functions.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > characterizations_of_convex_functions.tex
 
-characterizations_of_convex_functions.pdf: ../../*.tex ../../trademark.pdf *.tex characterizations_of_convex_functions.tex graph.pdf
+characterizations_of_convex_functions.pdf: ../../*.tex ../../trademark.pdf characterizations_of_convex_functions.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode characterizations_of_convex_functions.tex
 	../../latexrun characterizations_of_convex_functions.tex
 	make terms

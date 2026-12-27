@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 real_affine_sets.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > real_affine_sets.tex
 
-real_affine_sets.pdf: ../../*.tex ../../trademark.pdf *.tex real_affine_sets.tex graph.pdf
+real_affine_sets.pdf: ../../*.tex ../../trademark.pdf real_affine_sets.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode real_affine_sets.tex
 	../../latexrun real_affine_sets.tex
 	make terms

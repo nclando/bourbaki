@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 real_sums.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > real_sums.tex
 
-real_sums.pdf: ../../*.tex ../../trademark.pdf *.tex real_sums.tex graph.pdf
+real_sums.pdf: ../../*.tex ../../trademark.pdf real_sums.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode real_sums.tex
 	../../latexrun real_sums.tex
 	make terms

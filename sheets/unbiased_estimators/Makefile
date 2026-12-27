@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 unbiased_estimators.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > unbiased_estimators.tex
 
-unbiased_estimators.pdf: ../../*.tex ../../trademark.pdf *.tex unbiased_estimators.tex graph.pdf
+unbiased_estimators.pdf: ../../*.tex ../../trademark.pdf unbiased_estimators.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode unbiased_estimators.tex
 	../../latexrun unbiased_estimators.tex
 	make terms

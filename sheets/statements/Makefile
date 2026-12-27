@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 statements.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > statements.tex
 
-statements.pdf: ../../*.tex ../../trademark.pdf *.tex statements.tex graph.pdf
+statements.pdf: ../../*.tex ../../trademark.pdf statements.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode statements.tex
 	../../latexrun statements.tex
 	make terms

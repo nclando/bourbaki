@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 regular_languages.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > regular_languages.tex
 
-regular_languages.pdf: ../../*.tex ../../trademark.pdf *.tex regular_languages.tex graph.pdf
+regular_languages.pdf: ../../*.tex ../../trademark.pdf regular_languages.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode regular_languages.tex
 	../../latexrun regular_languages.tex
 	make terms

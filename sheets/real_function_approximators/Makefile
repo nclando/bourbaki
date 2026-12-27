@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 real_function_approximators.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > real_function_approximators.tex
 
-real_function_approximators.pdf: ../../*.tex ../../trademark.pdf *.tex real_function_approximators.tex graph.pdf
+real_function_approximators.pdf: ../../*.tex ../../trademark.pdf real_function_approximators.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode real_function_approximators.tex
 	../../latexrun real_function_approximators.tex
 	make terms

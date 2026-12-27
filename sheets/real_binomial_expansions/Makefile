@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 real_binomial_expansions.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > real_binomial_expansions.tex
 
-real_binomial_expansions.pdf: ../../*.tex ../../trademark.pdf *.tex real_binomial_expansions.tex graph.pdf
+real_binomial_expansions.pdf: ../../*.tex ../../trademark.pdf real_binomial_expansions.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode real_binomial_expansions.tex
 	../../latexrun real_binomial_expansions.tex
 	make terms

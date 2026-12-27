@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 space_vectors.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > space_vectors.tex
 
-space_vectors.pdf: ../../*.tex ../../trademark.pdf *.tex space_vectors.tex graph.pdf
+space_vectors.pdf: ../../*.tex ../../trademark.pdf space_vectors.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode space_vectors.tex
 	../../latexrun space_vectors.tex
 	make terms

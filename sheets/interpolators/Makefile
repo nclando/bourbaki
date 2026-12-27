@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 interpolators.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > interpolators.tex
 
-interpolators.pdf: ../../*.tex ../../trademark.pdf *.tex interpolators.tex graph.pdf
+interpolators.pdf: ../../*.tex ../../trademark.pdf interpolators.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode interpolators.tex
 	../../latexrun interpolators.tex
 	make terms

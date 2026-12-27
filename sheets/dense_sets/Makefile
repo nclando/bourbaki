@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 dense_sets.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > dense_sets.tex
 
-dense_sets.pdf: ../../*.tex ../../trademark.pdf *.tex dense_sets.tex graph.pdf
+dense_sets.pdf: ../../*.tex ../../trademark.pdf dense_sets.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode dense_sets.tex
 	../../latexrun dense_sets.tex
 	make terms

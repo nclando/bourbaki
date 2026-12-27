@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 multivariate_vector_linear_functions.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > multivariate_vector_linear_functions.tex
 
-multivariate_vector_linear_functions.pdf: ../../*.tex ../../trademark.pdf *.tex multivariate_vector_linear_functions.tex graph.pdf
+multivariate_vector_linear_functions.pdf: ../../*.tex ../../trademark.pdf multivariate_vector_linear_functions.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode multivariate_vector_linear_functions.tex
 	../../latexrun multivariate_vector_linear_functions.tex
 	make terms

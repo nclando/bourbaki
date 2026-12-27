@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 n-dimensional_line_segments.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > n-dimensional_line_segments.tex
 
-n-dimensional_line_segments.pdf: ../../*.tex ../../trademark.pdf *.tex n-dimensional_line_segments.tex graph.pdf
+n-dimensional_line_segments.pdf: ../../*.tex ../../trademark.pdf n-dimensional_line_segments.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode n-dimensional_line_segments.tex
 	../../latexrun n-dimensional_line_segments.tex
 	make terms

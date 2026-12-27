@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 real_limits.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > real_limits.tex
 
-real_limits.pdf: ../../*.tex ../../trademark.pdf *.tex real_limits.tex graph.pdf
+real_limits.pdf: ../../*.tex ../../trademark.pdf real_limits.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode real_limits.tex
 	../../latexrun real_limits.tex
 	make terms

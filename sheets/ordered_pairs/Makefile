@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 ordered_pairs.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > ordered_pairs.tex
 
-ordered_pairs.pdf: ../../*.tex ../../trademark.pdf *.tex ordered_pairs.tex graph.pdf
+ordered_pairs.pdf: ../../*.tex ../../trademark.pdf ordered_pairs.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode ordered_pairs.tex
 	../../latexrun ordered_pairs.tex
 	make terms

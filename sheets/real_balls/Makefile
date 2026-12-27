@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 real_balls.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > real_balls.tex
 
-real_balls.pdf: ../../*.tex ../../trademark.pdf *.tex real_balls.tex graph.pdf
+real_balls.pdf: ../../*.tex ../../trademark.pdf real_balls.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode real_balls.tex
 	../../latexrun real_balls.tex
 	make terms

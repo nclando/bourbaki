@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 least_squares_linear_regressors.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > least_squares_linear_regressors.tex
 
-least_squares_linear_regressors.pdf: ../../*.tex ../../trademark.pdf *.tex least_squares_linear_regressors.tex graph.pdf
+least_squares_linear_regressors.pdf: ../../*.tex ../../trademark.pdf least_squares_linear_regressors.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode least_squares_linear_regressors.tex
 	../../latexrun least_squares_linear_regressors.tex
 	make terms

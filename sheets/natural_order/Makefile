@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 natural_order.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > natural_order.tex
 
-natural_order.pdf: ../../*.tex ../../trademark.pdf *.tex natural_order.tex graph.pdf
+natural_order.pdf: ../../*.tex ../../trademark.pdf natural_order.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode natural_order.tex
 	../../latexrun natural_order.tex
 	make terms

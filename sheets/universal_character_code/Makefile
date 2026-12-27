@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 universal_character_code.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > universal_character_code.tex
 
-universal_character_code.pdf: ../../*.tex ../../trademark.pdf *.tex universal_character_code.tex graph.pdf
+universal_character_code.pdf: ../../*.tex ../../trademark.pdf universal_character_code.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode universal_character_code.tex
 	../../latexrun universal_character_code.tex
 	make terms

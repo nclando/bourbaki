@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 real_order.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > real_order.tex
 
-real_order.pdf: ../../*.tex ../../trademark.pdf *.tex real_order.tex graph.pdf
+real_order.pdf: ../../*.tex ../../trademark.pdf real_order.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode real_order.tex
 	../../latexrun real_order.tex
 	make terms

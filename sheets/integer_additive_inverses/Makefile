@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 integer_additive_inverses.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > integer_additive_inverses.tex
 
-integer_additive_inverses.pdf: ../../*.tex ../../trademark.pdf *.tex integer_additive_inverses.tex graph.pdf
+integer_additive_inverses.pdf: ../../*.tex ../../trademark.pdf integer_additive_inverses.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode integer_additive_inverses.tex
 	../../latexrun integer_additive_inverses.tex
 	make terms

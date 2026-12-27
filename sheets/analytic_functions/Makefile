@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 analytic_functions.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > analytic_functions.tex
 
-analytic_functions.pdf: ../../*.tex ../../trademark.pdf *.tex analytic_functions.tex graph.pdf
+analytic_functions.pdf: ../../*.tex ../../trademark.pdf analytic_functions.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode analytic_functions.tex
 	../../latexrun analytic_functions.tex
 	make terms

@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 orthogonal_matrices.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > orthogonal_matrices.tex
 
-orthogonal_matrices.pdf: ../../*.tex ../../trademark.pdf *.tex orthogonal_matrices.tex graph.pdf
+orthogonal_matrices.pdf: ../../*.tex ../../trademark.pdf orthogonal_matrices.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode orthogonal_matrices.tex
 	../../latexrun orthogonal_matrices.tex
 	make terms

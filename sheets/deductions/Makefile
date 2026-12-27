@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 deductions.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > deductions.tex
 
-deductions.pdf: ../../*.tex ../../trademark.pdf *.tex deductions.tex graph.pdf
+deductions.pdf: ../../*.tex ../../trademark.pdf deductions.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode deductions.tex
 	../../latexrun deductions.tex
 	make terms

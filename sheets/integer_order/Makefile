@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 integer_order.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > integer_order.tex
 
-integer_order.pdf: ../../*.tex ../../trademark.pdf *.tex integer_order.tex graph.pdf
+integer_order.pdf: ../../*.tex ../../trademark.pdf integer_order.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode integer_order.tex
 	../../latexrun integer_order.tex
 	make terms

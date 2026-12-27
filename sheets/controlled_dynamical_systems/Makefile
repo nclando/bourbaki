@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 controlled_dynamical_systems.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > controlled_dynamical_systems.tex
 
-controlled_dynamical_systems.pdf: ../../*.tex ../../trademark.pdf *.tex controlled_dynamical_systems.tex graph.pdf
+controlled_dynamical_systems.pdf: ../../*.tex ../../trademark.pdf controlled_dynamical_systems.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode controlled_dynamical_systems.tex
 	../../latexrun controlled_dynamical_systems.tex
 	make terms

@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 ordered_pair_pathologies.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > ordered_pair_pathologies.tex
 
-ordered_pair_pathologies.pdf: ../../*.tex ../../trademark.pdf *.tex ordered_pair_pathologies.tex graph.pdf
+ordered_pair_pathologies.pdf: ../../*.tex ../../trademark.pdf ordered_pair_pathologies.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode ordered_pair_pathologies.tex
 	../../latexrun ordered_pair_pathologies.tex
 	make terms

@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 real_squares.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > real_squares.tex
 
-real_squares.pdf: ../../*.tex ../../trademark.pdf *.tex real_squares.tex graph.pdf
+real_squares.pdf: ../../*.tex ../../trademark.pdf real_squares.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode real_squares.tex
 	../../latexrun real_squares.tex
 	make terms

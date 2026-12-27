@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 differential_entropy.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > differential_entropy.tex
 
-differential_entropy.pdf: ../../*.tex ../../trademark.pdf *.tex differential_entropy.tex graph.pdf
+differential_entropy.pdf: ../../*.tex ../../trademark.pdf differential_entropy.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode differential_entropy.tex
 	../../latexrun differential_entropy.tex
 	make terms

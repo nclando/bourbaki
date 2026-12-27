@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 real_extreme_points.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > real_extreme_points.tex
 
-real_extreme_points.pdf: ../../*.tex ../../trademark.pdf *.tex real_extreme_points.tex graph.pdf
+real_extreme_points.pdf: ../../*.tex ../../trademark.pdf real_extreme_points.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode real_extreme_points.tex
 	../../latexrun real_extreme_points.tex
 	make terms

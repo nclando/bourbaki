@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 integer_partitions.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > integer_partitions.tex
 
-integer_partitions.pdf: ../../*.tex ../../trademark.pdf *.tex integer_partitions.tex graph.pdf
+integer_partitions.pdf: ../../*.tex ../../trademark.pdf integer_partitions.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode integer_partitions.tex
 	../../latexrun integer_partitions.tex
 	make terms

@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 exponential_derivatives.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > exponential_derivatives.tex
 
-exponential_derivatives.pdf: ../../*.tex ../../trademark.pdf *.tex exponential_derivatives.tex graph.pdf
+exponential_derivatives.pdf: ../../*.tex ../../trademark.pdf exponential_derivatives.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode exponential_derivatives.tex
 	../../latexrun exponential_derivatives.tex
 	make terms

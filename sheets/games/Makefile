@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 games.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > games.tex
 
-games.pdf: ../../*.tex ../../trademark.pdf *.tex games.tex graph.pdf
+games.pdf: ../../*.tex ../../trademark.pdf games.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode games.tex
 	../../latexrun games.tex
 	make terms

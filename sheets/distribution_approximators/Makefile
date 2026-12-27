@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 distribution_approximators.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > distribution_approximators.tex
 
-distribution_approximators.pdf: ../../*.tex ../../trademark.pdf *.tex distribution_approximators.tex graph.pdf
+distribution_approximators.pdf: ../../*.tex ../../trademark.pdf distribution_approximators.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode distribution_approximators.tex
 	../../latexrun distribution_approximators.tex
 	make terms

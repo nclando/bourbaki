@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 rooted_tree_densities.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > rooted_tree_densities.tex
 
-rooted_tree_densities.pdf: ../../*.tex ../../trademark.pdf *.tex rooted_tree_densities.tex graph.pdf
+rooted_tree_densities.pdf: ../../*.tex ../../trademark.pdf rooted_tree_densities.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode rooted_tree_densities.tex
 	../../latexrun rooted_tree_densities.tex
 	make terms

@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 iterated_rectangular_integrals.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > iterated_rectangular_integrals.tex
 
-iterated_rectangular_integrals.pdf: ../../*.tex ../../trademark.pdf *.tex iterated_rectangular_integrals.tex graph.pdf
+iterated_rectangular_integrals.pdf: ../../*.tex ../../trademark.pdf iterated_rectangular_integrals.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode iterated_rectangular_integrals.tex
 	../../latexrun iterated_rectangular_integrals.tex
 	make terms

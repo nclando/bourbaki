@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 identities.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > identities.tex
 
-identities.pdf: ../../*.tex ../../trademark.pdf *.tex identities.tex graph.pdf
+identities.pdf: ../../*.tex ../../trademark.pdf identities.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode identities.tex
 	../../latexrun identities.tex
 	make terms

@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 normal_errors_linear_model.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > normal_errors_linear_model.tex
 
-normal_errors_linear_model.pdf: ../../*.tex ../../trademark.pdf *.tex normal_errors_linear_model.tex graph.pdf
+normal_errors_linear_model.pdf: ../../*.tex ../../trademark.pdf normal_errors_linear_model.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode normal_errors_linear_model.tex
 	../../latexrun normal_errors_linear_model.tex
 	make terms

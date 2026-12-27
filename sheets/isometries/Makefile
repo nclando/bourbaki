@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 isometries.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > isometries.tex
 
-isometries.pdf: ../../*.tex ../../trademark.pdf *.tex isometries.tex graph.pdf
+isometries.pdf: ../../*.tex ../../trademark.pdf isometries.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode isometries.tex
 	../../latexrun isometries.tex
 	make terms

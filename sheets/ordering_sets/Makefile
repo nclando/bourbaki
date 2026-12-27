@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 ordering_sets.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > ordering_sets.tex
 
-ordering_sets.pdf: ../../*.tex ../../trademark.pdf *.tex ordering_sets.tex graph.pdf
+ordering_sets.pdf: ../../*.tex ../../trademark.pdf ordering_sets.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode ordering_sets.tex
 	../../latexrun ordering_sets.tex
 	make terms

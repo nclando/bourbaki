@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 rotate_scale_rotate_decomposition.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > rotate_scale_rotate_decomposition.tex
 
-rotate_scale_rotate_decomposition.pdf: ../../*.tex ../../trademark.pdf *.tex rotate_scale_rotate_decomposition.tex graph.pdf
+rotate_scale_rotate_decomposition.pdf: ../../*.tex ../../trademark.pdf rotate_scale_rotate_decomposition.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode rotate_scale_rotate_decomposition.tex
 	../../latexrun rotate_scale_rotate_decomposition.tex
 	make terms

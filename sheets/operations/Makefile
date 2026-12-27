@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 operations.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > operations.tex
 
-operations.pdf: ../../*.tex ../../trademark.pdf *.tex operations.tex graph.pdf
+operations.pdf: ../../*.tex ../../trademark.pdf operations.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode operations.tex
 	../../latexrun operations.tex
 	make terms

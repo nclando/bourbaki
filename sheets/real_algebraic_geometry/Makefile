@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 real_algebraic_geometry.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > real_algebraic_geometry.tex
 
-real_algebraic_geometry.pdf: ../../*.tex ../../trademark.pdf *.tex real_algebraic_geometry.tex graph.pdf
+real_algebraic_geometry.pdf: ../../*.tex ../../trademark.pdf real_algebraic_geometry.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode real_algebraic_geometry.tex
 	../../latexrun real_algebraic_geometry.tex
 	make terms

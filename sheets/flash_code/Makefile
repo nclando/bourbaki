@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 flash_code.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > flash_code.tex
 
-flash_code.pdf: ../../*.tex ../../trademark.pdf *.tex flash_code.tex graph.pdf
+flash_code.pdf: ../../*.tex ../../trademark.pdf flash_code.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode flash_code.tex
 	../../latexrun flash_code.tex
 	make terms

@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 set_dualities.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > set_dualities.tex
 
-set_dualities.pdf: ../../*.tex ../../trademark.pdf *.tex set_dualities.tex graph.pdf
+set_dualities.pdf: ../../*.tex ../../trademark.pdf set_dualities.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode set_dualities.tex
 	../../latexrun set_dualities.tex
 	make terms

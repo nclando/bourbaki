@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 latent_generation_pairs.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > latent_generation_pairs.tex
 
-latent_generation_pairs.pdf: ../../*.tex ../../trademark.pdf *.tex latent_generation_pairs.tex graph.pdf
+latent_generation_pairs.pdf: ../../*.tex ../../trademark.pdf latent_generation_pairs.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode latent_generation_pairs.tex
 	../../latexrun latent_generation_pairs.tex
 	make terms

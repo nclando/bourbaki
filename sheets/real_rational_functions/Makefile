@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 real_rational_functions.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > real_rational_functions.tex
 
-real_rational_functions.pdf: ../../*.tex ../../trademark.pdf *.tex real_rational_functions.tex graph.pdf
+real_rational_functions.pdf: ../../*.tex ../../trademark.pdf real_rational_functions.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode real_rational_functions.tex
 	../../latexrun real_rational_functions.tex
 	make terms

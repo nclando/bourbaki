@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 topological_vector_spaces.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > topological_vector_spaces.tex
 
-topological_vector_spaces.pdf: ../../*.tex ../../trademark.pdf *.tex topological_vector_spaces.tex graph.pdf
+topological_vector_spaces.pdf: ../../*.tex ../../trademark.pdf topological_vector_spaces.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode topological_vector_spaces.tex
 	../../latexrun topological_vector_spaces.tex
 	make terms

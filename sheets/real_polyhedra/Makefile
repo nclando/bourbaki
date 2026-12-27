@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 real_polyhedra.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > real_polyhedra.tex
 
-real_polyhedra.pdf: ../../*.tex ../../trademark.pdf *.tex real_polyhedra.tex graph.pdf
+real_polyhedra.pdf: ../../*.tex ../../trademark.pdf real_polyhedra.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode real_polyhedra.tex
 	../../latexrun real_polyhedra.tex
 	make terms

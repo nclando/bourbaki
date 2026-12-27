@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 real_function_space.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > real_function_space.tex
 
-real_function_space.pdf: ../../*.tex ../../trademark.pdf *.tex real_function_space.tex graph.pdf
+real_function_space.pdf: ../../*.tex ../../trademark.pdf real_function_space.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode real_function_space.tex
 	../../latexrun real_function_space.tex
 	make terms

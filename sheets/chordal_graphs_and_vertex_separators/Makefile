@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 chordal_graphs_and_vertex_separators.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > chordal_graphs_and_vertex_separators.tex
 
-chordal_graphs_and_vertex_separators.pdf: ../../*.tex ../../trademark.pdf *.tex chordal_graphs_and_vertex_separators.tex graph.pdf
+chordal_graphs_and_vertex_separators.pdf: ../../*.tex ../../trademark.pdf chordal_graphs_and_vertex_separators.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode chordal_graphs_and_vertex_separators.tex
 	../../latexrun chordal_graphs_and_vertex_separators.tex
 	make terms

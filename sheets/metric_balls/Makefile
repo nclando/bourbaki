@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 metric_balls.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > metric_balls.tex
 
-metric_balls.pdf: ../../*.tex ../../trademark.pdf *.tex metric_balls.tex graph.pdf
+metric_balls.pdf: ../../*.tex ../../trademark.pdf metric_balls.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode metric_balls.tex
 	../../latexrun metric_balls.tex
 	make terms

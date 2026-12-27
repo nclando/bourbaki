@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 subspace_codimensions.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > subspace_codimensions.tex
 
-subspace_codimensions.pdf: ../../*.tex ../../trademark.pdf *.tex subspace_codimensions.tex graph.pdf
+subspace_codimensions.pdf: ../../*.tex ../../trademark.pdf subspace_codimensions.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode subspace_codimensions.tex
 	../../latexrun subspace_codimensions.tex
 	make terms

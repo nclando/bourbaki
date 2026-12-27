@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 trigonometric_polynomials.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > trigonometric_polynomials.tex
 
-trigonometric_polynomials.pdf: ../../*.tex ../../trademark.pdf *.tex trigonometric_polynomials.tex graph.pdf
+trigonometric_polynomials.pdf: ../../*.tex ../../trademark.pdf trigonometric_polynomials.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode trigonometric_polynomials.tex
 	../../latexrun trigonometric_polynomials.tex
 	make terms

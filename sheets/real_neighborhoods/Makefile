@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 real_neighborhoods.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > real_neighborhoods.tex
 
-real_neighborhoods.pdf: ../../*.tex ../../trademark.pdf *.tex real_neighborhoods.tex graph.pdf
+real_neighborhoods.pdf: ../../*.tex ../../trademark.pdf real_neighborhoods.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode real_neighborhoods.tex
 	../../latexrun real_neighborhoods.tex
 	make terms

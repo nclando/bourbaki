@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 conditional_dependency_graph.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > conditional_dependency_graph.tex
 
-conditional_dependency_graph.pdf: ../../*.tex ../../trademark.pdf *.tex conditional_dependency_graph.tex graph.pdf
+conditional_dependency_graph.pdf: ../../*.tex ../../trademark.pdf conditional_dependency_graph.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode conditional_dependency_graph.tex
 	../../latexrun conditional_dependency_graph.tex
 	make terms

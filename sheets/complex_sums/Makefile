@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 complex_sums.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > complex_sums.tex
 
-complex_sums.pdf: ../../*.tex ../../trademark.pdf *.tex complex_sums.tex graph.pdf
+complex_sums.pdf: ../../*.tex ../../trademark.pdf complex_sums.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode complex_sums.tex
 	../../latexrun complex_sums.tex
 	make terms

@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 real_completeness.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > real_completeness.tex
 
-real_completeness.pdf: ../../*.tex ../../trademark.pdf *.tex real_completeness.tex graph.pdf
+real_completeness.pdf: ../../*.tex ../../trademark.pdf real_completeness.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode real_completeness.tex
 	../../latexrun real_completeness.tex
 	make terms

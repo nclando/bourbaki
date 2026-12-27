@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 recursion_theorem.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > recursion_theorem.tex
 
-recursion_theorem.pdf: ../../*.tex ../../trademark.pdf *.tex recursion_theorem.tex graph.pdf
+recursion_theorem.pdf: ../../*.tex ../../trademark.pdf recursion_theorem.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode recursion_theorem.tex
 	../../latexrun recursion_theorem.tex
 	make terms

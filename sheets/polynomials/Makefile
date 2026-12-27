@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 polynomials.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > polynomials.tex
 
-polynomials.pdf: ../../*.tex ../../trademark.pdf *.tex polynomials.tex graph.pdf
+polynomials.pdf: ../../*.tex ../../trademark.pdf polynomials.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode polynomials.tex
 	../../latexrun polynomials.tex
 	make terms

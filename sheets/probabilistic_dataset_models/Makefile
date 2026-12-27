@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 probabilistic_dataset_models.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > probabilistic_dataset_models.tex
 
-probabilistic_dataset_models.pdf: ../../*.tex ../../trademark.pdf *.tex probabilistic_dataset_models.tex graph.pdf
+probabilistic_dataset_models.pdf: ../../*.tex ../../trademark.pdf probabilistic_dataset_models.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode probabilistic_dataset_models.tex
 	../../latexrun probabilistic_dataset_models.tex
 	make terms

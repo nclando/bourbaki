@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 probability_measures.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > probability_measures.tex
 
-probability_measures.pdf: ../../*.tex ../../trademark.pdf *.tex probability_measures.tex graph.pdf
+probability_measures.pdf: ../../*.tex ../../trademark.pdf probability_measures.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode probability_measures.tex
 	../../latexrun probability_measures.tex
 	make terms

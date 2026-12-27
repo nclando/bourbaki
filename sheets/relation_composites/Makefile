@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 relation_composites.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > relation_composites.tex
 
-relation_composites.pdf: ../../*.tex ../../trademark.pdf *.tex relation_composites.tex graph.pdf
+relation_composites.pdf: ../../*.tex ../../trademark.pdf relation_composites.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode relation_composites.tex
 	../../latexrun relation_composites.tex
 	make terms

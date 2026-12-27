@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 composition_graphs.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > composition_graphs.tex
 
-composition_graphs.pdf: ../../*.tex ../../trademark.pdf *.tex composition_graphs.tex graph.pdf
+composition_graphs.pdf: ../../*.tex ../../trademark.pdf composition_graphs.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode composition_graphs.tex
 	../../latexrun composition_graphs.tex
 	make terms

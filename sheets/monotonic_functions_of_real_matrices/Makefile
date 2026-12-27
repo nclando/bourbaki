@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 monotonic_functions_of_real_matrices.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > monotonic_functions_of_real_matrices.tex
 
-monotonic_functions_of_real_matrices.pdf: ../../*.tex ../../trademark.pdf *.tex monotonic_functions_of_real_matrices.tex graph.pdf
+monotonic_functions_of_real_matrices.pdf: ../../*.tex ../../trademark.pdf monotonic_functions_of_real_matrices.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode monotonic_functions_of_real_matrices.tex
 	../../latexrun monotonic_functions_of_real_matrices.tex
 	make terms

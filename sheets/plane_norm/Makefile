@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 plane_norm.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > plane_norm.tex
 
-plane_norm.pdf: ../../*.tex ../../trademark.pdf *.tex plane_norm.tex graph.pdf
+plane_norm.pdf: ../../*.tex ../../trademark.pdf plane_norm.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode plane_norm.tex
 	../../latexrun plane_norm.tex
 	make terms

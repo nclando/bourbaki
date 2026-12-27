@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 variation_measure.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > variation_measure.tex
 
-variation_measure.pdf: ../../*.tex ../../trademark.pdf *.tex variation_measure.tex graph.pdf
+variation_measure.pdf: ../../*.tex ../../trademark.pdf variation_measure.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode variation_measure.tex
 	../../latexrun variation_measure.tex
 	make terms

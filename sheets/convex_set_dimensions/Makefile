@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 convex_set_dimensions.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > convex_set_dimensions.tex
 
-convex_set_dimensions.pdf: ../../*.tex ../../trademark.pdf *.tex convex_set_dimensions.tex graph.pdf
+convex_set_dimensions.pdf: ../../*.tex ../../trademark.pdf convex_set_dimensions.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode convex_set_dimensions.tex
 	../../latexrun convex_set_dimensions.tex
 	make terms

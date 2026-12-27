@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 natural_number_notation.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > natural_number_notation.tex
 
-natural_number_notation.pdf: ../../*.tex ../../trademark.pdf *.tex natural_number_notation.tex graph.pdf
+natural_number_notation.pdf: ../../*.tex ../../trademark.pdf natural_number_notation.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode natural_number_notation.tex
 	../../latexrun natural_number_notation.tex
 	make terms

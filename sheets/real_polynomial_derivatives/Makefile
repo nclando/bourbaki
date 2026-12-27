@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 real_polynomial_derivatives.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > real_polynomial_derivatives.tex
 
-real_polynomial_derivatives.pdf: ../../*.tex ../../trademark.pdf *.tex real_polynomial_derivatives.tex graph.pdf
+real_polynomial_derivatives.pdf: ../../*.tex ../../trademark.pdf real_polynomial_derivatives.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode real_polynomial_derivatives.tex
 	../../latexrun real_polynomial_derivatives.tex
 	make terms

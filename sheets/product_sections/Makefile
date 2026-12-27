@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 product_sections.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > product_sections.tex
 
-product_sections.pdf: ../../*.tex ../../trademark.pdf *.tex product_sections.tex graph.pdf
+product_sections.pdf: ../../*.tex ../../trademark.pdf product_sections.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode product_sections.tex
 	../../latexrun product_sections.tex
 	make terms

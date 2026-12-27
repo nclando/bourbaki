@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 rational_arithmetic.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > rational_arithmetic.tex
 
-rational_arithmetic.pdf: ../../*.tex ../../trademark.pdf *.tex rational_arithmetic.tex graph.pdf
+rational_arithmetic.pdf: ../../*.tex ../../trademark.pdf rational_arithmetic.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode rational_arithmetic.tex
 	../../latexrun rational_arithmetic.tex
 	make terms

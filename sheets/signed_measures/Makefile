@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 signed_measures.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > signed_measures.tex
 
-signed_measures.pdf: ../../*.tex ../../trademark.pdf *.tex signed_measures.tex graph.pdf
+signed_measures.pdf: ../../*.tex ../../trademark.pdf signed_measures.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode signed_measures.tex
 	../../latexrun signed_measures.tex
 	make terms

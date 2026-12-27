@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 periodic_functions.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > periodic_functions.tex
 
-periodic_functions.pdf: ../../*.tex ../../trademark.pdf *.tex periodic_functions.tex graph.pdf
+periodic_functions.pdf: ../../*.tex ../../trademark.pdf periodic_functions.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode periodic_functions.tex
 	../../latexrun periodic_functions.tex
 	make terms

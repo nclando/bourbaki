@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 normalized_exponential_probability_distributions.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > normalized_exponential_probability_distributions.tex
 
-normalized_exponential_probability_distributions.pdf: ../../*.tex ../../trademark.pdf *.tex normalized_exponential_probability_distributions.tex graph.pdf
+normalized_exponential_probability_distributions.pdf: ../../*.tex ../../trademark.pdf normalized_exponential_probability_distributions.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode normalized_exponential_probability_distributions.tex
 	../../latexrun normalized_exponential_probability_distributions.tex
 	make terms

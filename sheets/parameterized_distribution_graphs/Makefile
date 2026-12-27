@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 parameterized_distribution_graphs.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > parameterized_distribution_graphs.tex
 
-parameterized_distribution_graphs.pdf: ../../*.tex ../../trademark.pdf *.tex parameterized_distribution_graphs.tex graph.pdf
+parameterized_distribution_graphs.pdf: ../../*.tex ../../trademark.pdf parameterized_distribution_graphs.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode parameterized_distribution_graphs.tex
 	../../latexrun parameterized_distribution_graphs.tex
 	make terms

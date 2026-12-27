@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 optimal_average_codeword_length.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > optimal_average_codeword_length.tex
 
-optimal_average_codeword_length.pdf: ../../*.tex ../../trademark.pdf *.tex optimal_average_codeword_length.tex graph.pdf
+optimal_average_codeword_length.pdf: ../../*.tex ../../trademark.pdf optimal_average_codeword_length.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode optimal_average_codeword_length.tex
 	../../latexrun optimal_average_codeword_length.tex
 	make terms

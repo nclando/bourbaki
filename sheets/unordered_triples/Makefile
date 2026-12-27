@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 unordered_triples.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > unordered_triples.tex
 
-unordered_triples.pdf: ../../*.tex ../../trademark.pdf *.tex unordered_triples.tex graph.pdf
+unordered_triples.pdf: ../../*.tex ../../trademark.pdf unordered_triples.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode unordered_triples.tex
 	../../latexrun unordered_triples.tex
 	make terms

@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 ordinary_row_reductions.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > ordinary_row_reductions.tex
 
-ordinary_row_reductions.pdf: ../../*.tex ../../trademark.pdf *.tex ordinary_row_reductions.tex graph.pdf
+ordinary_row_reductions.pdf: ../../*.tex ../../trademark.pdf ordinary_row_reductions.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode ordinary_row_reductions.tex
 	../../latexrun ordinary_row_reductions.tex
 	make terms

@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 integer_arithmetic.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > integer_arithmetic.tex
 
-integer_arithmetic.pdf: ../../*.tex ../../trademark.pdf *.tex integer_arithmetic.tex graph.pdf
+integer_arithmetic.pdf: ../../*.tex ../../trademark.pdf integer_arithmetic.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode integer_arithmetic.tex
 	../../latexrun integer_arithmetic.tex
 	make terms

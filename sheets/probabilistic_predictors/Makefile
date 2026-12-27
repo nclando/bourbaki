@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 probabilistic_predictors.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > probabilistic_predictors.tex
 
-probabilistic_predictors.pdf: ../../*.tex ../../trademark.pdf *.tex probabilistic_predictors.tex graph.pdf
+probabilistic_predictors.pdf: ../../*.tex ../../trademark.pdf probabilistic_predictors.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode probabilistic_predictors.tex
 	../../latexrun probabilistic_predictors.tex
 	make terms

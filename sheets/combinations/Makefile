@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 combinations.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > combinations.tex
 
-combinations.pdf: ../../*.tex ../../trademark.pdf *.tex combinations.tex graph.pdf
+combinations.pdf: ../../*.tex ../../trademark.pdf combinations.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode combinations.tex
 	../../latexrun combinations.tex
 	make terms

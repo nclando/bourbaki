@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 generalized_linear_probabilistic_models.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > generalized_linear_probabilistic_models.tex
 
-generalized_linear_probabilistic_models.pdf: ../../*.tex ../../trademark.pdf *.tex generalized_linear_probabilistic_models.tex graph.pdf
+generalized_linear_probabilistic_models.pdf: ../../*.tex ../../trademark.pdf generalized_linear_probabilistic_models.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode generalized_linear_probabilistic_models.tex
 	../../latexrun generalized_linear_probabilistic_models.tex
 	make terms

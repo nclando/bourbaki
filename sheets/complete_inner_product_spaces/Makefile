@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 complete_inner_product_spaces.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > complete_inner_product_spaces.tex
 
-complete_inner_product_spaces.pdf: ../../*.tex ../../trademark.pdf *.tex complete_inner_product_spaces.tex graph.pdf
+complete_inner_product_spaces.pdf: ../../*.tex ../../trademark.pdf complete_inner_product_spaces.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode complete_inner_product_spaces.tex
 	../../latexrun complete_inner_product_spaces.tex
 	make terms

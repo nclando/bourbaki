@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 invertible_linear_transformations.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > invertible_linear_transformations.tex
 
-invertible_linear_transformations.pdf: ../../*.tex ../../trademark.pdf *.tex invertible_linear_transformations.tex graph.pdf
+invertible_linear_transformations.pdf: ../../*.tex ../../trademark.pdf invertible_linear_transformations.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode invertible_linear_transformations.tex
 	../../latexrun invertible_linear_transformations.tex
 	make terms

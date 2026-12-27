@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 antisymmetric_matrices.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > antisymmetric_matrices.tex
 
-antisymmetric_matrices.pdf: ../../*.tex ../../trademark.pdf *.tex antisymmetric_matrices.tex graph.pdf
+antisymmetric_matrices.pdf: ../../*.tex ../../trademark.pdf antisymmetric_matrices.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode antisymmetric_matrices.tex
 	../../latexrun antisymmetric_matrices.tex
 	make terms

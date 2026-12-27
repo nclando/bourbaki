@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 derivatives_of_sums.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > derivatives_of_sums.tex
 
-derivatives_of_sums.pdf: ../../*.tex ../../trademark.pdf *.tex derivatives_of_sums.tex graph.pdf
+derivatives_of_sums.pdf: ../../*.tex ../../trademark.pdf derivatives_of_sums.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode derivatives_of_sums.tex
 	../../latexrun derivatives_of_sums.tex
 	make terms

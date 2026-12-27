@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 dual_vector_spaces.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > dual_vector_spaces.tex
 
-dual_vector_spaces.pdf: ../../*.tex ../../trademark.pdf *.tex dual_vector_spaces.tex graph.pdf
+dual_vector_spaces.pdf: ../../*.tex ../../trademark.pdf dual_vector_spaces.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode dual_vector_spaces.tex
 	../../latexrun dual_vector_spaces.tex
 	make terms

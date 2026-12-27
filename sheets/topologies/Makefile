@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 topologies.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > topologies.tex
 
-topologies.pdf: ../../*.tex ../../trademark.pdf *.tex topologies.tex graph.pdf
+topologies.pdf: ../../*.tex ../../trademark.pdf topologies.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode topologies.tex
 	../../latexrun topologies.tex
 	make terms

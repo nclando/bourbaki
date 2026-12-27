@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 square_numbers.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > square_numbers.tex
 
-square_numbers.pdf: ../../*.tex ../../trademark.pdf *.tex square_numbers.tex graph.pdf
+square_numbers.pdf: ../../*.tex ../../trademark.pdf square_numbers.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode square_numbers.tex
 	../../latexrun square_numbers.tex
 	make terms

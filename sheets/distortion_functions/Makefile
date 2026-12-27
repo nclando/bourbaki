@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 distortion_functions.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > distortion_functions.tex
 
-distortion_functions.pdf: ../../*.tex ../../trademark.pdf *.tex distortion_functions.tex graph.pdf
+distortion_functions.pdf: ../../*.tex ../../trademark.pdf distortion_functions.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode distortion_functions.tex
 	../../latexrun distortion_functions.tex
 	make terms

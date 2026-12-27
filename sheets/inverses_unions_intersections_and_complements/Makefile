@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 inverses_unions_intersections_and_complements.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > inverses_unions_intersections_and_complements.tex
 
-inverses_unions_intersections_and_complements.pdf: ../../*.tex ../../trademark.pdf *.tex inverses_unions_intersections_and_complements.tex graph.pdf
+inverses_unions_intersections_and_complements.pdf: ../../*.tex ../../trademark.pdf inverses_unions_intersections_and_complements.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode inverses_unions_intersections_and_complements.tex
 	../../latexrun inverses_unions_intersections_and_complements.tex
 	make terms

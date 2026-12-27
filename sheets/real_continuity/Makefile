@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 real_continuity.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > real_continuity.tex
 
-real_continuity.pdf: ../../*.tex ../../trademark.pdf *.tex real_continuity.tex graph.pdf
+real_continuity.pdf: ../../*.tex ../../trademark.pdf real_continuity.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode real_continuity.tex
 	../../latexrun real_continuity.tex
 	make terms

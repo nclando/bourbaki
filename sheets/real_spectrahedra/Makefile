@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 real_spectrahedra.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > real_spectrahedra.tex
 
-real_spectrahedra.pdf: ../../*.tex ../../trademark.pdf *.tex real_spectrahedra.tex graph.pdf
+real_spectrahedra.pdf: ../../*.tex ../../trademark.pdf real_spectrahedra.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode real_spectrahedra.tex
 	../../latexrun real_spectrahedra.tex
 	make terms

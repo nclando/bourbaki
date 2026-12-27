@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 real_linear_functions.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > real_linear_functions.tex
 
-real_linear_functions.pdf: ../../*.tex ../../trademark.pdf *.tex real_linear_functions.tex graph.pdf
+real_linear_functions.pdf: ../../*.tex ../../trademark.pdf real_linear_functions.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode real_linear_functions.tex
 	../../latexrun real_linear_functions.tex
 	make terms

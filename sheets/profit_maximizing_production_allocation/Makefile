@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 profit_maximizing_production_allocation.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > profit_maximizing_production_allocation.tex
 
-profit_maximizing_production_allocation.pdf: ../../*.tex ../../trademark.pdf *.tex profit_maximizing_production_allocation.tex graph.pdf
+profit_maximizing_production_allocation.pdf: ../../*.tex ../../trademark.pdf profit_maximizing_production_allocation.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode profit_maximizing_production_allocation.tex
 	../../latexrun profit_maximizing_production_allocation.tex
 	make terms

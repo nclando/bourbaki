@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 real_polynomials.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > real_polynomials.tex
 
-real_polynomials.pdf: ../../*.tex ../../trademark.pdf *.tex real_polynomials.tex graph.pdf
+real_polynomials.pdf: ../../*.tex ../../trademark.pdf real_polynomials.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode real_polynomials.tex
 	../../latexrun real_polynomials.tex
 	make terms

@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 extended_real_numbers.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > extended_real_numbers.tex
 
-extended_real_numbers.pdf: ../../*.tex ../../trademark.pdf *.tex extended_real_numbers.tex graph.pdf
+extended_real_numbers.pdf: ../../*.tex ../../trademark.pdf extended_real_numbers.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode extended_real_numbers.tex
 	../../latexrun extended_real_numbers.tex
 	make terms

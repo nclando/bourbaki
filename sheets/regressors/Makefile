@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 regressors.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > regressors.tex
 
-regressors.pdf: ../../*.tex ../../trademark.pdf *.tex regressors.tex graph.pdf
+regressors.pdf: ../../*.tex ../../trademark.pdf regressors.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode regressors.tex
 	../../latexrun regressors.tex
 	make terms

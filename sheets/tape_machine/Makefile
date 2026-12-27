@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 tape_machine.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > tape_machine.tex
 
-tape_machine.pdf: ../../*.tex ../../trademark.pdf *.tex tape_machine.tex graph.pdf
+tape_machine.pdf: ../../*.tex ../../trademark.pdf tape_machine.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode tape_machine.tex
 	../../latexrun tape_machine.tex
 	make terms

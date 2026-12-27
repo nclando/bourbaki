@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 real_inner_product.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > real_inner_product.tex
 
-real_inner_product.pdf: ../../*.tex ../../trademark.pdf *.tex real_inner_product.tex graph.pdf
+real_inner_product.pdf: ../../*.tex ../../trademark.pdf real_inner_product.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode real_inner_product.tex
 	../../latexrun real_inner_product.tex
 	make terms

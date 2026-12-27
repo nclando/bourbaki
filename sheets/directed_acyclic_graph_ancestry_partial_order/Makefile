@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 directed_acyclic_graph_ancestry_partial_order.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > directed_acyclic_graph_ancestry_partial_order.tex
 
-directed_acyclic_graph_ancestry_partial_order.pdf: ../../*.tex ../../trademark.pdf *.tex directed_acyclic_graph_ancestry_partial_order.tex graph.pdf
+directed_acyclic_graph_ancestry_partial_order.pdf: ../../*.tex ../../trademark.pdf directed_acyclic_graph_ancestry_partial_order.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode directed_acyclic_graph_ancestry_partial_order.tex
 	../../latexrun directed_acyclic_graph_ancestry_partial_order.tex
 	make terms

@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 interval_length.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > interval_length.tex
 
-interval_length.pdf: ../../*.tex ../../trademark.pdf *.tex interval_length.tex graph.pdf
+interval_length.pdf: ../../*.tex ../../trademark.pdf interval_length.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode interval_length.tex
 	../../latexrun interval_length.tex
 	make terms

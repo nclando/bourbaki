@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 matrix_determinants.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > matrix_determinants.tex
 
-matrix_determinants.pdf: ../../*.tex ../../trademark.pdf *.tex matrix_determinants.tex graph.pdf
+matrix_determinants.pdf: ../../*.tex ../../trademark.pdf matrix_determinants.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode matrix_determinants.tex
 	../../latexrun matrix_determinants.tex
 	make terms

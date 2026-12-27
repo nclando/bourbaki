@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 complete_fields.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > complete_fields.tex
 
-complete_fields.pdf: ../../*.tex ../../trademark.pdf *.tex complete_fields.tex graph.pdf
+complete_fields.pdf: ../../*.tex ../../trademark.pdf complete_fields.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode complete_fields.tex
 	../../latexrun complete_fields.tex
 	make terms

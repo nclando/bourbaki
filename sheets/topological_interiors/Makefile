@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 topological_interiors.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > topological_interiors.tex
 
-topological_interiors.pdf: ../../*.tex ../../trademark.pdf *.tex topological_interiors.tex graph.pdf
+topological_interiors.pdf: ../../*.tex ../../trademark.pdf topological_interiors.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode topological_interiors.tex
 	../../latexrun topological_interiors.tex
 	make terms

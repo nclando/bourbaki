@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 normal_random_function_predictive_densities.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > normal_random_function_predictive_densities.tex
 
-normal_random_function_predictive_densities.pdf: ../../*.tex ../../trademark.pdf *.tex normal_random_function_predictive_densities.tex graph.pdf
+normal_random_function_predictive_densities.pdf: ../../*.tex ../../trademark.pdf normal_random_function_predictive_densities.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode normal_random_function_predictive_densities.tex
 	../../latexrun normal_random_function_predictive_densities.tex
 	make terms

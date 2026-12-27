@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 arrays.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > arrays.tex
 
-arrays.pdf: ../../*.tex ../../trademark.pdf *.tex arrays.tex graph.pdf
+arrays.pdf: ../../*.tex ../../trademark.pdf arrays.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode arrays.tex
 	../../latexrun arrays.tex
 	make terms

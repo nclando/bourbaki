@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 real_limiting_bounds.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > real_limiting_bounds.tex
 
-real_limiting_bounds.pdf: ../../*.tex ../../trademark.pdf *.tex real_limiting_bounds.tex graph.pdf
+real_limiting_bounds.pdf: ../../*.tex ../../trademark.pdf real_limiting_bounds.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode real_limiting_bounds.tex
 	../../latexrun real_limiting_bounds.tex
 	make terms

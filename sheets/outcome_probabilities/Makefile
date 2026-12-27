@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 outcome_probabilities.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > outcome_probabilities.tex
 
-outcome_probabilities.pdf: ../../*.tex ../../trademark.pdf *.tex outcome_probabilities.tex graph.pdf
+outcome_probabilities.pdf: ../../*.tex ../../trademark.pdf outcome_probabilities.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode outcome_probabilities.tex
 	../../latexrun outcome_probabilities.tex
 	make terms

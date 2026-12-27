@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 data_models.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > data_models.tex
 
-data_models.pdf: ../../*.tex ../../trademark.pdf *.tex data_models.tex graph.pdf
+data_models.pdf: ../../*.tex ../../trademark.pdf data_models.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode data_models.tex
 	../../latexrun data_models.tex
 	make terms

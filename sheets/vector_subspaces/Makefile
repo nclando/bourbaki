@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 vector_subspaces.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > vector_subspaces.tex
 
-vector_subspaces.pdf: ../../*.tex ../../trademark.pdf *.tex vector_subspaces.tex graph.pdf
+vector_subspaces.pdf: ../../*.tex ../../trademark.pdf vector_subspaces.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode vector_subspaces.tex
 	../../latexrun vector_subspaces.tex
 	make terms

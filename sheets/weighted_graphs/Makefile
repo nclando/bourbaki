@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 weighted_graphs.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > weighted_graphs.tex
 
-weighted_graphs.pdf: ../../*.tex ../../trademark.pdf *.tex weighted_graphs.tex graph.pdf
+weighted_graphs.pdf: ../../*.tex ../../trademark.pdf weighted_graphs.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode weighted_graphs.tex
 	../../latexrun weighted_graphs.tex
 	make terms

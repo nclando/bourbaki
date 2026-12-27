@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 distribution_graphs.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > distribution_graphs.tex
 
-distribution_graphs.pdf: ../../*.tex ../../trademark.pdf *.tex distribution_graphs.tex graph.pdf
+distribution_graphs.pdf: ../../*.tex ../../trademark.pdf distribution_graphs.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode distribution_graphs.tex
 	../../latexrun distribution_graphs.tex
 	make terms

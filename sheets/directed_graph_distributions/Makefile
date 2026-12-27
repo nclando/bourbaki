@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 directed_graph_distributions.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > directed_graph_distributions.tex
 
-directed_graph_distributions.pdf: ../../*.tex ../../trademark.pdf *.tex directed_graph_distributions.tex graph.pdf
+directed_graph_distributions.pdf: ../../*.tex ../../trademark.pdf directed_graph_distributions.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode directed_graph_distributions.tex
 	../../latexrun directed_graph_distributions.tex
 	make terms

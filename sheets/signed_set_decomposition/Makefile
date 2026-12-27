@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 signed_set_decomposition.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > signed_set_decomposition.tex
 
-signed_set_decomposition.pdf: ../../*.tex ../../trademark.pdf *.tex signed_set_decomposition.tex graph.pdf
+signed_set_decomposition.pdf: ../../*.tex ../../trademark.pdf signed_set_decomposition.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode signed_set_decomposition.tex
 	../../latexrun signed_set_decomposition.tex
 	make terms

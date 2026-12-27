@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 bit_strings.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > bit_strings.tex
 
-bit_strings.pdf: ../../*.tex ../../trademark.pdf *.tex bit_strings.tex graph.pdf
+bit_strings.pdf: ../../*.tex ../../trademark.pdf bit_strings.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode bit_strings.tex
 	../../latexrun bit_strings.tex
 	make terms

@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 constraint_satisfaction_problems.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > constraint_satisfaction_problems.tex
 
-constraint_satisfaction_problems.pdf: ../../*.tex ../../trademark.pdf *.tex constraint_satisfaction_problems.tex graph.pdf
+constraint_satisfaction_problems.pdf: ../../*.tex ../../trademark.pdf constraint_satisfaction_problems.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode constraint_satisfaction_problems.tex
 	../../latexrun constraint_satisfaction_problems.tex
 	make terms

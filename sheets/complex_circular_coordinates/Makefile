@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 complex_circular_coordinates.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > complex_circular_coordinates.tex
 
-complex_circular_coordinates.pdf: ../../*.tex ../../trademark.pdf *.tex complex_circular_coordinates.tex graph.pdf
+complex_circular_coordinates.pdf: ../../*.tex ../../trademark.pdf complex_circular_coordinates.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode complex_circular_coordinates.tex
 	../../latexrun complex_circular_coordinates.tex
 	make terms

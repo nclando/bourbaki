@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 rectangles.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > rectangles.tex
 
-rectangles.pdf: ../../*.tex ../../trademark.pdf *.tex rectangles.tex graph.pdf
+rectangles.pdf: ../../*.tex ../../trademark.pdf rectangles.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode rectangles.tex
 	../../latexrun rectangles.tex
 	make terms

@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 permutations.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > permutations.tex
 
-permutations.pdf: ../../*.tex ../../trademark.pdf *.tex permutations.tex graph.pdf
+permutations.pdf: ../../*.tex ../../trademark.pdf permutations.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode permutations.tex
 	../../latexrun permutations.tex
 	make terms

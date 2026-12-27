@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 empirical_normal.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > empirical_normal.tex
 
-empirical_normal.pdf: ../../*.tex ../../trademark.pdf *.tex empirical_normal.tex graph.pdf
+empirical_normal.pdf: ../../*.tex ../../trademark.pdf empirical_normal.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode empirical_normal.tex
 	../../latexrun empirical_normal.tex
 	make terms

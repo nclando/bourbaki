@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 generalized_inclusion-exclusion_formula.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > generalized_inclusion-exclusion_formula.tex
 
-generalized_inclusion-exclusion_formula.pdf: ../../*.tex ../../trademark.pdf *.tex generalized_inclusion-exclusion_formula.tex graph.pdf
+generalized_inclusion-exclusion_formula.pdf: ../../*.tex ../../trademark.pdf generalized_inclusion-exclusion_formula.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode generalized_inclusion-exclusion_formula.tex
 	../../latexrun generalized_inclusion-exclusion_formula.tex
 	make terms

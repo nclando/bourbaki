@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 optimal_spanning_trees.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > optimal_spanning_trees.tex
 
-optimal_spanning_trees.pdf: ../../*.tex ../../trademark.pdf *.tex optimal_spanning_trees.tex graph.pdf
+optimal_spanning_trees.pdf: ../../*.tex ../../trademark.pdf optimal_spanning_trees.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode optimal_spanning_trees.tex
 	../../latexrun optimal_spanning_trees.tex
 	make terms

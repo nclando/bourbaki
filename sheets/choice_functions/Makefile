@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 choice_functions.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > choice_functions.tex
 
-choice_functions.pdf: ../../*.tex ../../trademark.pdf *.tex choice_functions.tex graph.pdf
+choice_functions.pdf: ../../*.tex ../../trademark.pdf choice_functions.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode choice_functions.tex
 	../../latexrun choice_functions.tex
 	make terms

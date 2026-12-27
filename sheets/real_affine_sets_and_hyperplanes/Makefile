@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 real_affine_sets_and_hyperplanes.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > real_affine_sets_and_hyperplanes.tex
 
-real_affine_sets_and_hyperplanes.pdf: ../../*.tex ../../trademark.pdf *.tex real_affine_sets_and_hyperplanes.tex graph.pdf
+real_affine_sets_and_hyperplanes.pdf: ../../*.tex ../../trademark.pdf real_affine_sets_and_hyperplanes.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode real_affine_sets_and_hyperplanes.tex
 	../../latexrun real_affine_sets_and_hyperplanes.tex
 	make terms

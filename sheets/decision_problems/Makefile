@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 decision_problems.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > decision_problems.tex
 
-decision_problems.pdf: ../../*.tex ../../trademark.pdf *.tex decision_problems.tex graph.pdf
+decision_problems.pdf: ../../*.tex ../../trademark.pdf decision_problems.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode decision_problems.tex
 	../../latexrun decision_problems.tex
 	make terms

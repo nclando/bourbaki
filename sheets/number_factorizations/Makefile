@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 number_factorizations.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > number_factorizations.tex
 
-number_factorizations.pdf: ../../*.tex ../../trademark.pdf *.tex number_factorizations.tex graph.pdf
+number_factorizations.pdf: ../../*.tex ../../trademark.pdf number_factorizations.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode number_factorizations.tex
 	../../latexrun number_factorizations.tex
 	make terms

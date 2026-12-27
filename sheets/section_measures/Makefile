@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 section_measures.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > section_measures.tex
 
-section_measures.pdf: ../../*.tex ../../trademark.pdf *.tex section_measures.tex graph.pdf
+section_measures.pdf: ../../*.tex ../../trademark.pdf section_measures.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode section_measures.tex
 	../../latexrun section_measures.tex
 	make terms

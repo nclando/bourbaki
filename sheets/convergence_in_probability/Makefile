@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 convergence_in_probability.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > convergence_in_probability.tex
 
-convergence_in_probability.pdf: ../../*.tex ../../trademark.pdf *.tex convergence_in_probability.tex graph.pdf
+convergence_in_probability.pdf: ../../*.tex ../../trademark.pdf convergence_in_probability.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode convergence_in_probability.tex
 	../../latexrun convergence_in_probability.tex
 	make terms

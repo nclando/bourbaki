@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 stochastic_dynamical_systems.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > stochastic_dynamical_systems.tex
 
-stochastic_dynamical_systems.pdf: ../../*.tex ../../trademark.pdf *.tex stochastic_dynamical_systems.tex graph.pdf
+stochastic_dynamical_systems.pdf: ../../*.tex ../../trademark.pdf stochastic_dynamical_systems.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode stochastic_dynamical_systems.tex
 	../../latexrun stochastic_dynamical_systems.tex
 	make terms

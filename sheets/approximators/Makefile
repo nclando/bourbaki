@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 approximators.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > approximators.tex
 
-approximators.pdf: ../../*.tex ../../trademark.pdf *.tex approximators.tex graph.pdf
+approximators.pdf: ../../*.tex ../../trademark.pdf approximators.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode approximators.tex
 	../../latexrun approximators.tex
 	make terms

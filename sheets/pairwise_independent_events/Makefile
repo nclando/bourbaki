@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 pairwise_independent_events.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > pairwise_independent_events.tex
 
-pairwise_independent_events.pdf: ../../*.tex ../../trademark.pdf *.tex pairwise_independent_events.tex graph.pdf
+pairwise_independent_events.pdf: ../../*.tex ../../trademark.pdf pairwise_independent_events.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode pairwise_independent_events.tex
 	../../latexrun pairwise_independent_events.tex
 	make terms

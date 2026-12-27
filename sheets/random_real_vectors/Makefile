@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 random_real_vectors.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > random_real_vectors.tex
 
-random_real_vectors.pdf: ../../*.tex ../../trademark.pdf *.tex random_real_vectors.tex graph.pdf
+random_real_vectors.pdf: ../../*.tex ../../trademark.pdf random_real_vectors.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode random_real_vectors.tex
 	../../latexrun random_real_vectors.tex
 	make terms

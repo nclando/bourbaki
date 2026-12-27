@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 matrix_trace.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > matrix_trace.tex
 
-matrix_trace.pdf: ../../*.tex ../../trademark.pdf *.tex matrix_trace.tex graph.pdf
+matrix_trace.pdf: ../../*.tex ../../trademark.pdf matrix_trace.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode matrix_trace.tex
 	../../latexrun matrix_trace.tex
 	make terms

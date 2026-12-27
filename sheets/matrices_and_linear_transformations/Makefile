@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 matrices_and_linear_transformations.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > matrices_and_linear_transformations.tex
 
-matrices_and_linear_transformations.pdf: ../../*.tex ../../trademark.pdf *.tex matrices_and_linear_transformations.tex graph.pdf
+matrices_and_linear_transformations.pdf: ../../*.tex ../../trademark.pdf matrices_and_linear_transformations.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode matrices_and_linear_transformations.tex
 	../../latexrun matrices_and_linear_transformations.tex
 	make terms

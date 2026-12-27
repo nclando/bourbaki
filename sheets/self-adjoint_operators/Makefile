@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 self-adjoint_operators.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > self-adjoint_operators.tex
 
-self-adjoint_operators.pdf: ../../*.tex ../../trademark.pdf *.tex self-adjoint_operators.tex graph.pdf
+self-adjoint_operators.pdf: ../../*.tex ../../trademark.pdf self-adjoint_operators.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode self-adjoint_operators.tex
 	../../latexrun self-adjoint_operators.tex
 	make terms

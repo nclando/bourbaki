@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 set_equality.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > set_equality.tex
 
-set_equality.pdf: ../../*.tex ../../trademark.pdf *.tex set_equality.tex graph.pdf
+set_equality.pdf: ../../*.tex ../../trademark.pdf set_equality.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode set_equality.tex
 	../../latexrun set_equality.tex
 	make terms

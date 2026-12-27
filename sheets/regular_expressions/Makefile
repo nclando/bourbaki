@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 regular_expressions.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > regular_expressions.tex
 
-regular_expressions.pdf: ../../*.tex ../../trademark.pdf *.tex regular_expressions.tex graph.pdf
+regular_expressions.pdf: ../../*.tex ../../trademark.pdf regular_expressions.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode regular_expressions.tex
 	../../latexrun regular_expressions.tex
 	make terms

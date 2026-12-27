@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 similarity_functions.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > similarity_functions.tex
 
-similarity_functions.pdf: ../../*.tex ../../trademark.pdf *.tex similarity_functions.tex graph.pdf
+similarity_functions.pdf: ../../*.tex ../../trademark.pdf similarity_functions.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode similarity_functions.tex
 	../../latexrun similarity_functions.tex
 	make terms

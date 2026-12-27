@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 product_distributions.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > product_distributions.tex
 
-product_distributions.pdf: ../../*.tex ../../trademark.pdf *.tex product_distributions.tex graph.pdf
+product_distributions.pdf: ../../*.tex ../../trademark.pdf product_distributions.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode product_distributions.tex
 	../../latexrun product_distributions.tex
 	make terms

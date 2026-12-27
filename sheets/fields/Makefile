@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 fields.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > fields.tex
 
-fields.pdf: ../../*.tex ../../trademark.pdf *.tex fields.tex graph.pdf
+fields.pdf: ../../*.tex ../../trademark.pdf fields.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode fields.tex
 	../../latexrun fields.tex
 	make terms

@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 multiple_knapsack_problems.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > multiple_knapsack_problems.tex
 
-multiple_knapsack_problems.pdf: ../../*.tex ../../trademark.pdf *.tex multiple_knapsack_problems.tex graph.pdf
+multiple_knapsack_problems.pdf: ../../*.tex ../../trademark.pdf multiple_knapsack_problems.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode multiple_knapsack_problems.tex
 	../../latexrun multiple_knapsack_problems.tex
 	make terms

@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 orders.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > orders.tex
 
-orders.pdf: ../../*.tex ../../trademark.pdf *.tex orders.tex graph.pdf
+orders.pdf: ../../*.tex ../../trademark.pdf orders.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode orders.tex
 	../../latexrun orders.tex
 	make terms

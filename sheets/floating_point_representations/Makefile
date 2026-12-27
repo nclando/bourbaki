@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 floating_point_representations.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > floating_point_representations.tex
 
-floating_point_representations.pdf: ../../*.tex ../../trademark.pdf *.tex floating_point_representations.tex graph.pdf
+floating_point_representations.pdf: ../../*.tex ../../trademark.pdf floating_point_representations.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode floating_point_representations.tex
 	../../latexrun floating_point_representations.tex
 	make terms

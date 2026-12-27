@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 matrix_determinant_of_inverses.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > matrix_determinant_of_inverses.tex
 
-matrix_determinant_of_inverses.pdf: ../../*.tex ../../trademark.pdf *.tex matrix_determinant_of_inverses.tex graph.pdf
+matrix_determinant_of_inverses.pdf: ../../*.tex ../../trademark.pdf matrix_determinant_of_inverses.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode matrix_determinant_of_inverses.tex
 	../../latexrun matrix_determinant_of_inverses.tex
 	make terms

@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 linear_functionals.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > linear_functionals.tex
 
-linear_functionals.pdf: ../../*.tex ../../trademark.pdf *.tex linear_functionals.tex graph.pdf
+linear_functionals.pdf: ../../*.tex ../../trademark.pdf linear_functionals.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode linear_functionals.tex
 	../../latexrun linear_functionals.tex
 	make terms

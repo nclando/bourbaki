@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 set_unions_and_intersections.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > set_unions_and_intersections.tex
 
-set_unions_and_intersections.pdf: ../../*.tex ../../trademark.pdf *.tex set_unions_and_intersections.tex graph.pdf
+set_unions_and_intersections.pdf: ../../*.tex ../../trademark.pdf set_unions_and_intersections.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode set_unions_and_intersections.tex
 	../../latexrun set_unions_and_intersections.tex
 	make terms

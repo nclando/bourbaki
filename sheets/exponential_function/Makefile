@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 exponential_function.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > exponential_function.tex
 
-exponential_function.pdf: ../../*.tex ../../trademark.pdf *.tex exponential_function.tex graph.pdf
+exponential_function.pdf: ../../*.tex ../../trademark.pdf exponential_function.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode exponential_function.tex
 	../../latexrun exponential_function.tex
 	make terms

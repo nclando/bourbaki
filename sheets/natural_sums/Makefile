@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 natural_sums.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > natural_sums.tex
 
-natural_sums.pdf: ../../*.tex ../../trademark.pdf *.tex natural_sums.tex graph.pdf
+natural_sums.pdf: ../../*.tex ../../trademark.pdf natural_sums.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode natural_sums.tex
 	../../latexrun natural_sums.tex
 	make terms

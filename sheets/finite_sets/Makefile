@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 finite_sets.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > finite_sets.tex
 
-finite_sets.pdf: ../../*.tex ../../trademark.pdf *.tex finite_sets.tex graph.pdf
+finite_sets.pdf: ../../*.tex ../../trademark.pdf finite_sets.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode finite_sets.tex
 	../../latexrun finite_sets.tex
 	make terms

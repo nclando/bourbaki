@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 real_series.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > real_series.tex
 
-real_series.pdf: ../../*.tex ../../trademark.pdf *.tex real_series.tex graph.pdf
+real_series.pdf: ../../*.tex ../../trademark.pdf real_series.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode real_series.tex
 	../../latexrun real_series.tex
 	make terms

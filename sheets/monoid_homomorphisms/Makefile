@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 monoid_homomorphisms.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > monoid_homomorphisms.tex
 
-monoid_homomorphisms.pdf: ../../*.tex ../../trademark.pdf *.tex monoid_homomorphisms.tex graph.pdf
+monoid_homomorphisms.pdf: ../../*.tex ../../trademark.pdf monoid_homomorphisms.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode monoid_homomorphisms.tex
 	../../latexrun monoid_homomorphisms.tex
 	make terms

@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 line_segments.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > line_segments.tex
 
-line_segments.pdf: ../../*.tex ../../trademark.pdf *.tex line_segments.tex graph.pdf
+line_segments.pdf: ../../*.tex ../../trademark.pdf line_segments.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode line_segments.tex
 	../../latexrun line_segments.tex
 	make terms

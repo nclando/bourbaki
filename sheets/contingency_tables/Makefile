@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 contingency_tables.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > contingency_tables.tex
 
-contingency_tables.pdf: ../../*.tex ../../trademark.pdf *.tex contingency_tables.tex graph.pdf
+contingency_tables.pdf: ../../*.tex ../../trademark.pdf contingency_tables.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode contingency_tables.tex
 	../../latexrun contingency_tables.tex
 	make terms

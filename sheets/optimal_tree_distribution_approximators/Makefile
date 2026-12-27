@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 optimal_tree_distribution_approximators.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > optimal_tree_distribution_approximators.tex
 
-optimal_tree_distribution_approximators.pdf: ../../*.tex ../../trademark.pdf *.tex optimal_tree_distribution_approximators.tex graph.pdf
+optimal_tree_distribution_approximators.pdf: ../../*.tex ../../trademark.pdf optimal_tree_distribution_approximators.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode optimal_tree_distribution_approximators.tex
 	../../latexrun optimal_tree_distribution_approximators.tex
 	make terms

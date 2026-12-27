@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 natural_arithmetic.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > natural_arithmetic.tex
 
-natural_arithmetic.pdf: ../../*.tex ../../trademark.pdf *.tex natural_arithmetic.tex graph.pdf
+natural_arithmetic.pdf: ../../*.tex ../../trademark.pdf natural_arithmetic.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode natural_arithmetic.tex
 	../../latexrun natural_arithmetic.tex
 	make terms

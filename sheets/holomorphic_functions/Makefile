@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 holomorphic_functions.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > holomorphic_functions.tex
 
-holomorphic_functions.pdf: ../../*.tex ../../trademark.pdf *.tex holomorphic_functions.tex graph.pdf
+holomorphic_functions.pdf: ../../*.tex ../../trademark.pdf holomorphic_functions.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode holomorphic_functions.tex
 	../../latexrun holomorphic_functions.tex
 	make terms

@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 resource_allocation_problems.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > resource_allocation_problems.tex
 
-resource_allocation_problems.pdf: ../../*.tex ../../trademark.pdf *.tex resource_allocation_problems.tex graph.pdf
+resource_allocation_problems.pdf: ../../*.tex ../../trademark.pdf resource_allocation_problems.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode resource_allocation_problems.tex
 	../../latexrun resource_allocation_problems.tex
 	make terms

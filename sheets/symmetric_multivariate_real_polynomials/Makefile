@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 symmetric_multivariate_real_polynomials.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > symmetric_multivariate_real_polynomials.tex
 
-symmetric_multivariate_real_polynomials.pdf: ../../*.tex ../../trademark.pdf *.tex symmetric_multivariate_real_polynomials.tex graph.pdf
+symmetric_multivariate_real_polynomials.pdf: ../../*.tex ../../trademark.pdf symmetric_multivariate_real_polynomials.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode symmetric_multivariate_real_polynomials.tex
 	../../latexrun symmetric_multivariate_real_polynomials.tex
 	make terms

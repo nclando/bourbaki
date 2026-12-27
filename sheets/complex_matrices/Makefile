@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 complex_matrices.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > complex_matrices.tex
 
-complex_matrices.pdf: ../../*.tex ../../trademark.pdf *.tex complex_matrices.tex graph.pdf
+complex_matrices.pdf: ../../*.tex ../../trademark.pdf complex_matrices.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode complex_matrices.tex
 	../../latexrun complex_matrices.tex
 	make terms

@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 letters.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > letters.tex
 
-letters.pdf: ../../*.tex ../../trademark.pdf *.tex letters.tex graph.pdf
+letters.pdf: ../../*.tex ../../trademark.pdf letters.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode letters.tex
 	../../latexrun letters.tex
 	make terms

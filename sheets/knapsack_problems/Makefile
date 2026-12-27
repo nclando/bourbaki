@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 knapsack_problems.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > knapsack_problems.tex
 
-knapsack_problems.pdf: ../../*.tex ../../trademark.pdf *.tex knapsack_problems.tex graph.pdf
+knapsack_problems.pdf: ../../*.tex ../../trademark.pdf knapsack_problems.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode knapsack_problems.tex
 	../../latexrun knapsack_problems.tex
 	make terms

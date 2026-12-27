@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 digital_symbols.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > digital_symbols.tex
 
-digital_symbols.pdf: ../../*.tex ../../trademark.pdf *.tex digital_symbols.tex graph.pdf
+digital_symbols.pdf: ../../*.tex ../../trademark.pdf digital_symbols.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode digital_symbols.tex
 	../../latexrun digital_symbols.tex
 	make terms

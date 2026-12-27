@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 conditional_densities.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > conditional_densities.tex
 
-conditional_densities.pdf: ../../*.tex ../../trademark.pdf *.tex conditional_densities.tex graph.pdf
+conditional_densities.pdf: ../../*.tex ../../trademark.pdf conditional_densities.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode conditional_densities.tex
 	../../latexrun conditional_densities.tex
 	make terms

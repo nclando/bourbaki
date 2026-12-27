@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 preferences.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > preferences.tex
 
-preferences.pdf: ../../*.tex ../../trademark.pdf *.tex preferences.tex graph.pdf
+preferences.pdf: ../../*.tex ../../trademark.pdf preferences.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode preferences.tex
 	../../latexrun preferences.tex
 	make terms

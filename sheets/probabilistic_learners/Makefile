@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 probabilistic_learners.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > probabilistic_learners.tex
 
-probabilistic_learners.pdf: ../../*.tex ../../trademark.pdf *.tex probabilistic_learners.tex graph.pdf
+probabilistic_learners.pdf: ../../*.tex ../../trademark.pdf probabilistic_learners.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode probabilistic_learners.tex
 	../../latexrun probabilistic_learners.tex
 	make terms

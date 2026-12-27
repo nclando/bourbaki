@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 group_kernels.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > group_kernels.tex
 
-group_kernels.pdf: ../../*.tex ../../trademark.pdf *.tex group_kernels.tex graph.pdf
+group_kernels.pdf: ../../*.tex ../../trademark.pdf group_kernels.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode group_kernels.tex
 	../../latexrun group_kernels.tex
 	make terms

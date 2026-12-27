@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 probability_vectors.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > probability_vectors.tex
 
-probability_vectors.pdf: ../../*.tex ../../trademark.pdf *.tex probability_vectors.tex graph.pdf
+probability_vectors.pdf: ../../*.tex ../../trademark.pdf probability_vectors.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode probability_vectors.tex
 	../../latexrun probability_vectors.tex
 	make terms

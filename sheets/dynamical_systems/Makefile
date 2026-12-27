@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 dynamical_systems.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > dynamical_systems.tex
 
-dynamical_systems.pdf: ../../*.tex ../../trademark.pdf *.tex dynamical_systems.tex graph.pdf
+dynamical_systems.pdf: ../../*.tex ../../trademark.pdf dynamical_systems.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode dynamical_systems.tex
 	../../latexrun dynamical_systems.tex
 	make terms

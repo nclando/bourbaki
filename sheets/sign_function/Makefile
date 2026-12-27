@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 sign_function.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > sign_function.tex
 
-sign_function.pdf: ../../*.tex ../../trademark.pdf *.tex sign_function.tex graph.pdf
+sign_function.pdf: ../../*.tex ../../trademark.pdf sign_function.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode sign_function.tex
 	../../latexrun sign_function.tex
 	make terms

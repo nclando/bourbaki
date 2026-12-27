@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 multiobjective_optimization_problems.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > multiobjective_optimization_problems.tex
 
-multiobjective_optimization_problems.pdf: ../../*.tex ../../trademark.pdf *.tex multiobjective_optimization_problems.tex graph.pdf
+multiobjective_optimization_problems.pdf: ../../*.tex ../../trademark.pdf multiobjective_optimization_problems.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode multiobjective_optimization_problems.tex
 	../../latexrun multiobjective_optimization_problems.tex
 	make terms

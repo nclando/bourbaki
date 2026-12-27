@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 empirical_error_minimizers.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > empirical_error_minimizers.tex
 
-empirical_error_minimizers.pdf: ../../*.tex ../../trademark.pdf *.tex empirical_error_minimizers.tex graph.pdf
+empirical_error_minimizers.pdf: ../../*.tex ../../trademark.pdf empirical_error_minimizers.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode empirical_error_minimizers.tex
 	../../latexrun empirical_error_minimizers.tex
 	make terms

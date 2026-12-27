@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 independent_event_sigma_algebras.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > independent_event_sigma_algebras.tex
 
-independent_event_sigma_algebras.pdf: ../../*.tex ../../trademark.pdf *.tex independent_event_sigma_algebras.tex graph.pdf
+independent_event_sigma_algebras.pdf: ../../*.tex ../../trademark.pdf independent_event_sigma_algebras.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode independent_event_sigma_algebras.tex
 	../../latexrun independent_event_sigma_algebras.tex
 	make terms

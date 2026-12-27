@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 area.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > area.tex
 
-area.pdf: ../../*.tex ../../trademark.pdf *.tex area.tex graph.pdf
+area.pdf: ../../*.tex ../../trademark.pdf area.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode area.tex
 	../../latexrun area.tex
 	make terms

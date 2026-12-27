@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 size_of_direct_products.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > size_of_direct_products.tex
 
-size_of_direct_products.pdf: ../../*.tex ../../trademark.pdf *.tex size_of_direct_products.tex graph.pdf
+size_of_direct_products.pdf: ../../*.tex ../../trademark.pdf size_of_direct_products.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode size_of_direct_products.tex
 	../../latexrun size_of_direct_products.tex
 	make terms

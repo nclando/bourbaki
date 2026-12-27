@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 real_matrix_rank.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > real_matrix_rank.tex
 
-real_matrix_rank.pdf: ../../*.tex ../../trademark.pdf *.tex real_matrix_rank.tex graph.pdf
+real_matrix_rank.pdf: ../../*.tex ../../trademark.pdf real_matrix_rank.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode real_matrix_rank.tex
 	../../latexrun real_matrix_rank.tex
 	make terms

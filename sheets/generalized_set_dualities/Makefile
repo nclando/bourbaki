@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 generalized_set_dualities.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > generalized_set_dualities.tex
 
-generalized_set_dualities.pdf: ../../*.tex ../../trademark.pdf *.tex generalized_set_dualities.tex graph.pdf
+generalized_set_dualities.pdf: ../../*.tex ../../trademark.pdf generalized_set_dualities.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode generalized_set_dualities.tex
 	../../latexrun generalized_set_dualities.tex
 	make terms

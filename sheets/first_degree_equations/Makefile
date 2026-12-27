@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 first_degree_equations.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > first_degree_equations.tex
 
-first_degree_equations.pdf: ../../*.tex ../../trademark.pdf *.tex first_degree_equations.tex graph.pdf
+first_degree_equations.pdf: ../../*.tex ../../trademark.pdf first_degree_equations.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode first_degree_equations.tex
 	../../latexrun first_degree_equations.tex
 	make terms

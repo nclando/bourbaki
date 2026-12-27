@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 subset_sum_problems.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > subset_sum_problems.tex
 
-subset_sum_problems.pdf: ../../*.tex ../../trademark.pdf *.tex subset_sum_problems.tex graph.pdf
+subset_sum_problems.pdf: ../../*.tex ../../trademark.pdf subset_sum_problems.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode subset_sum_problems.tex
 	../../latexrun subset_sum_problems.tex
 	make terms

@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 powers_and_unions.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > powers_and_unions.tex
 
-powers_and_unions.pdf: ../../*.tex ../../trademark.pdf *.tex powers_and_unions.tex graph.pdf
+powers_and_unions.pdf: ../../*.tex ../../trademark.pdf powers_and_unions.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode powers_and_unions.tex
 	../../latexrun powers_and_unions.tex
 	make terms

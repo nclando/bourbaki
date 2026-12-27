@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 multiway_classification_models.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > multiway_classification_models.tex
 
-multiway_classification_models.pdf: ../../*.tex ../../trademark.pdf *.tex multiway_classification_models.tex graph.pdf
+multiway_classification_models.pdf: ../../*.tex ../../trademark.pdf multiway_classification_models.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode multiway_classification_models.tex
 	../../latexrun multiway_classification_models.tex
 	make terms

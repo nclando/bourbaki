@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 spanning_trees.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > spanning_trees.tex
 
-spanning_trees.pdf: ../../*.tex ../../trademark.pdf *.tex spanning_trees.tex graph.pdf
+spanning_trees.pdf: ../../*.tex ../../trademark.pdf spanning_trees.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode spanning_trees.tex
 	../../latexrun spanning_trees.tex
 	make terms

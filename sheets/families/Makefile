@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 families.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > families.tex
 
-families.pdf: ../../*.tex ../../trademark.pdf *.tex families.tex graph.pdf
+families.pdf: ../../*.tex ../../trademark.pdf families.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode families.tex
 	../../latexrun families.tex
 	make terms

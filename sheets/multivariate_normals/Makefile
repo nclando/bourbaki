@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 multivariate_normals.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > multivariate_normals.tex
 
-multivariate_normals.pdf: ../../*.tex ../../trademark.pdf *.tex multivariate_normals.tex graph.pdf
+multivariate_normals.pdf: ../../*.tex ../../trademark.pdf multivariate_normals.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode multivariate_normals.tex
 	../../latexrun multivariate_normals.tex
 	make terms

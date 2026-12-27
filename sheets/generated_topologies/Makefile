@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 generated_topologies.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > generated_topologies.tex
 
-generated_topologies.pdf: ../../*.tex ../../trademark.pdf *.tex generated_topologies.tex graph.pdf
+generated_topologies.pdf: ../../*.tex ../../trademark.pdf generated_topologies.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode generated_topologies.tex
 	../../latexrun generated_topologies.tex
 	make terms

@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 real_convex_hulls.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > real_convex_hulls.tex
 
-real_convex_hulls.pdf: ../../*.tex ../../trademark.pdf *.tex real_convex_hulls.tex graph.pdf
+real_convex_hulls.pdf: ../../*.tex ../../trademark.pdf real_convex_hulls.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode real_convex_hulls.tex
 	../../latexrun real_convex_hulls.tex
 	make terms

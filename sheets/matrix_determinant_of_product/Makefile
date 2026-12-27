@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 matrix_determinant_of_product.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > matrix_determinant_of_product.tex
 
-matrix_determinant_of_product.pdf: ../../*.tex ../../trademark.pdf *.tex matrix_determinant_of_product.tex graph.pdf
+matrix_determinant_of_product.pdf: ../../*.tex ../../trademark.pdf matrix_determinant_of_product.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode matrix_determinant_of_product.tex
 	../../latexrun matrix_determinant_of_product.tex
 	make terms

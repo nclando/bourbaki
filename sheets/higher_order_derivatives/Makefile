@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 higher_order_derivatives.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > higher_order_derivatives.tex
 
-higher_order_derivatives.pdf: ../../*.tex ../../trademark.pdf *.tex higher_order_derivatives.tex graph.pdf
+higher_order_derivatives.pdf: ../../*.tex ../../trademark.pdf higher_order_derivatives.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode higher_order_derivatives.tex
 	../../latexrun higher_order_derivatives.tex
 	make terms

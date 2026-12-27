@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 hyperrectangles.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > hyperrectangles.tex
 
-hyperrectangles.pdf: ../../*.tex ../../trademark.pdf *.tex hyperrectangles.tex graph.pdf
+hyperrectangles.pdf: ../../*.tex ../../trademark.pdf hyperrectangles.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode hyperrectangles.tex
 	../../latexrun hyperrectangles.tex
 	make terms

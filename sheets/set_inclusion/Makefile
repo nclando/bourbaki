@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 set_inclusion.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > set_inclusion.tex
 
-set_inclusion.pdf: ../../*.tex ../../trademark.pdf *.tex set_inclusion.tex graph.pdf
+set_inclusion.pdf: ../../*.tex ../../trademark.pdf set_inclusion.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode set_inclusion.tex
 	../../latexrun set_inclusion.tex
 	make terms

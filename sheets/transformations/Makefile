@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 transformations.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > transformations.tex
 
-transformations.pdf: ../../*.tex ../../trademark.pdf *.tex transformations.tex graph.pdf
+transformations.pdf: ../../*.tex ../../trademark.pdf transformations.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode transformations.tex
 	../../latexrun transformations.tex
 	make terms

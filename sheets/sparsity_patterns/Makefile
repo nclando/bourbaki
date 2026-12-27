@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 sparsity_patterns.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > sparsity_patterns.tex
 
-sparsity_patterns.pdf: ../../*.tex ../../trademark.pdf *.tex sparsity_patterns.tex graph.pdf
+sparsity_patterns.pdf: ../../*.tex ../../trademark.pdf sparsity_patterns.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode sparsity_patterns.tex
 	../../latexrun sparsity_patterns.tex
 	make terms

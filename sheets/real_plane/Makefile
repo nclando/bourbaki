@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 real_plane.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > real_plane.tex
 
-real_plane.pdf: ../../*.tex ../../trademark.pdf *.tex real_plane.tex graph.pdf
+real_plane.pdf: ../../*.tex ../../trademark.pdf real_plane.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode real_plane.tex
 	../../latexrun real_plane.tex
 	make terms

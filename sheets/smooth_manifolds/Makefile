@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 smooth_manifolds.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > smooth_manifolds.tex
 
-smooth_manifolds.pdf: ../../*.tex ../../trademark.pdf *.tex smooth_manifolds.tex graph.pdf
+smooth_manifolds.pdf: ../../*.tex ../../trademark.pdf smooth_manifolds.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode smooth_manifolds.tex
 	../../latexrun smooth_manifolds.tex
 	make terms

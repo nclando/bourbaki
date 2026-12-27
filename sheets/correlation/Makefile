@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 correlation.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > correlation.tex
 
-correlation.pdf: ../../*.tex ../../trademark.pdf *.tex correlation.tex graph.pdf
+correlation.pdf: ../../*.tex ../../trademark.pdf correlation.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode correlation.tex
 	../../latexrun correlation.tex
 	make terms

@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 area_measure.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > area_measure.tex
 
-area_measure.pdf: ../../*.tex ../../trademark.pdf *.tex area_measure.tex graph.pdf
+area_measure.pdf: ../../*.tex ../../trademark.pdf area_measure.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode area_measure.tex
 	../../latexrun area_measure.tex
 	make terms

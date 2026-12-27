@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 marginal_probability_distributions.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > marginal_probability_distributions.tex
 
-marginal_probability_distributions.pdf: ../../*.tex ../../trademark.pdf *.tex marginal_probability_distributions.tex graph.pdf
+marginal_probability_distributions.pdf: ../../*.tex ../../trademark.pdf marginal_probability_distributions.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode marginal_probability_distributions.tex
 	../../latexrun marginal_probability_distributions.tex
 	make terms

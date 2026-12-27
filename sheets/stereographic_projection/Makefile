@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 stereographic_projection.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > stereographic_projection.tex
 
-stereographic_projection.pdf: ../../*.tex ../../trademark.pdf *.tex stereographic_projection.tex graph.pdf
+stereographic_projection.pdf: ../../*.tex ../../trademark.pdf stereographic_projection.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode stereographic_projection.tex
 	../../latexrun stereographic_projection.tex
 	make terms

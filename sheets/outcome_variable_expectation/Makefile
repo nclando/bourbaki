@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 outcome_variable_expectation.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > outcome_variable_expectation.tex
 
-outcome_variable_expectation.pdf: ../../*.tex ../../trademark.pdf *.tex outcome_variable_expectation.tex graph.pdf
+outcome_variable_expectation.pdf: ../../*.tex ../../trademark.pdf outcome_variable_expectation.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode outcome_variable_expectation.tex
 	../../latexrun outcome_variable_expectation.tex
 	make terms

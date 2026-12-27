@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 set_rings.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > set_rings.tex
 
-set_rings.pdf: ../../*.tex ../../trademark.pdf *.tex set_rings.tex graph.pdf
+set_rings.pdf: ../../*.tex ../../trademark.pdf set_rings.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode set_rings.tex
 	../../latexrun set_rings.tex
 	make terms

@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 set_numbers_and_arithmetic.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > set_numbers_and_arithmetic.tex
 
-set_numbers_and_arithmetic.pdf: ../../*.tex ../../trademark.pdf *.tex set_numbers_and_arithmetic.tex graph.pdf
+set_numbers_and_arithmetic.pdf: ../../*.tex ../../trademark.pdf set_numbers_and_arithmetic.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode set_numbers_and_arithmetic.tex
 	../../latexrun set_numbers_and_arithmetic.tex
 	make terms

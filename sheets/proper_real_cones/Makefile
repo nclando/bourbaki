@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 proper_real_cones.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > proper_real_cones.tex
 
-proper_real_cones.pdf: ../../*.tex ../../trademark.pdf *.tex proper_real_cones.tex graph.pdf
+proper_real_cones.pdf: ../../*.tex ../../trademark.pdf proper_real_cones.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode proper_real_cones.tex
 	../../latexrun proper_real_cones.tex
 	make terms

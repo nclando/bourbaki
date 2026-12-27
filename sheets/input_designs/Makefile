@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 input_designs.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > input_designs.tex
 
-input_designs.pdf: ../../*.tex ../../trademark.pdf *.tex input_designs.tex graph.pdf
+input_designs.pdf: ../../*.tex ../../trademark.pdf input_designs.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode input_designs.tex
 	../../latexrun input_designs.tex
 	make terms

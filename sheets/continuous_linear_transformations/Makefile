@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 continuous_linear_transformations.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > continuous_linear_transformations.tex
 
-continuous_linear_transformations.pdf: ../../*.tex ../../trademark.pdf *.tex continuous_linear_transformations.tex graph.pdf
+continuous_linear_transformations.pdf: ../../*.tex ../../trademark.pdf continuous_linear_transformations.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode continuous_linear_transformations.tex
 	../../latexrun continuous_linear_transformations.tex
 	make terms

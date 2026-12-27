@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 real_general_linear_groups.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > real_general_linear_groups.tex
 
-real_general_linear_groups.pdf: ../../*.tex ../../trademark.pdf *.tex real_general_linear_groups.tex graph.pdf
+real_general_linear_groups.pdf: ../../*.tex ../../trademark.pdf real_general_linear_groups.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode real_general_linear_groups.tex
 	../../latexrun real_general_linear_groups.tex
 	make terms

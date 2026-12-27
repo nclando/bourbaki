@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 group_generators.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > group_generators.tex
 
-group_generators.pdf: ../../*.tex ../../trademark.pdf *.tex group_generators.tex graph.pdf
+group_generators.pdf: ../../*.tex ../../trademark.pdf group_generators.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode group_generators.tex
 	../../latexrun group_generators.tex
 	make terms

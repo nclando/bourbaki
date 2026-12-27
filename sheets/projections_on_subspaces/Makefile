@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 projections_on_subspaces.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > projections_on_subspaces.tex
 
-projections_on_subspaces.pdf: ../../*.tex ../../trademark.pdf *.tex projections_on_subspaces.tex graph.pdf
+projections_on_subspaces.pdf: ../../*.tex ../../trademark.pdf projections_on_subspaces.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode projections_on_subspaces.tex
 	../../latexrun projections_on_subspaces.tex
 	make terms

@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 empirical_distribution_of_a_dataset.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > empirical_distribution_of_a_dataset.tex
 
-empirical_distribution_of_a_dataset.pdf: ../../*.tex ../../trademark.pdf *.tex empirical_distribution_of_a_dataset.tex graph.pdf
+empirical_distribution_of_a_dataset.pdf: ../../*.tex ../../trademark.pdf empirical_distribution_of_a_dataset.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode empirical_distribution_of_a_dataset.tex
 	../../latexrun empirical_distribution_of_a_dataset.tex
 	make terms

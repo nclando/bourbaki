@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 derivatives_of_scalar_multiples.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > derivatives_of_scalar_multiples.tex
 
-derivatives_of_scalar_multiples.pdf: ../../*.tex ../../trademark.pdf *.tex derivatives_of_scalar_multiples.tex graph.pdf
+derivatives_of_scalar_multiples.pdf: ../../*.tex ../../trademark.pdf derivatives_of_scalar_multiples.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode derivatives_of_scalar_multiples.tex
 	../../latexrun derivatives_of_scalar_multiples.tex
 	make terms

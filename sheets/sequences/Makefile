@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 sequences.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > sequences.tex
 
-sequences.pdf: ../../*.tex ../../trademark.pdf *.tex sequences.tex graph.pdf
+sequences.pdf: ../../*.tex ../../trademark.pdf sequences.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode sequences.tex
 	../../latexrun sequences.tex
 	make terms

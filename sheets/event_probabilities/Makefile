@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 event_probabilities.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > event_probabilities.tex
 
-event_probabilities.pdf: ../../*.tex ../../trademark.pdf *.tex event_probabilities.tex graph.pdf
+event_probabilities.pdf: ../../*.tex ../../trademark.pdf event_probabilities.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode event_probabilities.tex
 	../../latexrun event_probabilities.tex
 	make terms

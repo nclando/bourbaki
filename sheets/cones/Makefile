@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 cones.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > cones.tex
 
-cones.pdf: ../../*.tex ../../trademark.pdf *.tex cones.tex graph.pdf
+cones.pdf: ../../*.tex ../../trademark.pdf cones.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode cones.tex
 	../../latexrun cones.tex
 	make terms

@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 uncertain_decisions.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > uncertain_decisions.tex
 
-uncertain_decisions.pdf: ../../*.tex ../../trademark.pdf *.tex uncertain_decisions.tex graph.pdf
+uncertain_decisions.pdf: ../../*.tex ../../trademark.pdf uncertain_decisions.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode uncertain_decisions.tex
 	../../latexrun uncertain_decisions.tex
 	make terms

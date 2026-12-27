@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 real_integral_additivity.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > real_integral_additivity.tex
 
-real_integral_additivity.pdf: ../../*.tex ../../trademark.pdf *.tex real_integral_additivity.tex graph.pdf
+real_integral_additivity.pdf: ../../*.tex ../../trademark.pdf real_integral_additivity.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode real_integral_additivity.tex
 	../../latexrun real_integral_additivity.tex
 	make terms

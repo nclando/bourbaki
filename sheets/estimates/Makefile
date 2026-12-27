@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 estimates.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > estimates.tex
 
-estimates.pdf: ../../*.tex ../../trademark.pdf *.tex estimates.tex graph.pdf
+estimates.pdf: ../../*.tex ../../trademark.pdf estimates.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode estimates.tex
 	../../latexrun estimates.tex
 	make terms

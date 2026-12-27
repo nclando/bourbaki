@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 geometric_series.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > geometric_series.tex
 
-geometric_series.pdf: ../../*.tex ../../trademark.pdf *.tex geometric_series.tex graph.pdf
+geometric_series.pdf: ../../*.tex ../../trademark.pdf geometric_series.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode geometric_series.tex
 	../../latexrun geometric_series.tex
 	make terms

@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 outcome_variable_covariance.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > outcome_variable_covariance.tex
 
-outcome_variable_covariance.pdf: ../../*.tex ../../trademark.pdf *.tex outcome_variable_covariance.tex graph.pdf
+outcome_variable_covariance.pdf: ../../*.tex ../../trademark.pdf outcome_variable_covariance.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode outcome_variable_covariance.tex
 	../../latexrun outcome_variable_covariance.tex
 	make terms

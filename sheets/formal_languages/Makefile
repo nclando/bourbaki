@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 formal_languages.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > formal_languages.tex
 
-formal_languages.pdf: ../../*.tex ../../trademark.pdf *.tex formal_languages.tex graph.pdf
+formal_languages.pdf: ../../*.tex ../../trademark.pdf formal_languages.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode formal_languages.tex
 	../../latexrun formal_languages.tex
 	make terms

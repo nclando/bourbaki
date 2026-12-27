@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 codes.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > codes.tex
 
-codes.pdf: ../../*.tex ../../trademark.pdf *.tex codes.tex graph.pdf
+codes.pdf: ../../*.tex ../../trademark.pdf codes.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode codes.tex
 	../../latexrun codes.tex
 	make terms

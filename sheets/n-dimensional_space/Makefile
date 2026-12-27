@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 n-dimensional_space.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > n-dimensional_space.tex
 
-n-dimensional_space.pdf: ../../*.tex ../../trademark.pdf *.tex n-dimensional_space.tex graph.pdf
+n-dimensional_space.pdf: ../../*.tex ../../trademark.pdf n-dimensional_space.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode n-dimensional_space.tex
 	../../latexrun n-dimensional_space.tex
 	make terms

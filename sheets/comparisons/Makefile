@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 comparisons.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > comparisons.tex
 
-comparisons.pdf: ../../*.tex ../../trademark.pdf *.tex comparisons.tex graph.pdf
+comparisons.pdf: ../../*.tex ../../trademark.pdf comparisons.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode comparisons.tex
 	../../latexrun comparisons.tex
 	make terms

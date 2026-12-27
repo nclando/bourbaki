@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 autoencoders.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > autoencoders.tex
 
-autoencoders.pdf: ../../*.tex ../../trademark.pdf *.tex autoencoders.tex graph.pdf
+autoencoders.pdf: ../../*.tex ../../trademark.pdf autoencoders.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode autoencoders.tex
 	../../latexrun autoencoders.tex
 	make terms

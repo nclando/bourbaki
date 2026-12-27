@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 interval_partitions.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > interval_partitions.tex
 
-interval_partitions.pdf: ../../*.tex ../../trademark.pdf *.tex interval_partitions.tex graph.pdf
+interval_partitions.pdf: ../../*.tex ../../trademark.pdf interval_partitions.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode interval_partitions.tex
 	../../latexrun interval_partitions.tex
 	make terms

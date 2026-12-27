@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 objects.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > objects.tex
 
-objects.pdf: ../../*.tex ../../trademark.pdf *.tex objects.tex graph.pdf
+objects.pdf: ../../*.tex ../../trademark.pdf objects.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode objects.tex
 	../../latexrun objects.tex
 	make terms

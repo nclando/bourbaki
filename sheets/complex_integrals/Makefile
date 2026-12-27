@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 complex_integrals.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > complex_integrals.tex
 
-complex_integrals.pdf: ../../*.tex ../../trademark.pdf *.tex complex_integrals.tex graph.pdf
+complex_integrals.pdf: ../../*.tex ../../trademark.pdf complex_integrals.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode complex_integrals.tex
 	../../latexrun complex_integrals.tex
 	make terms

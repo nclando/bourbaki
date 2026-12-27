@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 set_partitions.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > set_partitions.tex
 
-set_partitions.pdf: ../../*.tex ../../trademark.pdf *.tex set_partitions.tex graph.pdf
+set_partitions.pdf: ../../*.tex ../../trademark.pdf set_partitions.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode set_partitions.tex
 	../../latexrun set_partitions.tex
 	make terms

@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 matrix_similarity.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > matrix_similarity.tex
 
-matrix_similarity.pdf: ../../*.tex ../../trademark.pdf *.tex matrix_similarity.tex graph.pdf
+matrix_similarity.pdf: ../../*.tex ../../trademark.pdf matrix_similarity.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode matrix_similarity.tex
 	../../latexrun matrix_similarity.tex
 	make terms

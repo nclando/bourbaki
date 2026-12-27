@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 integer_parts.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > integer_parts.tex
 
-integer_parts.pdf: ../../*.tex ../../trademark.pdf *.tex integer_parts.tex graph.pdf
+integer_parts.pdf: ../../*.tex ../../trademark.pdf integer_parts.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode integer_parts.tex
 	../../latexrun integer_parts.tex
 	make terms

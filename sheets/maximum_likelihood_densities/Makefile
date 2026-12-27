@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 maximum_likelihood_densities.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > maximum_likelihood_densities.tex
 
-maximum_likelihood_densities.pdf: ../../*.tex ../../trademark.pdf *.tex maximum_likelihood_densities.tex graph.pdf
+maximum_likelihood_densities.pdf: ../../*.tex ../../trademark.pdf maximum_likelihood_densities.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode maximum_likelihood_densities.tex
 	../../latexrun maximum_likelihood_densities.tex
 	make terms

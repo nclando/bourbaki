@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 feature_maps.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > feature_maps.tex
 
-feature_maps.pdf: ../../*.tex ../../trademark.pdf *.tex feature_maps.tex graph.pdf
+feature_maps.pdf: ../../*.tex ../../trademark.pdf feature_maps.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode feature_maps.tex
 	../../latexrun feature_maps.tex
 	make terms

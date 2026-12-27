@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 affine_mMSE_estimators.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > affine_mMSE_estimators.tex
 
-affine_mMSE_estimators.pdf: ../../*.tex ../../trademark.pdf *.tex affine_mMSE_estimators.tex graph.pdf
+affine_mMSE_estimators.pdf: ../../*.tex ../../trademark.pdf affine_mMSE_estimators.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode affine_mMSE_estimators.tex
 	../../latexrun affine_mMSE_estimators.tex
 	make terms

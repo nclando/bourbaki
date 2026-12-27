@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 peano_axioms.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > peano_axioms.tex
 
-peano_axioms.pdf: ../../*.tex ../../trademark.pdf *.tex peano_axioms.tex graph.pdf
+peano_axioms.pdf: ../../*.tex ../../trademark.pdf peano_axioms.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode peano_axioms.tex
 	../../latexrun peano_axioms.tex
 	make terms

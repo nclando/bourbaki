@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 affine_transformations_of_real_convex_sets.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > affine_transformations_of_real_convex_sets.tex
 
-affine_transformations_of_real_convex_sets.pdf: ../../*.tex ../../trademark.pdf *.tex affine_transformations_of_real_convex_sets.tex graph.pdf
+affine_transformations_of_real_convex_sets.pdf: ../../*.tex ../../trademark.pdf affine_transformations_of_real_convex_sets.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode affine_transformations_of_real_convex_sets.tex
 	../../latexrun affine_transformations_of_real_convex_sets.tex
 	make terms

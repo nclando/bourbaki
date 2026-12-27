@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 involutions.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > involutions.tex
 
-involutions.pdf: ../../*.tex ../../trademark.pdf *.tex involutions.tex graph.pdf
+involutions.pdf: ../../*.tex ../../trademark.pdf involutions.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode involutions.tex
 	../../latexrun involutions.tex
 	make terms

@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 volume_measure.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > volume_measure.tex
 
-volume_measure.pdf: ../../*.tex ../../trademark.pdf *.tex volume_measure.tex graph.pdf
+volume_measure.pdf: ../../*.tex ../../trademark.pdf volume_measure.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode volume_measure.tex
 	../../latexrun volume_measure.tex
 	make terms

@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 real_matrix-vector_products.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > real_matrix-vector_products.tex
 
-real_matrix-vector_products.pdf: ../../*.tex ../../trademark.pdf *.tex real_matrix-vector_products.tex graph.pdf
+real_matrix-vector_products.pdf: ../../*.tex ../../trademark.pdf real_matrix-vector_products.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode real_matrix-vector_products.tex
 	../../latexrun real_matrix-vector_products.tex
 	make terms

@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 variational_autoencoders.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > variational_autoencoders.tex
 
-variational_autoencoders.pdf: ../../*.tex ../../trademark.pdf *.tex variational_autoencoders.tex graph.pdf
+variational_autoencoders.pdf: ../../*.tex ../../trademark.pdf variational_autoencoders.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode variational_autoencoders.tex
 	../../latexrun variational_autoencoders.tex
 	make terms

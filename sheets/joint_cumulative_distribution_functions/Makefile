@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 joint_cumulative_distribution_functions.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > joint_cumulative_distribution_functions.tex
 
-joint_cumulative_distribution_functions.pdf: ../../*.tex ../../trademark.pdf *.tex joint_cumulative_distribution_functions.tex graph.pdf
+joint_cumulative_distribution_functions.pdf: ../../*.tex ../../trademark.pdf joint_cumulative_distribution_functions.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode joint_cumulative_distribution_functions.tex
 	../../latexrun joint_cumulative_distribution_functions.tex
 	make terms

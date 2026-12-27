@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 classifier_examples.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > classifier_examples.tex
 
-classifier_examples.pdf: ../../*.tex ../../trademark.pdf *.tex classifier_examples.tex graph.pdf
+classifier_examples.pdf: ../../*.tex ../../trademark.pdf classifier_examples.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode classifier_examples.tex
 	../../latexrun classifier_examples.tex
 	make terms

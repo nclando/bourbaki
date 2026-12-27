@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 tree_normals.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > tree_normals.tex
 
-tree_normals.pdf: ../../*.tex ../../trademark.pdf *.tex tree_normals.tex graph.pdf
+tree_normals.pdf: ../../*.tex ../../trademark.pdf tree_normals.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode tree_normals.tex
 	../../latexrun tree_normals.tex
 	make terms

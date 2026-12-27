@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 successor_sets.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > successor_sets.tex
 
-successor_sets.pdf: ../../*.tex ../../trademark.pdf *.tex successor_sets.tex graph.pdf
+successor_sets.pdf: ../../*.tex ../../trademark.pdf successor_sets.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode successor_sets.tex
 	../../latexrun successor_sets.tex
 	make terms

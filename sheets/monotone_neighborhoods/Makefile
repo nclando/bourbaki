@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 monotone_neighborhoods.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > monotone_neighborhoods.tex
 
-monotone_neighborhoods.pdf: ../../*.tex ../../trademark.pdf *.tex monotone_neighborhoods.tex graph.pdf
+monotone_neighborhoods.pdf: ../../*.tex ../../trademark.pdf monotone_neighborhoods.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode monotone_neighborhoods.tex
 	../../latexrun monotone_neighborhoods.tex
 	make terms

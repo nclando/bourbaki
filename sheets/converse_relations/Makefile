@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 converse_relations.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > converse_relations.tex
 
-converse_relations.pdf: ../../*.tex ../../trademark.pdf *.tex converse_relations.tex graph.pdf
+converse_relations.pdf: ../../*.tex ../../trademark.pdf converse_relations.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode converse_relations.tex
 	../../latexrun converse_relations.tex
 	make terms

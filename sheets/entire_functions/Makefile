@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 entire_functions.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > entire_functions.tex
 
-entire_functions.pdf: ../../*.tex ../../trademark.pdf *.tex entire_functions.tex graph.pdf
+entire_functions.pdf: ../../*.tex ../../trademark.pdf entire_functions.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode entire_functions.tex
 	../../latexrun entire_functions.tex
 	make terms

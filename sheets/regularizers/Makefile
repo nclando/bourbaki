@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 regularizers.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > regularizers.tex
 
-regularizers.pdf: ../../*.tex ../../trademark.pdf *.tex regularizers.tex graph.pdf
+regularizers.pdf: ../../*.tex ../../trademark.pdf regularizers.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode regularizers.tex
 	../../latexrun regularizers.tex
 	make terms

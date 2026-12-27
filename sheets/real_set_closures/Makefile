@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 real_set_closures.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > real_set_closures.tex
 
-real_set_closures.pdf: ../../*.tex ../../trademark.pdf *.tex real_set_closures.tex graph.pdf
+real_set_closures.pdf: ../../*.tex ../../trademark.pdf real_set_closures.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode real_set_closures.tex
 	../../latexrun real_set_closures.tex
 	make terms

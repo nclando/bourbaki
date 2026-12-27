@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 sequential_decisions.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > sequential_decisions.tex
 
-sequential_decisions.pdf: ../../*.tex ../../trademark.pdf *.tex sequential_decisions.tex graph.pdf
+sequential_decisions.pdf: ../../*.tex ../../trademark.pdf sequential_decisions.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode sequential_decisions.tex
 	../../latexrun sequential_decisions.tex
 	make terms

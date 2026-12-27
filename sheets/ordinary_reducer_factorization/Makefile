@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 ordinary_reducer_factorization.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > ordinary_reducer_factorization.tex
 
-ordinary_reducer_factorization.pdf: ../../*.tex ../../trademark.pdf *.tex ordinary_reducer_factorization.tex graph.pdf
+ordinary_reducer_factorization.pdf: ../../*.tex ../../trademark.pdf ordinary_reducer_factorization.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode ordinary_reducer_factorization.tex
 	../../latexrun ordinary_reducer_factorization.tex
 	make terms

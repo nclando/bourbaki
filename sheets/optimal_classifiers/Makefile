@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 optimal_classifiers.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > optimal_classifiers.tex
 
-optimal_classifiers.pdf: ../../*.tex ../../trademark.pdf *.tex optimal_classifiers.tex graph.pdf
+optimal_classifiers.pdf: ../../*.tex ../../trademark.pdf optimal_classifiers.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode optimal_classifiers.tex
 	../../latexrun optimal_classifiers.tex
 	make terms

@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 real-valued_random_variable_expectation.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > real-valued_random_variable_expectation.tex
 
-real-valued_random_variable_expectation.pdf: ../../*.tex ../../trademark.pdf *.tex real-valued_random_variable_expectation.tex graph.pdf
+real-valued_random_variable_expectation.pdf: ../../*.tex ../../trademark.pdf real-valued_random_variable_expectation.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode real-valued_random_variable_expectation.tex
 	../../latexrun real-valued_random_variable_expectation.tex
 	make terms

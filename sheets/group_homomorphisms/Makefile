@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 group_homomorphisms.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > group_homomorphisms.tex
 
-group_homomorphisms.pdf: ../../*.tex ../../trademark.pdf *.tex group_homomorphisms.tex graph.pdf
+group_homomorphisms.pdf: ../../*.tex ../../trademark.pdf group_homomorphisms.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode group_homomorphisms.tex
 	../../latexrun group_homomorphisms.tex
 	make terms

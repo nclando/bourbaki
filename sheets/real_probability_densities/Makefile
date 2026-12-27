@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 real_probability_densities.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > real_probability_densities.tex
 
-real_probability_densities.pdf: ../../*.tex ../../trademark.pdf *.tex real_probability_densities.tex graph.pdf
+real_probability_densities.pdf: ../../*.tex ../../trademark.pdf real_probability_densities.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode real_probability_densities.tex
 	../../latexrun real_probability_densities.tex
 	make terms

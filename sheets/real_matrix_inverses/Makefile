@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 real_matrix_inverses.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > real_matrix_inverses.tex
 
-real_matrix_inverses.pdf: ../../*.tex ../../trademark.pdf *.tex real_matrix_inverses.tex graph.pdf
+real_matrix_inverses.pdf: ../../*.tex ../../trademark.pdf real_matrix_inverses.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode real_matrix_inverses.tex
 	../../latexrun real_matrix_inverses.tex
 	make terms

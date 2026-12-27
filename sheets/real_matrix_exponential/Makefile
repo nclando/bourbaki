@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 real_matrix_exponential.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > real_matrix_exponential.tex
 
-real_matrix_exponential.pdf: ../../*.tex ../../trademark.pdf *.tex real_matrix_exponential.tex graph.pdf
+real_matrix_exponential.pdf: ../../*.tex ../../trademark.pdf real_matrix_exponential.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode real_matrix_exponential.tex
 	../../latexrun real_matrix_exponential.tex
 	make terms

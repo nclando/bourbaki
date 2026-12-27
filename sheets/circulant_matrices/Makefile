@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 circulant_matrices.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > circulant_matrices.tex
 
-circulant_matrices.pdf: ../../*.tex ../../trademark.pdf *.tex circulant_matrices.tex graph.pdf
+circulant_matrices.pdf: ../../*.tex ../../trademark.pdf circulant_matrices.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode circulant_matrices.tex
 	../../latexrun circulant_matrices.tex
 	make terms

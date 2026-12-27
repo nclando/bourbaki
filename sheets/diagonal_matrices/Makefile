@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 diagonal_matrices.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > diagonal_matrices.tex
 
-diagonal_matrices.pdf: ../../*.tex ../../trademark.pdf *.tex diagonal_matrices.tex graph.pdf
+diagonal_matrices.pdf: ../../*.tex ../../trademark.pdf diagonal_matrices.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode diagonal_matrices.tex
 	../../latexrun diagonal_matrices.tex
 	make terms

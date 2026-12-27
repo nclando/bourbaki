@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 n-dimensional_lines.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > n-dimensional_lines.tex
 
-n-dimensional_lines.pdf: ../../*.tex ../../trademark.pdf *.tex n-dimensional_lines.tex graph.pdf
+n-dimensional_lines.pdf: ../../*.tex ../../trademark.pdf n-dimensional_lines.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode n-dimensional_lines.tex
 	../../latexrun n-dimensional_lines.tex
 	make terms

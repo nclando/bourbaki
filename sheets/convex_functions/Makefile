@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 convex_functions.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > convex_functions.tex
 
-convex_functions.pdf: ../../*.tex ../../trademark.pdf *.tex convex_functions.tex graph.pdf
+convex_functions.pdf: ../../*.tex ../../trademark.pdf convex_functions.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode convex_functions.tex
 	../../latexrun convex_functions.tex
 	make terms

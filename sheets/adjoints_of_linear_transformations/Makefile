@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 adjoints_of_linear_transformations.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > adjoints_of_linear_transformations.tex
 
-adjoints_of_linear_transformations.pdf: ../../*.tex ../../trademark.pdf *.tex adjoints_of_linear_transformations.tex graph.pdf
+adjoints_of_linear_transformations.pdf: ../../*.tex ../../trademark.pdf adjoints_of_linear_transformations.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode adjoints_of_linear_transformations.tex
 	../../latexrun adjoints_of_linear_transformations.tex
 	make terms

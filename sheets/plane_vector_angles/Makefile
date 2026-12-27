@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 plane_vector_angles.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > plane_vector_angles.tex
 
-plane_vector_angles.pdf: ../../*.tex ../../trademark.pdf *.tex plane_vector_angles.tex graph.pdf
+plane_vector_angles.pdf: ../../*.tex ../../trademark.pdf plane_vector_angles.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode plane_vector_angles.tex
 	../../latexrun plane_vector_angles.tex
 	make terms

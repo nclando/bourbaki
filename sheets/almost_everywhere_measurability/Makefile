@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 almost_everywhere_measurability.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > almost_everywhere_measurability.tex
 
-almost_everywhere_measurability.pdf: ../../*.tex ../../trademark.pdf *.tex almost_everywhere_measurability.tex graph.pdf
+almost_everywhere_measurability.pdf: ../../*.tex ../../trademark.pdf almost_everywhere_measurability.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode almost_everywhere_measurability.tex
 	../../latexrun almost_everywhere_measurability.tex
 	make terms

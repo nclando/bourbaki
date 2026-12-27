@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 vector_space_isomorphisms.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > vector_space_isomorphisms.tex
 
-vector_space_isomorphisms.pdf: ../../*.tex ../../trademark.pdf *.tex vector_space_isomorphisms.tex graph.pdf
+vector_space_isomorphisms.pdf: ../../*.tex ../../trademark.pdf vector_space_isomorphisms.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode vector_space_isomorphisms.tex
 	../../latexrun vector_space_isomorphisms.tex
 	make terms

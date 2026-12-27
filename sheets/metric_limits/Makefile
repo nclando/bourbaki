@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 metric_limits.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > metric_limits.tex
 
-metric_limits.pdf: ../../*.tex ../../trademark.pdf *.tex metric_limits.tex graph.pdf
+metric_limits.pdf: ../../*.tex ../../trademark.pdf metric_limits.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode metric_limits.tex
 	../../latexrun metric_limits.tex
 	make terms

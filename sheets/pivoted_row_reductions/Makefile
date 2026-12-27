@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 pivoted_row_reductions.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > pivoted_row_reductions.tex
 
-pivoted_row_reductions.pdf: ../../*.tex ../../trademark.pdf *.tex pivoted_row_reductions.tex graph.pdf
+pivoted_row_reductions.pdf: ../../*.tex ../../trademark.pdf pivoted_row_reductions.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode pivoted_row_reductions.tex
 	../../latexrun pivoted_row_reductions.tex
 	make terms

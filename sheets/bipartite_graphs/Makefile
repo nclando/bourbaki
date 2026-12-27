@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 bipartite_graphs.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > bipartite_graphs.tex
 
-bipartite_graphs.pdf: ../../*.tex ../../trademark.pdf *.tex bipartite_graphs.tex graph.pdf
+bipartite_graphs.pdf: ../../*.tex ../../trademark.pdf bipartite_graphs.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode bipartite_graphs.tex
 	../../latexrun bipartite_graphs.tex
 	make terms

@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 change-making_problems.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > change-making_problems.tex
 
-change-making_problems.pdf: ../../*.tex ../../trademark.pdf *.tex change-making_problems.tex graph.pdf
+change-making_problems.pdf: ../../*.tex ../../trademark.pdf change-making_problems.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode change-making_problems.tex
 	../../latexrun change-making_problems.tex
 	make terms

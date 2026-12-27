@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 joint_probability_matrices.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > joint_probability_matrices.tex
 
-joint_probability_matrices.pdf: ../../*.tex ../../trademark.pdf *.tex joint_probability_matrices.tex graph.pdf
+joint_probability_matrices.pdf: ../../*.tex ../../trademark.pdf joint_probability_matrices.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode joint_probability_matrices.tex
 	../../latexrun joint_probability_matrices.tex
 	make terms

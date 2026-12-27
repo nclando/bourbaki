@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 real_numbers.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > real_numbers.tex
 
-real_numbers.pdf: ../../*.tex ../../trademark.pdf *.tex real_numbers.tex graph.pdf
+real_numbers.pdf: ../../*.tex ../../trademark.pdf real_numbers.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode real_numbers.tex
 	../../latexrun real_numbers.tex
 	make terms

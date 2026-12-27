@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 semirings.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > semirings.tex
 
-semirings.pdf: ../../*.tex ../../trademark.pdf *.tex semirings.tex graph.pdf
+semirings.pdf: ../../*.tex ../../trademark.pdf semirings.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode semirings.tex
 	../../latexrun semirings.tex
 	make terms

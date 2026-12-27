@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 set_numbers.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > set_numbers.tex
 
-set_numbers.pdf: ../../*.tex ../../trademark.pdf *.tex set_numbers.tex graph.pdf
+set_numbers.pdf: ../../*.tex ../../trademark.pdf set_numbers.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode set_numbers.tex
 	../../latexrun set_numbers.tex
 	make terms

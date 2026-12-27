@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 minimum_residual_affine_sets.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > minimum_residual_affine_sets.tex
 
-minimum_residual_affine_sets.pdf: ../../*.tex ../../trademark.pdf *.tex minimum_residual_affine_sets.tex graph.pdf
+minimum_residual_affine_sets.pdf: ../../*.tex ../../trademark.pdf minimum_residual_affine_sets.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode minimum_residual_affine_sets.tex
 	../../latexrun minimum_residual_affine_sets.tex
 	make terms

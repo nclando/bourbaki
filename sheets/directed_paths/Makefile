@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 directed_paths.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > directed_paths.tex
 
-directed_paths.pdf: ../../*.tex ../../trademark.pdf *.tex directed_paths.tex graph.pdf
+directed_paths.pdf: ../../*.tex ../../trademark.pdf directed_paths.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode directed_paths.tex
 	../../latexrun directed_paths.tex
 	make terms

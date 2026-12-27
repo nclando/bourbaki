@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 cubes.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > cubes.tex
 
-cubes.pdf: ../../*.tex ../../trademark.pdf *.tex cubes.tex graph.pdf
+cubes.pdf: ../../*.tex ../../trademark.pdf cubes.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode cubes.tex
 	../../latexrun cubes.tex
 	make terms

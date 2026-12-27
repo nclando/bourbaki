@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 directed_graphs.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > directed_graphs.tex
 
-directed_graphs.pdf: ../../*.tex ../../trademark.pdf *.tex directed_graphs.tex graph.pdf
+directed_graphs.pdf: ../../*.tex ../../trademark.pdf directed_graphs.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode directed_graphs.tex
 	../../latexrun directed_graphs.tex
 	make terms

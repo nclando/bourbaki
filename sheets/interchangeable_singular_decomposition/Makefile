@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 interchangeable_singular_decomposition.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > interchangeable_singular_decomposition.tex
 
-interchangeable_singular_decomposition.pdf: ../../*.tex ../../trademark.pdf *.tex interchangeable_singular_decomposition.tex graph.pdf
+interchangeable_singular_decomposition.pdf: ../../*.tex ../../trademark.pdf interchangeable_singular_decomposition.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode interchangeable_singular_decomposition.tex
 	../../latexrun interchangeable_singular_decomposition.tex
 	make terms

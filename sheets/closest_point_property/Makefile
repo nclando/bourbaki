@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 closest_point_property.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > closest_point_property.tex
 
-closest_point_property.pdf: ../../*.tex ../../trademark.pdf *.tex closest_point_property.tex graph.pdf
+closest_point_property.pdf: ../../*.tex ../../trademark.pdf closest_point_property.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode closest_point_property.tex
 	../../latexrun closest_point_property.tex
 	make terms

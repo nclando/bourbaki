@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 least_upper_bounds.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > least_upper_bounds.tex
 
-least_upper_bounds.pdf: ../../*.tex ../../trademark.pdf *.tex least_upper_bounds.tex graph.pdf
+least_upper_bounds.pdf: ../../*.tex ../../trademark.pdf least_upper_bounds.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode least_upper_bounds.tex
 	../../latexrun least_upper_bounds.tex
 	make terms

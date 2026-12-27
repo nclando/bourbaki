@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 finite_measures.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > finite_measures.tex
 
-finite_measures.pdf: ../../*.tex ../../trademark.pdf *.tex finite_measures.tex graph.pdf
+finite_measures.pdf: ../../*.tex ../../trademark.pdf finite_measures.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode finite_measures.tex
 	../../latexrun finite_measures.tex
 	make terms

@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 prefix-free_codes.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > prefix-free_codes.tex
 
-prefix-free_codes.pdf: ../../*.tex ../../trademark.pdf *.tex prefix-free_codes.tex graph.pdf
+prefix-free_codes.pdf: ../../*.tex ../../trademark.pdf prefix-free_codes.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode prefix-free_codes.tex
 	../../latexrun prefix-free_codes.tex
 	make terms

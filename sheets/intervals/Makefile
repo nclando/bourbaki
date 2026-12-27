@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 intervals.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > intervals.tex
 
-intervals.pdf: ../../*.tex ../../trademark.pdf *.tex intervals.tex graph.pdf
+intervals.pdf: ../../*.tex ../../trademark.pdf intervals.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode intervals.tex
 	../../latexrun intervals.tex
 	make terms

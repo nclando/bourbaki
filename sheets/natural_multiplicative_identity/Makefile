@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 natural_multiplicative_identity.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > natural_multiplicative_identity.tex
 
-natural_multiplicative_identity.pdf: ../../*.tex ../../trademark.pdf *.tex natural_multiplicative_identity.tex graph.pdf
+natural_multiplicative_identity.pdf: ../../*.tex ../../trademark.pdf natural_multiplicative_identity.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode natural_multiplicative_identity.tex
 	../../latexrun natural_multiplicative_identity.tex
 	make terms

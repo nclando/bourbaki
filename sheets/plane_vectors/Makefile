@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 plane_vectors.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > plane_vectors.tex
 
-plane_vectors.pdf: ../../*.tex ../../trademark.pdf *.tex plane_vectors.tex graph.pdf
+plane_vectors.pdf: ../../*.tex ../../trademark.pdf plane_vectors.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode plane_vectors.tex
 	../../latexrun plane_vectors.tex
 	make terms

@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 real_open_sets.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > real_open_sets.tex
 
-real_open_sets.pdf: ../../*.tex ../../trademark.pdf *.tex real_open_sets.tex graph.pdf
+real_open_sets.pdf: ../../*.tex ../../trademark.pdf real_open_sets.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode real_open_sets.tex
 	../../latexrun real_open_sets.tex
 	make terms

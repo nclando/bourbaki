@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 real_matrix_range.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > real_matrix_range.tex
 
-real_matrix_range.pdf: ../../*.tex ../../trademark.pdf *.tex real_matrix_range.tex graph.pdf
+real_matrix_range.pdf: ../../*.tex ../../trademark.pdf real_matrix_range.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode real_matrix_range.tex
 	../../latexrun real_matrix_range.tex
 	make terms

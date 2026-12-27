@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 circular_coordinates.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > circular_coordinates.tex
 
-circular_coordinates.pdf: ../../*.tex ../../trademark.pdf *.tex circular_coordinates.tex graph.pdf
+circular_coordinates.pdf: ../../*.tex ../../trademark.pdf circular_coordinates.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode circular_coordinates.tex
 	../../latexrun circular_coordinates.tex
 	make terms

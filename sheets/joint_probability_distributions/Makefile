@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 joint_probability_distributions.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > joint_probability_distributions.tex
 
-joint_probability_distributions.pdf: ../../*.tex ../../trademark.pdf *.tex joint_probability_distributions.tex graph.pdf
+joint_probability_distributions.pdf: ../../*.tex ../../trademark.pdf joint_probability_distributions.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode joint_probability_distributions.tex
 	../../latexrun joint_probability_distributions.tex
 	make terms

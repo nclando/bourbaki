@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 function_growth_classes.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > function_growth_classes.tex
 
-function_growth_classes.pdf: ../../*.tex ../../trademark.pdf *.tex function_growth_classes.tex graph.pdf
+function_growth_classes.pdf: ../../*.tex ../../trademark.pdf function_growth_classes.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode function_growth_classes.tex
 	../../latexrun function_growth_classes.tex
 	make terms

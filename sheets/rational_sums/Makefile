@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 rational_sums.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > rational_sums.tex
 
-rational_sums.pdf: ../../*.tex ../../trademark.pdf *.tex rational_sums.tex graph.pdf
+rational_sums.pdf: ../../*.tex ../../trademark.pdf rational_sums.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode rational_sums.tex
 	../../latexrun rational_sums.tex
 	make terms

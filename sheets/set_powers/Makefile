@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 set_powers.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > set_powers.tex
 
-set_powers.pdf: ../../*.tex ../../trademark.pdf *.tex set_powers.tex graph.pdf
+set_powers.pdf: ../../*.tex ../../trademark.pdf set_powers.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode set_powers.tex
 	../../latexrun set_powers.tex
 	make terms

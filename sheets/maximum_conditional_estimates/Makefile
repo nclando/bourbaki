@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 maximum_conditional_estimates.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > maximum_conditional_estimates.tex
 
-maximum_conditional_estimates.pdf: ../../*.tex ../../trademark.pdf *.tex maximum_conditional_estimates.tex graph.pdf
+maximum_conditional_estimates.pdf: ../../*.tex ../../trademark.pdf maximum_conditional_estimates.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode maximum_conditional_estimates.tex
 	../../latexrun maximum_conditional_estimates.tex
 	make terms

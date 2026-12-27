@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 probabilistic_linear_model.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > probabilistic_linear_model.tex
 
-probabilistic_linear_model.pdf: ../../*.tex ../../trademark.pdf *.tex probabilistic_linear_model.tex graph.pdf
+probabilistic_linear_model.pdf: ../../*.tex ../../trademark.pdf probabilistic_linear_model.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode probabilistic_linear_model.tex
 	../../latexrun probabilistic_linear_model.tex
 	make terms

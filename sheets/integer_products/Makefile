@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 integer_products.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > integer_products.tex
 
-integer_products.pdf: ../../*.tex ../../trademark.pdf *.tex integer_products.tex graph.pdf
+integer_products.pdf: ../../*.tex ../../trademark.pdf integer_products.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode integer_products.tex
 	../../latexrun integer_products.tex
 	make terms

@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 real_function_graphs.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > real_function_graphs.tex
 
-real_function_graphs.pdf: ../../*.tex ../../trademark.pdf *.tex real_function_graphs.tex graph.pdf
+real_function_graphs.pdf: ../../*.tex ../../trademark.pdf real_function_graphs.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode real_function_graphs.tex
 	../../latexrun real_function_graphs.tex
 	make terms

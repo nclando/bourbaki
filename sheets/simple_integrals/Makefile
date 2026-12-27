@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 simple_integrals.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > simple_integrals.tex
 
-simple_integrals.pdf: ../../*.tex ../../trademark.pdf *.tex simple_integrals.tex graph.pdf
+simple_integrals.pdf: ../../*.tex ../../trademark.pdf simple_integrals.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode simple_integrals.tex
 	../../latexrun simple_integrals.tex
 	make terms

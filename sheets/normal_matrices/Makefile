@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 normal_matrices.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > normal_matrices.tex
 
-normal_matrices.pdf: ../../*.tex ../../trademark.pdf *.tex normal_matrices.tex graph.pdf
+normal_matrices.pdf: ../../*.tex ../../trademark.pdf normal_matrices.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode normal_matrices.tex
 	../../latexrun normal_matrices.tex
 	make terms

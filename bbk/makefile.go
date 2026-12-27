@@ -17,7 +17,7 @@ macros.tex: sheet.lit
 {{ .Config.Name }}.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > {{ .Config.Name }}.tex
 
-{{ .Config.Name }}.pdf: ../../*.tex ../../trademark.pdf *.tex {{ .Config.Name }}.tex graph.pdf
+{{ .Config.Name }}.pdf: ../../*.tex ../../trademark.pdf {{ .Config.Name }}.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode {{ .Config.Name }}.tex
 	../../latexrun {{ .Config.Name }}.tex
 	make terms

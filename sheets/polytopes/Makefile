@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 polytopes.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > polytopes.tex
 
-polytopes.pdf: ../../*.tex ../../trademark.pdf *.tex polytopes.tex graph.pdf
+polytopes.pdf: ../../*.tex ../../trademark.pdf polytopes.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode polytopes.tex
 	../../latexrun polytopes.tex
 	make terms

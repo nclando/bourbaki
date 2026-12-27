@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 eigenvalue_decomposition.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > eigenvalue_decomposition.tex
 
-eigenvalue_decomposition.pdf: ../../*.tex ../../trademark.pdf *.tex eigenvalue_decomposition.tex graph.pdf
+eigenvalue_decomposition.pdf: ../../*.tex ../../trademark.pdf eigenvalue_decomposition.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode eigenvalue_decomposition.tex
 	../../latexrun eigenvalue_decomposition.tex
 	make terms

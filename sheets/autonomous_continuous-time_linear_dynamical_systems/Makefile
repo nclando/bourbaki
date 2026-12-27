@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 autonomous_continuous-time_linear_dynamical_systems.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > autonomous_continuous-time_linear_dynamical_systems.tex
 
-autonomous_continuous-time_linear_dynamical_systems.pdf: ../../*.tex ../../trademark.pdf *.tex autonomous_continuous-time_linear_dynamical_systems.tex graph.pdf
+autonomous_continuous-time_linear_dynamical_systems.pdf: ../../*.tex ../../trademark.pdf autonomous_continuous-time_linear_dynamical_systems.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode autonomous_continuous-time_linear_dynamical_systems.tex
 	../../latexrun autonomous_continuous-time_linear_dynamical_systems.tex
 	make terms

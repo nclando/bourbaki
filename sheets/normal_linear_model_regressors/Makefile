@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 normal_linear_model_regressors.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > normal_linear_model_regressors.tex
 
-normal_linear_model_regressors.pdf: ../../*.tex ../../trademark.pdf *.tex normal_linear_model_regressors.tex graph.pdf
+normal_linear_model_regressors.pdf: ../../*.tex ../../trademark.pdf normal_linear_model_regressors.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode normal_linear_model_regressors.tex
 	../../latexrun normal_linear_model_regressors.tex
 	make terms

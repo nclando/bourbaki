@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 intersection_of_empty_set.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > intersection_of_empty_set.tex
 
-intersection_of_empty_set.pdf: ../../*.tex ../../trademark.pdf *.tex intersection_of_empty_set.tex graph.pdf
+intersection_of_empty_set.pdf: ../../*.tex ../../trademark.pdf intersection_of_empty_set.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode intersection_of_empty_set.tex
 	../../latexrun intersection_of_empty_set.tex
 	make terms

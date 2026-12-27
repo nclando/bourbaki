@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 second_derivatives.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > second_derivatives.tex
 
-second_derivatives.pdf: ../../*.tex ../../trademark.pdf *.tex second_derivatives.tex graph.pdf
+second_derivatives.pdf: ../../*.tex ../../trademark.pdf second_derivatives.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode second_derivatives.tex
 	../../latexrun second_derivatives.tex
 	make terms
