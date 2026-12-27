@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 quadratic_equation_solutions.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > quadratic_equation_solutions.tex
 
-quadratic_equation_solutions.pdf: ../../*.tex ../../trademark.pdf *.tex quadratic_equation_solutions.tex graph.pdf
+quadratic_equation_solutions.pdf: ../../*.tex ../../trademark.pdf quadratic_equation_solutions.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode quadratic_equation_solutions.tex
 	../../latexrun quadratic_equation_solutions.tex
 	make terms

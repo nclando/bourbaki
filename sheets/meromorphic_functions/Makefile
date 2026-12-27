@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 meromorphic_functions.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > meromorphic_functions.tex
 
-meromorphic_functions.pdf: ../../*.tex ../../trademark.pdf *.tex meromorphic_functions.tex graph.pdf
+meromorphic_functions.pdf: ../../*.tex ../../trademark.pdf meromorphic_functions.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode meromorphic_functions.tex
 	../../latexrun meromorphic_functions.tex
 	make terms

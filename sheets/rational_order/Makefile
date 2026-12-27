@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 rational_order.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > rational_order.tex
 
-rational_order.pdf: ../../*.tex ../../trademark.pdf *.tex rational_order.tex graph.pdf
+rational_order.pdf: ../../*.tex ../../trademark.pdf rational_order.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode rational_order.tex
 	../../latexrun rational_order.tex
 	make terms

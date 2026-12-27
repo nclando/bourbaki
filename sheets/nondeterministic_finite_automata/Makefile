@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 nondeterministic_finite_automata.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > nondeterministic_finite_automata.tex
 
-nondeterministic_finite_automata.pdf: ../../*.tex ../../trademark.pdf *.tex nondeterministic_finite_automata.tex graph.pdf
+nondeterministic_finite_automata.pdf: ../../*.tex ../../trademark.pdf nondeterministic_finite_automata.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode nondeterministic_finite_automata.tex
 	../../latexrun nondeterministic_finite_automata.tex
 	make terms

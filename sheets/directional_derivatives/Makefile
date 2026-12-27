@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 directional_derivatives.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > directional_derivatives.tex
 
-directional_derivatives.pdf: ../../*.tex ../../trademark.pdf *.tex directional_derivatives.tex graph.pdf
+directional_derivatives.pdf: ../../*.tex ../../trademark.pdf directional_derivatives.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode directional_derivatives.tex
 	../../latexrun directional_derivatives.tex
 	make terms

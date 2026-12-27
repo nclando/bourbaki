@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 matrices.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > matrices.tex
 
-matrices.pdf: ../../*.tex ../../trademark.pdf *.tex matrices.tex graph.pdf
+matrices.pdf: ../../*.tex ../../trademark.pdf matrices.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode matrices.tex
 	../../latexrun matrices.tex
 	make terms

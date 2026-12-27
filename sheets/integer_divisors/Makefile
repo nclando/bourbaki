@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 integer_divisors.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > integer_divisors.tex
 
-integer_divisors.pdf: ../../*.tex ../../trademark.pdf *.tex integer_divisors.tex graph.pdf
+integer_divisors.pdf: ../../*.tex ../../trademark.pdf integer_divisors.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode integer_divisors.tex
 	../../latexrun integer_divisors.tex
 	make terms

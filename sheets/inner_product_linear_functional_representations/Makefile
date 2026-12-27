@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 inner_product_linear_functional_representations.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > inner_product_linear_functional_representations.tex
 
-inner_product_linear_functional_representations.pdf: ../../*.tex ../../trademark.pdf *.tex inner_product_linear_functional_representations.tex graph.pdf
+inner_product_linear_functional_representations.pdf: ../../*.tex ../../trademark.pdf inner_product_linear_functional_representations.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode inner_product_linear_functional_representations.tex
 	../../latexrun inner_product_linear_functional_representations.tex
 	make terms

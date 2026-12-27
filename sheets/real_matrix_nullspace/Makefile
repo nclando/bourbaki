@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 real_matrix_nullspace.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > real_matrix_nullspace.tex
 
-real_matrix_nullspace.pdf: ../../*.tex ../../trademark.pdf *.tex real_matrix_nullspace.tex graph.pdf
+real_matrix_nullspace.pdf: ../../*.tex ../../trademark.pdf real_matrix_nullspace.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode real_matrix_nullspace.tex
 	../../latexrun real_matrix_nullspace.tex
 	make terms

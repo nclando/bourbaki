@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 categorical_outcome_variables.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > categorical_outcome_variables.tex
 
-categorical_outcome_variables.pdf: ../../*.tex ../../trademark.pdf *.tex categorical_outcome_variables.tex graph.pdf
+categorical_outcome_variables.pdf: ../../*.tex ../../trademark.pdf categorical_outcome_variables.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode categorical_outcome_variables.tex
 	../../latexrun categorical_outcome_variables.tex
 	make terms

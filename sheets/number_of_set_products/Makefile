@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 number_of_set_products.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > number_of_set_products.tex
 
-number_of_set_products.pdf: ../../*.tex ../../trademark.pdf *.tex number_of_set_products.tex graph.pdf
+number_of_set_products.pdf: ../../*.tex ../../trademark.pdf number_of_set_products.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode number_of_set_products.tex
 	../../latexrun number_of_set_products.tex
 	make terms

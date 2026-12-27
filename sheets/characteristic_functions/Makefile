@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 characteristic_functions.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > characteristic_functions.tex
 
-characteristic_functions.pdf: ../../*.tex ../../trademark.pdf *.tex characteristic_functions.tex graph.pdf
+characteristic_functions.pdf: ../../*.tex ../../trademark.pdf characteristic_functions.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode characteristic_functions.tex
 	../../latexrun characteristic_functions.tex
 	make terms

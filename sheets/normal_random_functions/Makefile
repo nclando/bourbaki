@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 normal_random_functions.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > normal_random_functions.tex
 
-normal_random_functions.pdf: ../../*.tex ../../trademark.pdf *.tex normal_random_functions.tex graph.pdf
+normal_random_functions.pdf: ../../*.tex ../../trademark.pdf normal_random_functions.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode normal_random_functions.tex
 	../../latexrun normal_random_functions.tex
 	make terms

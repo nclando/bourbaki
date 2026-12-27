@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 convex_sets.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > convex_sets.tex
 
-convex_sets.pdf: ../../*.tex ../../trademark.pdf *.tex convex_sets.tex graph.pdf
+convex_sets.pdf: ../../*.tex ../../trademark.pdf convex_sets.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode convex_sets.tex
 	../../latexrun convex_sets.tex
 	make terms

@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 complex_arithmetic.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > complex_arithmetic.tex
 
-complex_arithmetic.pdf: ../../*.tex ../../trademark.pdf *.tex complex_arithmetic.tex graph.pdf
+complex_arithmetic.pdf: ../../*.tex ../../trademark.pdf complex_arithmetic.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode complex_arithmetic.tex
 	../../latexrun complex_arithmetic.tex
 	make terms

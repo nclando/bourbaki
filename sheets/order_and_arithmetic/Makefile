@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 order_and_arithmetic.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > order_and_arithmetic.tex
 
-order_and_arithmetic.pdf: ../../*.tex ../../trademark.pdf *.tex order_and_arithmetic.tex graph.pdf
+order_and_arithmetic.pdf: ../../*.tex ../../trademark.pdf order_and_arithmetic.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode order_and_arithmetic.tex
 	../../latexrun order_and_arithmetic.tex
 	make terms

@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 distribution_families.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > distribution_families.tex
 
-distribution_families.pdf: ../../*.tex ../../trademark.pdf *.tex distribution_families.tex graph.pdf
+distribution_families.pdf: ../../*.tex ../../trademark.pdf distribution_families.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode distribution_families.tex
 	../../latexrun distribution_families.tex
 	make terms

@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 continuous-time_linear_dynamical_systems_with_inputs_and_outputs.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > continuous-time_linear_dynamical_systems_with_inputs_and_outputs.tex
 
-continuous-time_linear_dynamical_systems_with_inputs_and_outputs.pdf: ../../*.tex ../../trademark.pdf *.tex continuous-time_linear_dynamical_systems_with_inputs_and_outputs.tex graph.pdf
+continuous-time_linear_dynamical_systems_with_inputs_and_outputs.pdf: ../../*.tex ../../trademark.pdf continuous-time_linear_dynamical_systems_with_inputs_and_outputs.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode continuous-time_linear_dynamical_systems_with_inputs_and_outputs.tex
 	../../latexrun continuous-time_linear_dynamical_systems_with_inputs_and_outputs.tex
 	make terms

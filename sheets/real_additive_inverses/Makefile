@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 real_additive_inverses.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > real_additive_inverses.tex
 
-real_additive_inverses.pdf: ../../*.tex ../../trademark.pdf *.tex real_additive_inverses.tex graph.pdf
+real_additive_inverses.pdf: ../../*.tex ../../trademark.pdf real_additive_inverses.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode real_additive_inverses.tex
 	../../latexrun real_additive_inverses.tex
 	make terms

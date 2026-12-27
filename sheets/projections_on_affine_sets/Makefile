@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 projections_on_affine_sets.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > projections_on_affine_sets.tex
 
-projections_on_affine_sets.pdf: ../../*.tex ../../trademark.pdf *.tex projections_on_affine_sets.tex graph.pdf
+projections_on_affine_sets.pdf: ../../*.tex ../../trademark.pdf projections_on_affine_sets.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode projections_on_affine_sets.tex
 	../../latexrun projections_on_affine_sets.tex
 	make terms

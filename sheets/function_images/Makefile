@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 function_images.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > function_images.tex
 
-function_images.pdf: ../../*.tex ../../trademark.pdf *.tex function_images.tex graph.pdf
+function_images.pdf: ../../*.tex ../../trademark.pdf function_images.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode function_images.tex
 	../../latexrun function_images.tex
 	make terms

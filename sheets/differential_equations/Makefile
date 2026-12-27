@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 differential_equations.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > differential_equations.tex
 
-differential_equations.pdf: ../../*.tex ../../trademark.pdf *.tex differential_equations.tex graph.pdf
+differential_equations.pdf: ../../*.tex ../../trademark.pdf differential_equations.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode differential_equations.tex
 	../../latexrun differential_equations.tex
 	make terms

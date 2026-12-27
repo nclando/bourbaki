@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 measure_vector_space.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > measure_vector_space.tex
 
-measure_vector_space.pdf: ../../*.tex ../../trademark.pdf *.tex measure_vector_space.tex graph.pdf
+measure_vector_space.pdf: ../../*.tex ../../trademark.pdf measure_vector_space.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode measure_vector_space.tex
 	../../latexrun measure_vector_space.tex
 	make terms

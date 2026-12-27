@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 linear_representations_of_groups.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > linear_representations_of_groups.tex
 
-linear_representations_of_groups.pdf: ../../*.tex ../../trademark.pdf *.tex linear_representations_of_groups.tex graph.pdf
+linear_representations_of_groups.pdf: ../../*.tex ../../trademark.pdf linear_representations_of_groups.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode linear_representations_of_groups.tex
 	../../latexrun linear_representations_of_groups.tex
 	make terms

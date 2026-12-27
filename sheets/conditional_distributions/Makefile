@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 conditional_distributions.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > conditional_distributions.tex
 
-conditional_distributions.pdf: ../../*.tex ../../trademark.pdf *.tex conditional_distributions.tex graph.pdf
+conditional_distributions.pdf: ../../*.tex ../../trademark.pdf conditional_distributions.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode conditional_distributions.tex
 	../../latexrun conditional_distributions.tex
 	make terms

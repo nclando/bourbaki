@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 generalized_assignment_problems.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > generalized_assignment_problems.tex
 
-generalized_assignment_problems.pdf: ../../*.tex ../../trademark.pdf *.tex generalized_assignment_problems.tex graph.pdf
+generalized_assignment_problems.pdf: ../../*.tex ../../trademark.pdf generalized_assignment_problems.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode generalized_assignment_problems.tex
 	../../latexrun generalized_assignment_problems.tex
 	make terms

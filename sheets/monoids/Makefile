@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 monoids.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > monoids.tex
 
-monoids.pdf: ../../*.tex ../../trademark.pdf *.tex monoids.tex graph.pdf
+monoids.pdf: ../../*.tex ../../trademark.pdf monoids.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode monoids.tex
 	../../latexrun monoids.tex
 	make terms

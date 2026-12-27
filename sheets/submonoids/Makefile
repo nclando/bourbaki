@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 submonoids.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > submonoids.tex
 
-submonoids.pdf: ../../*.tex ../../trademark.pdf *.tex submonoids.tex graph.pdf
+submonoids.pdf: ../../*.tex ../../trademark.pdf submonoids.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode submonoids.tex
 	../../latexrun submonoids.tex
 	make terms

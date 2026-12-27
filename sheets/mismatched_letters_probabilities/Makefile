@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 mismatched_letters_probabilities.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > mismatched_letters_probabilities.tex
 
-mismatched_letters_probabilities.pdf: ../../*.tex ../../trademark.pdf *.tex mismatched_letters_probabilities.tex graph.pdf
+mismatched_letters_probabilities.pdf: ../../*.tex ../../trademark.pdf mismatched_letters_probabilities.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode mismatched_letters_probabilities.tex
 	../../latexrun mismatched_letters_probabilities.tex
 	make terms

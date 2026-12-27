@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 unordered_pairs.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > unordered_pairs.tex
 
-unordered_pairs.pdf: ../../*.tex ../../trademark.pdf *.tex unordered_pairs.tex graph.pdf
+unordered_pairs.pdf: ../../*.tex ../../trademark.pdf unordered_pairs.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode unordered_pairs.tex
 	../../latexrun unordered_pairs.tex
 	make terms

@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 ordered_undirected_graph_orientations.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > ordered_undirected_graph_orientations.tex
 
-ordered_undirected_graph_orientations.pdf: ../../*.tex ../../trademark.pdf *.tex ordered_undirected_graph_orientations.tex graph.pdf
+ordered_undirected_graph_orientations.pdf: ../../*.tex ../../trademark.pdf ordered_undirected_graph_orientations.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode ordered_undirected_graph_orientations.tex
 	../../latexrun ordered_undirected_graph_orientations.tex
 	make terms

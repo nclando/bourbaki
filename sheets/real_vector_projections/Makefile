@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 real_vector_projections.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > real_vector_projections.tex
 
-real_vector_projections.pdf: ../../*.tex ../../trademark.pdf *.tex real_vector_projections.tex graph.pdf
+real_vector_projections.pdf: ../../*.tex ../../trademark.pdf real_vector_projections.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode real_vector_projections.tex
 	../../latexrun real_vector_projections.tex
 	make terms

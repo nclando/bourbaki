@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 directed_graph_skeletons.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > directed_graph_skeletons.tex
 
-directed_graph_skeletons.pdf: ../../*.tex ../../trademark.pdf *.tex directed_graph_skeletons.tex graph.pdf
+directed_graph_skeletons.pdf: ../../*.tex ../../trademark.pdf directed_graph_skeletons.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode directed_graph_skeletons.tex
 	../../latexrun directed_graph_skeletons.tex
 	make terms

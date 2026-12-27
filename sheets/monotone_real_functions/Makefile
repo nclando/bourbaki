@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 monotone_real_functions.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > monotone_real_functions.tex
 
-monotone_real_functions.pdf: ../../*.tex ../../trademark.pdf *.tex monotone_real_functions.tex graph.pdf
+monotone_real_functions.pdf: ../../*.tex ../../trademark.pdf monotone_real_functions.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode monotone_real_functions.tex
 	../../latexrun monotone_real_functions.tex
 	make terms

@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 vector_space_of_polynomials.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > vector_space_of_polynomials.tex
 
-vector_space_of_polynomials.pdf: ../../*.tex ../../trademark.pdf *.tex vector_space_of_polynomials.tex graph.pdf
+vector_space_of_polynomials.pdf: ../../*.tex ../../trademark.pdf vector_space_of_polynomials.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode vector_space_of_polynomials.tex
 	../../latexrun vector_space_of_polynomials.tex
 	make terms

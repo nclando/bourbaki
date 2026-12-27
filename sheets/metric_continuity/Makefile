@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 metric_continuity.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > metric_continuity.tex
 
-metric_continuity.pdf: ../../*.tex ../../trademark.pdf *.tex metric_continuity.tex graph.pdf
+metric_continuity.pdf: ../../*.tex ../../trademark.pdf metric_continuity.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode metric_continuity.tex
 	../../latexrun metric_continuity.tex
 	make terms

@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 vectors_as_matrices.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > vectors_as_matrices.tex
 
-vectors_as_matrices.pdf: ../../*.tex ../../trademark.pdf *.tex vectors_as_matrices.tex graph.pdf
+vectors_as_matrices.pdf: ../../*.tex ../../trademark.pdf vectors_as_matrices.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode vectors_as_matrices.tex
 	../../latexrun vectors_as_matrices.tex
 	make terms

@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 plane_inner_product.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > plane_inner_product.tex
 
-plane_inner_product.pdf: ../../*.tex ../../trademark.pdf *.tex plane_inner_product.tex graph.pdf
+plane_inner_product.pdf: ../../*.tex ../../trademark.pdf plane_inner_product.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode plane_inner_product.tex
 	../../latexrun plane_inner_product.tex
 	make terms

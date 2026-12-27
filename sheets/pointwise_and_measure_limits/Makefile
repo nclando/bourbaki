@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 pointwise_and_measure_limits.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > pointwise_and_measure_limits.tex
 
-pointwise_and_measure_limits.pdf: ../../*.tex ../../trademark.pdf *.tex pointwise_and_measure_limits.tex graph.pdf
+pointwise_and_measure_limits.pdf: ../../*.tex ../../trademark.pdf pointwise_and_measure_limits.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode pointwise_and_measure_limits.tex
 	../../latexrun pointwise_and_measure_limits.tex
 	make terms

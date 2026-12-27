@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 nets.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > nets.tex
 
-nets.pdf: ../../*.tex ../../trademark.pdf *.tex nets.tex graph.pdf
+nets.pdf: ../../*.tex ../../trademark.pdf nets.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode nets.tex
 	../../latexrun nets.tex
 	make terms

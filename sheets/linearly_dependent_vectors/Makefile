@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 linearly_dependent_vectors.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > linearly_dependent_vectors.tex
 
-linearly_dependent_vectors.pdf: ../../*.tex ../../trademark.pdf *.tex linearly_dependent_vectors.tex graph.pdf
+linearly_dependent_vectors.pdf: ../../*.tex ../../trademark.pdf linearly_dependent_vectors.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode linearly_dependent_vectors.tex
 	../../latexrun linearly_dependent_vectors.tex
 	make terms

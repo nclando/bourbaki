@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 distance_covariance_functions.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > distance_covariance_functions.tex
 
-distance_covariance_functions.pdf: ../../*.tex ../../trademark.pdf *.tex distance_covariance_functions.tex graph.pdf
+distance_covariance_functions.pdf: ../../*.tex ../../trademark.pdf distance_covariance_functions.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode distance_covariance_functions.tex
 	../../latexrun distance_covariance_functions.tex
 	make terms

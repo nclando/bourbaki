@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 natural_equations.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > natural_equations.tex
 
-natural_equations.pdf: ../../*.tex ../../trademark.pdf *.tex natural_equations.tex graph.pdf
+natural_equations.pdf: ../../*.tex ../../trademark.pdf natural_equations.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode natural_equations.tex
 	../../latexrun natural_equations.tex
 	make terms

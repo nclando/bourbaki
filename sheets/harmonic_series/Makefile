@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 harmonic_series.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > harmonic_series.tex
 
-harmonic_series.pdf: ../../*.tex ../../trademark.pdf *.tex harmonic_series.tex graph.pdf
+harmonic_series.pdf: ../../*.tex ../../trademark.pdf harmonic_series.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode harmonic_series.tex
 	../../latexrun harmonic_series.tex
 	make terms

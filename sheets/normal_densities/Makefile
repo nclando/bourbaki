@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 normal_densities.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > normal_densities.tex
 
-normal_densities.pdf: ../../*.tex ../../trademark.pdf *.tex normal_densities.tex graph.pdf
+normal_densities.pdf: ../../*.tex ../../trademark.pdf normal_densities.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode normal_densities.tex
 	../../latexrun normal_densities.tex
 	make terms

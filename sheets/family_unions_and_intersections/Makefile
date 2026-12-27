@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 family_unions_and_intersections.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > family_unions_and_intersections.tex
 
-family_unions_and_intersections.pdf: ../../*.tex ../../trademark.pdf *.tex family_unions_and_intersections.tex graph.pdf
+family_unions_and_intersections.pdf: ../../*.tex ../../trademark.pdf family_unions_and_intersections.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode family_unions_and_intersections.tex
 	../../latexrun family_unions_and_intersections.tex
 	make terms

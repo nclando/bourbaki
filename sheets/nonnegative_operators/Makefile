@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 nonnegative_operators.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > nonnegative_operators.tex
 
-nonnegative_operators.pdf: ../../*.tex ../../trademark.pdf *.tex nonnegative_operators.tex graph.pdf
+nonnegative_operators.pdf: ../../*.tex ../../trademark.pdf nonnegative_operators.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode nonnegative_operators.tex
 	../../latexrun nonnegative_operators.tex
 	make terms

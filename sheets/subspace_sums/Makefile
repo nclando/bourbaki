@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 subspace_sums.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > subspace_sums.tex
 
-subspace_sums.pdf: ../../*.tex ../../trademark.pdf *.tex subspace_sums.tex graph.pdf
+subspace_sums.pdf: ../../*.tex ../../trademark.pdf subspace_sums.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode subspace_sums.tex
 	../../latexrun subspace_sums.tex
 	make terms

@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 multivariate_normal_entropy.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > multivariate_normal_entropy.tex
 
-multivariate_normal_entropy.pdf: ../../*.tex ../../trademark.pdf *.tex multivariate_normal_entropy.tex graph.pdf
+multivariate_normal_entropy.pdf: ../../*.tex ../../trademark.pdf multivariate_normal_entropy.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode multivariate_normal_entropy.tex
 	../../latexrun multivariate_normal_entropy.tex
 	make terms

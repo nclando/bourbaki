@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 state_representations.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > state_representations.tex
 
-state_representations.pdf: ../../*.tex ../../trademark.pdf *.tex state_representations.tex graph.pdf
+state_representations.pdf: ../../*.tex ../../trademark.pdf state_representations.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode state_representations.tex
 	../../latexrun state_representations.tex
 	make terms

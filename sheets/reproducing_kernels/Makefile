@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 reproducing_kernels.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > reproducing_kernels.tex
 
-reproducing_kernels.pdf: ../../*.tex ../../trademark.pdf *.tex reproducing_kernels.tex graph.pdf
+reproducing_kernels.pdf: ../../*.tex ../../trademark.pdf reproducing_kernels.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode reproducing_kernels.tex
 	../../latexrun reproducing_kernels.tex
 	make terms

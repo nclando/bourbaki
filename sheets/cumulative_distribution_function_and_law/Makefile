@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 cumulative_distribution_function_and_law.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > cumulative_distribution_function_and_law.tex
 
-cumulative_distribution_function_and_law.pdf: ../../*.tex ../../trademark.pdf *.tex cumulative_distribution_function_and_law.tex graph.pdf
+cumulative_distribution_function_and_law.pdf: ../../*.tex ../../trademark.pdf cumulative_distribution_function_and_law.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode cumulative_distribution_function_and_law.tex
 	../../latexrun cumulative_distribution_function_and_law.tex
 	make terms

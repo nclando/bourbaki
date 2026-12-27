@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 ring_ideals.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > ring_ideals.tex
 
-ring_ideals.pdf: ../../*.tex ../../trademark.pdf *.tex ring_ideals.tex graph.pdf
+ring_ideals.pdf: ../../*.tex ../../trademark.pdf ring_ideals.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode ring_ideals.tex
 	../../latexrun ring_ideals.tex
 	make terms

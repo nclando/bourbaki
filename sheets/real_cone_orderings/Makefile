@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 real_cone_orderings.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > real_cone_orderings.tex
 
-real_cone_orderings.pdf: ../../*.tex ../../trademark.pdf *.tex real_cone_orderings.tex graph.pdf
+real_cone_orderings.pdf: ../../*.tex ../../trademark.pdf real_cone_orderings.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode real_cone_orderings.tex
 	../../latexrun real_cone_orderings.tex
 	make terms

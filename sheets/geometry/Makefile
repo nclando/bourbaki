@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 geometry.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > geometry.tex
 
-geometry.pdf: ../../*.tex ../../trademark.pdf *.tex geometry.tex graph.pdf
+geometry.pdf: ../../*.tex ../../trademark.pdf geometry.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode geometry.tex
 	../../latexrun geometry.tex
 	make terms

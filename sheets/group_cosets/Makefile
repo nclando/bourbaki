@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 group_cosets.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > group_cosets.tex
 
-group_cosets.pdf: ../../*.tex ../../trademark.pdf *.tex group_cosets.tex graph.pdf
+group_cosets.pdf: ../../*.tex ../../trademark.pdf group_cosets.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode group_cosets.tex
 	../../latexrun group_cosets.tex
 	make terms

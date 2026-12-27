@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 triangle_equality.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > triangle_equality.tex
 
-triangle_equality.pdf: ../../*.tex ../../trademark.pdf *.tex triangle_equality.tex graph.pdf
+triangle_equality.pdf: ../../*.tex ../../trademark.pdf triangle_equality.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode triangle_equality.tex
 	../../latexrun triangle_equality.tex
 	make terms

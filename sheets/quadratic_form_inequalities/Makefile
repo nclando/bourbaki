@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 quadratic_form_inequalities.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > quadratic_form_inequalities.tex
 
-quadratic_form_inequalities.pdf: ../../*.tex ../../trademark.pdf *.tex quadratic_form_inequalities.tex graph.pdf
+quadratic_form_inequalities.pdf: ../../*.tex ../../trademark.pdf quadratic_form_inequalities.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode quadratic_form_inequalities.tex
 	../../latexrun quadratic_form_inequalities.tex
 	make terms

@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 egoprox_sequences.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > egoprox_sequences.tex
 
-egoprox_sequences.pdf: ../../*.tex ../../trademark.pdf *.tex egoprox_sequences.tex graph.pdf
+egoprox_sequences.pdf: ../../*.tex ../../trademark.pdf egoprox_sequences.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode egoprox_sequences.tex
 	../../latexrun egoprox_sequences.tex
 	make terms

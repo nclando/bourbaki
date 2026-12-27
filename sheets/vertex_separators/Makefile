@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 vertex_separators.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > vertex_separators.tex
 
-vertex_separators.pdf: ../../*.tex ../../trademark.pdf *.tex vertex_separators.tex graph.pdf
+vertex_separators.pdf: ../../*.tex ../../trademark.pdf vertex_separators.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode vertex_separators.tex
 	../../latexrun vertex_separators.tex
 	make terms

@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 topological_closures.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > topological_closures.tex
 
-topological_closures.pdf: ../../*.tex ../../trademark.pdf *.tex topological_closures.tex graph.pdf
+topological_closures.pdf: ../../*.tex ../../trademark.pdf topological_closures.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode topological_closures.tex
 	../../latexrun topological_closures.tex
 	make terms

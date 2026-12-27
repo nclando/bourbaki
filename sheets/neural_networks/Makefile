@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 neural_networks.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > neural_networks.tex
 
-neural_networks.pdf: ../../*.tex ../../trademark.pdf *.tex neural_networks.tex graph.pdf
+neural_networks.pdf: ../../*.tex ../../trademark.pdf neural_networks.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode neural_networks.tex
 	../../latexrun neural_networks.tex
 	make terms

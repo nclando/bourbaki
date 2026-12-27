@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 normal_operators.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > normal_operators.tex
 
-normal_operators.pdf: ../../*.tex ../../trademark.pdf *.tex normal_operators.tex graph.pdf
+normal_operators.pdf: ../../*.tex ../../trademark.pdf normal_operators.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode normal_operators.tex
 	../../latexrun normal_operators.tex
 	make terms

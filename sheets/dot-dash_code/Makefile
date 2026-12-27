@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 dot-dash_code.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > dot-dash_code.tex
 
-dot-dash_code.pdf: ../../*.tex ../../trademark.pdf *.tex dot-dash_code.tex graph.pdf
+dot-dash_code.pdf: ../../*.tex ../../trademark.pdf dot-dash_code.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode dot-dash_code.tex
 	../../latexrun dot-dash_code.tex
 	make terms

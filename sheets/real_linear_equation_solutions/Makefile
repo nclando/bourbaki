@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 real_linear_equation_solutions.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > real_linear_equation_solutions.tex
 
-real_linear_equation_solutions.pdf: ../../*.tex ../../trademark.pdf *.tex real_linear_equation_solutions.tex graph.pdf
+real_linear_equation_solutions.pdf: ../../*.tex ../../trademark.pdf real_linear_equation_solutions.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode real_linear_equation_solutions.tex
 	../../latexrun real_linear_equation_solutions.tex
 	make terms

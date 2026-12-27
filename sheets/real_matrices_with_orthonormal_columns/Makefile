@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 real_matrices_with_orthonormal_columns.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > real_matrices_with_orthonormal_columns.tex
 
-real_matrices_with_orthonormal_columns.pdf: ../../*.tex ../../trademark.pdf *.tex real_matrices_with_orthonormal_columns.tex graph.pdf
+real_matrices_with_orthonormal_columns.pdf: ../../*.tex ../../trademark.pdf real_matrices_with_orthonormal_columns.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode real_matrices_with_orthonormal_columns.tex
 	../../latexrun real_matrices_with_orthonormal_columns.tex
 	make terms

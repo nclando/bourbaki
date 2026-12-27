@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 complete_metric_spaces.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > complete_metric_spaces.tex
 
-complete_metric_spaces.pdf: ../../*.tex ../../trademark.pdf *.tex complete_metric_spaces.tex graph.pdf
+complete_metric_spaces.pdf: ../../*.tex ../../trademark.pdf complete_metric_spaces.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode complete_metric_spaces.tex
 	../../latexrun complete_metric_spaces.tex
 	make terms

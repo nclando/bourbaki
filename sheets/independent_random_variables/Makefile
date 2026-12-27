@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 independent_random_variables.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > independent_random_variables.tex
 
-independent_random_variables.pdf: ../../*.tex ../../trademark.pdf *.tex independent_random_variables.tex graph.pdf
+independent_random_variables.pdf: ../../*.tex ../../trademark.pdf independent_random_variables.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode independent_random_variables.tex
 	../../latexrun independent_random_variables.tex
 	make terms

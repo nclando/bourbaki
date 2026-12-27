@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 group_embeddings.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > group_embeddings.tex
 
-group_embeddings.pdf: ../../*.tex ../../trademark.pdf *.tex group_embeddings.tex graph.pdf
+group_embeddings.pdf: ../../*.tex ../../trademark.pdf group_embeddings.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode group_embeddings.tex
 	../../latexrun group_embeddings.tex
 	make terms

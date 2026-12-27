@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 normal_random_function_regressors.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > normal_random_function_regressors.tex
 
-normal_random_function_regressors.pdf: ../../*.tex ../../trademark.pdf *.tex normal_random_function_regressors.tex graph.pdf
+normal_random_function_regressors.pdf: ../../*.tex ../../trademark.pdf normal_random_function_regressors.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode normal_random_function_regressors.tex
 	../../latexrun normal_random_function_regressors.tex
 	make terms

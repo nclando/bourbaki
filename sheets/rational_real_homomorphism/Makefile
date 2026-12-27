@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 rational_real_homomorphism.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > rational_real_homomorphism.tex
 
-rational_real_homomorphism.pdf: ../../*.tex ../../trademark.pdf *.tex rational_real_homomorphism.tex graph.pdf
+rational_real_homomorphism.pdf: ../../*.tex ../../trademark.pdf rational_real_homomorphism.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode rational_real_homomorphism.tex
 	../../latexrun rational_real_homomorphism.tex
 	make terms

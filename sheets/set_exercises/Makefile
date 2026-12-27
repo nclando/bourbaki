@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 set_exercises.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > set_exercises.tex
 
-set_exercises.pdf: ../../*.tex ../../trademark.pdf *.tex set_exercises.tex graph.pdf
+set_exercises.pdf: ../../*.tex ../../trademark.pdf set_exercises.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode set_exercises.tex
 	../../latexrun set_exercises.tex
 	make terms

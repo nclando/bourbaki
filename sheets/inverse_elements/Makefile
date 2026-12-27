@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 inverse_elements.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > inverse_elements.tex
 
-inverse_elements.pdf: ../../*.tex ../../trademark.pdf *.tex inverse_elements.tex graph.pdf
+inverse_elements.pdf: ../../*.tex ../../trademark.pdf inverse_elements.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode inverse_elements.tex
 	../../latexrun inverse_elements.tex
 	make terms

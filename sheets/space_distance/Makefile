@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 space_distance.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > space_distance.tex
 
-space_distance.pdf: ../../*.tex ../../trademark.pdf *.tex space_distance.tex graph.pdf
+space_distance.pdf: ../../*.tex ../../trademark.pdf space_distance.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode space_distance.tex
 	../../latexrun space_distance.tex
 	make terms

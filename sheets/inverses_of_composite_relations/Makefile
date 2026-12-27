@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 inverses_of_composite_relations.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > inverses_of_composite_relations.tex
 
-inverses_of_composite_relations.pdf: ../../*.tex ../../trademark.pdf *.tex inverses_of_composite_relations.tex graph.pdf
+inverses_of_composite_relations.pdf: ../../*.tex ../../trademark.pdf inverses_of_composite_relations.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode inverses_of_composite_relations.tex
 	../../latexrun inverses_of_composite_relations.tex
 	make terms

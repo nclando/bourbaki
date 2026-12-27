@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 orthogonal_real_subspaces.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > orthogonal_real_subspaces.tex
 
-orthogonal_real_subspaces.pdf: ../../*.tex ../../trademark.pdf *.tex orthogonal_real_subspaces.tex graph.pdf
+orthogonal_real_subspaces.pdf: ../../*.tex ../../trademark.pdf orthogonal_real_subspaces.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode orthogonal_real_subspaces.tex
 	../../latexrun orthogonal_real_subspaces.tex
 	make terms

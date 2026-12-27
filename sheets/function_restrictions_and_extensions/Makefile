@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 function_restrictions_and_extensions.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > function_restrictions_and_extensions.tex
 
-function_restrictions_and_extensions.pdf: ../../*.tex ../../trademark.pdf *.tex function_restrictions_and_extensions.tex graph.pdf
+function_restrictions_and_extensions.pdf: ../../*.tex ../../trademark.pdf function_restrictions_and_extensions.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode function_restrictions_and_extensions.tex
 	../../latexrun function_restrictions_and_extensions.tex
 	make terms

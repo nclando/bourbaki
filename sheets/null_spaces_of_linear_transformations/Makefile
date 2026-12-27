@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 null_spaces_of_linear_transformations.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > null_spaces_of_linear_transformations.tex
 
-null_spaces_of_linear_transformations.pdf: ../../*.tex ../../trademark.pdf *.tex null_spaces_of_linear_transformations.tex graph.pdf
+null_spaces_of_linear_transformations.pdf: ../../*.tex ../../trademark.pdf null_spaces_of_linear_transformations.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode null_spaces_of_linear_transformations.tex
 	../../latexrun null_spaces_of_linear_transformations.tex
 	make terms

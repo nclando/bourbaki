@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 real-valued_random_variable_variance.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > real-valued_random_variable_variance.tex
 
-real-valued_random_variable_variance.pdf: ../../*.tex ../../trademark.pdf *.tex real-valued_random_variable_variance.tex graph.pdf
+real-valued_random_variable_variance.pdf: ../../*.tex ../../trademark.pdf real-valued_random_variable_variance.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode real-valued_random_variable_variance.tex
 	../../latexrun real-valued_random_variable_variance.tex
 	make terms

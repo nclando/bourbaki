@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 product_groups.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > product_groups.tex
 
-product_groups.pdf: ../../*.tex ../../trademark.pdf *.tex product_groups.tex graph.pdf
+product_groups.pdf: ../../*.tex ../../trademark.pdf product_groups.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode product_groups.tex
 	../../latexrun product_groups.tex
 	make terms

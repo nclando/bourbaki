@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 covariance.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > covariance.tex
 
-covariance.pdf: ../../*.tex ../../trademark.pdf *.tex covariance.tex graph.pdf
+covariance.pdf: ../../*.tex ../../trademark.pdf covariance.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode covariance.tex
 	../../latexrun covariance.tex
 	make terms

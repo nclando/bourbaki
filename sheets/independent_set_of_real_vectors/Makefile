@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 independent_set_of_real_vectors.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > independent_set_of_real_vectors.tex
 
-independent_set_of_real_vectors.pdf: ../../*.tex ../../trademark.pdf *.tex independent_set_of_real_vectors.tex graph.pdf
+independent_set_of_real_vectors.pdf: ../../*.tex ../../trademark.pdf independent_set_of_real_vectors.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode independent_set_of_real_vectors.tex
 	../../latexrun independent_set_of_real_vectors.tex
 	make terms

@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 featurized_probabilistic_linear_models.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > featurized_probabilistic_linear_models.tex
 
-featurized_probabilistic_linear_models.pdf: ../../*.tex ../../trademark.pdf *.tex featurized_probabilistic_linear_models.tex graph.pdf
+featurized_probabilistic_linear_models.pdf: ../../*.tex ../../trademark.pdf featurized_probabilistic_linear_models.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode featurized_probabilistic_linear_models.tex
 	../../latexrun featurized_probabilistic_linear_models.tex
 	make terms

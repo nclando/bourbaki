@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 number_base_notation.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > number_base_notation.tex
 
-number_base_notation.pdf: ../../*.tex ../../trademark.pdf *.tex number_base_notation.tex graph.pdf
+number_base_notation.pdf: ../../*.tex ../../trademark.pdf number_base_notation.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode number_base_notation.tex
 	../../latexrun number_base_notation.tex
 	make terms

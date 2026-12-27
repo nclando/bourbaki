@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 discrete_entropy.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > discrete_entropy.tex
 
-discrete_entropy.pdf: ../../*.tex ../../trademark.pdf *.tex discrete_entropy.tex graph.pdf
+discrete_entropy.pdf: ../../*.tex ../../trademark.pdf discrete_entropy.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode discrete_entropy.tex
 	../../latexrun discrete_entropy.tex
 	make terms

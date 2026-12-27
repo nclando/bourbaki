@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 natural_induction.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > natural_induction.tex
 
-natural_induction.pdf: ../../*.tex ../../trademark.pdf *.tex natural_induction.tex graph.pdf
+natural_induction.pdf: ../../*.tex ../../trademark.pdf natural_induction.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode natural_induction.tex
 	../../latexrun natural_induction.tex
 	make terms

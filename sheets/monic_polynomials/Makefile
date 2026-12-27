@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 monic_polynomials.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > monic_polynomials.tex
 
-monic_polynomials.pdf: ../../*.tex ../../trademark.pdf *.tex monic_polynomials.tex graph.pdf
+monic_polynomials.pdf: ../../*.tex ../../trademark.pdf monic_polynomials.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode monic_polynomials.tex
 	../../latexrun monic_polynomials.tex
 	make terms

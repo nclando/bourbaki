@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 nonnegative_polynomials.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > nonnegative_polynomials.tex
 
-nonnegative_polynomials.pdf: ../../*.tex ../../trademark.pdf *.tex nonnegative_polynomials.tex graph.pdf
+nonnegative_polynomials.pdf: ../../*.tex ../../trademark.pdf nonnegative_polynomials.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode nonnegative_polynomials.tex
 	../../latexrun nonnegative_polynomials.tex
 	make terms

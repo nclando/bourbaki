@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 dynamic_optimization_problems.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > dynamic_optimization_problems.tex
 
-dynamic_optimization_problems.pdf: ../../*.tex ../../trademark.pdf *.tex dynamic_optimization_problems.tex graph.pdf
+dynamic_optimization_problems.pdf: ../../*.tex ../../trademark.pdf dynamic_optimization_problems.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode dynamic_optimization_problems.tex
 	../../latexrun dynamic_optimization_problems.tex
 	make terms

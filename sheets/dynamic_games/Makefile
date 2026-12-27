@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 dynamic_games.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > dynamic_games.tex
 
-dynamic_games.pdf: ../../*.tex ../../trademark.pdf *.tex dynamic_games.tex graph.pdf
+dynamic_games.pdf: ../../*.tex ../../trademark.pdf dynamic_games.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode dynamic_games.tex
 	../../latexrun dynamic_games.tex
 	make terms

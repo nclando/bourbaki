@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 real_multiplicative_inverses.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > real_multiplicative_inverses.tex
 
-real_multiplicative_inverses.pdf: ../../*.tex ../../trademark.pdf *.tex real_multiplicative_inverses.tex graph.pdf
+real_multiplicative_inverses.pdf: ../../*.tex ../../trademark.pdf real_multiplicative_inverses.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode real_multiplicative_inverses.tex
 	../../latexrun real_multiplicative_inverses.tex
 	make terms

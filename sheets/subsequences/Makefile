@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 subsequences.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > subsequences.tex
 
-subsequences.pdf: ../../*.tex ../../trademark.pdf *.tex subsequences.tex graph.pdf
+subsequences.pdf: ../../*.tex ../../trademark.pdf subsequences.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode subsequences.tex
 	../../latexrun subsequences.tex
 	make terms

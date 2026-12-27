@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 independent_events.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > independent_events.tex
 
-independent_events.pdf: ../../*.tex ../../trademark.pdf *.tex independent_events.tex graph.pdf
+independent_events.pdf: ../../*.tex ../../trademark.pdf independent_events.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode independent_events.tex
 	../../latexrun independent_events.tex
 	make terms

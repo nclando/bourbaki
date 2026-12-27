@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 n-dimensional_volume_measure.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > n-dimensional_volume_measure.tex
 
-n-dimensional_volume_measure.pdf: ../../*.tex ../../trademark.pdf *.tex n-dimensional_volume_measure.tex graph.pdf
+n-dimensional_volume_measure.pdf: ../../*.tex ../../trademark.pdf n-dimensional_volume_measure.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode n-dimensional_volume_measure.tex
 	../../latexrun n-dimensional_volume_measure.tex
 	make terms

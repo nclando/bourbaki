@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 density_likelihood.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > density_likelihood.tex
 
-density_likelihood.pdf: ../../*.tex ../../trademark.pdf *.tex density_likelihood.tex graph.pdf
+density_likelihood.pdf: ../../*.tex ../../trademark.pdf density_likelihood.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode density_likelihood.tex
 	../../latexrun density_likelihood.tex
 	make terms

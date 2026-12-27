@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 memory_chains.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > memory_chains.tex
 
-memory_chains.pdf: ../../*.tex ../../trademark.pdf *.tex memory_chains.tex graph.pdf
+memory_chains.pdf: ../../*.tex ../../trademark.pdf memory_chains.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode memory_chains.tex
 	../../latexrun memory_chains.tex
 	make terms

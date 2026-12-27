@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 observation_sequences.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > observation_sequences.tex
 
-observation_sequences.pdf: ../../*.tex ../../trademark.pdf *.tex observation_sequences.tex graph.pdf
+observation_sequences.pdf: ../../*.tex ../../trademark.pdf observation_sequences.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode observation_sequences.tex
 	../../latexrun observation_sequences.tex
 	make terms

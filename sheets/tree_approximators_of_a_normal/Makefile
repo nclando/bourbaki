@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 tree_approximators_of_a_normal.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > tree_approximators_of_a_normal.tex
 
-tree_approximators_of_a_normal.pdf: ../../*.tex ../../trademark.pdf *.tex tree_approximators_of_a_normal.tex graph.pdf
+tree_approximators_of_a_normal.pdf: ../../*.tex ../../trademark.pdf tree_approximators_of_a_normal.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode tree_approximators_of_a_normal.tex
 	../../latexrun tree_approximators_of_a_normal.tex
 	make terms

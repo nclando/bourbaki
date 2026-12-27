@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 prime_number_factorizations.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > prime_number_factorizations.tex
 
-prime_number_factorizations.pdf: ../../*.tex ../../trademark.pdf *.tex prime_number_factorizations.tex graph.pdf
+prime_number_factorizations.pdf: ../../*.tex ../../trademark.pdf prime_number_factorizations.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode prime_number_factorizations.tex
 	../../latexrun prime_number_factorizations.tex
 	make terms

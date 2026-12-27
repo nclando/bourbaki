@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 cumulative_distributions.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > cumulative_distributions.tex
 
-cumulative_distributions.pdf: ../../*.tex ../../trademark.pdf *.tex cumulative_distributions.tex graph.pdf
+cumulative_distributions.pdf: ../../*.tex ../../trademark.pdf cumulative_distributions.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode cumulative_distributions.tex
 	../../latexrun cumulative_distributions.tex
 	make terms

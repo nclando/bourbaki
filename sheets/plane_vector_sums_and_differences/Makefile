@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 plane_vector_sums_and_differences.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > plane_vector_sums_and_differences.tex
 
-plane_vector_sums_and_differences.pdf: ../../*.tex ../../trademark.pdf *.tex plane_vector_sums_and_differences.tex graph.pdf
+plane_vector_sums_and_differences.pdf: ../../*.tex ../../trademark.pdf plane_vector_sums_and_differences.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode plane_vector_sums_and_differences.tex
 	../../latexrun plane_vector_sums_and_differences.tex
 	make terms

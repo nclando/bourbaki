@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 classifier_errors.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > classifier_errors.tex
 
-classifier_errors.pdf: ../../*.tex ../../trademark.pdf *.tex classifier_errors.tex graph.pdf
+classifier_errors.pdf: ../../*.tex ../../trademark.pdf classifier_errors.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode classifier_errors.tex
 	../../latexrun classifier_errors.tex
 	make terms

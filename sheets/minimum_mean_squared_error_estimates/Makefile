@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 minimum_mean_squared_error_estimates.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > minimum_mean_squared_error_estimates.tex
 
-minimum_mean_squared_error_estimates.pdf: ../../*.tex ../../trademark.pdf *.tex minimum_mean_squared_error_estimates.tex graph.pdf
+minimum_mean_squared_error_estimates.pdf: ../../*.tex ../../trademark.pdf minimum_mean_squared_error_estimates.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode minimum_mean_squared_error_estimates.tex
 	../../latexrun minimum_mean_squared_error_estimates.tex
 	make terms

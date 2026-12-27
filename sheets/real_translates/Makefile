@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 real_translates.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > real_translates.tex
 
-real_translates.pdf: ../../*.tex ../../trademark.pdf *.tex real_translates.tex graph.pdf
+real_translates.pdf: ../../*.tex ../../trademark.pdf real_translates.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode real_translates.tex
 	../../latexrun real_translates.tex
 	make terms

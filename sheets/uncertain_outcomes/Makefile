@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 uncertain_outcomes.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > uncertain_outcomes.tex
 
-uncertain_outcomes.pdf: ../../*.tex ../../trademark.pdf *.tex uncertain_outcomes.tex graph.pdf
+uncertain_outcomes.pdf: ../../*.tex ../../trademark.pdf uncertain_outcomes.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode uncertain_outcomes.tex
 	../../latexrun uncertain_outcomes.tex
 	make terms

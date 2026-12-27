@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 natural_products.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > natural_products.tex
 
-natural_products.pdf: ../../*.tex ../../trademark.pdf *.tex natural_products.tex graph.pdf
+natural_products.pdf: ../../*.tex ../../trademark.pdf natural_products.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode natural_products.tex
 	../../latexrun natural_products.tex
 	make terms

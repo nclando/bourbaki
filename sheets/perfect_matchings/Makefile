@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 perfect_matchings.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > perfect_matchings.tex
 
-perfect_matchings.pdf: ../../*.tex ../../trademark.pdf *.tex perfect_matchings.tex graph.pdf
+perfect_matchings.pdf: ../../*.tex ../../trademark.pdf perfect_matchings.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode perfect_matchings.tex
 	../../latexrun perfect_matchings.tex
 	make terms

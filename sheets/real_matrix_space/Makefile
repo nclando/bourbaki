@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 real_matrix_space.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > real_matrix_space.tex
 
-real_matrix_space.pdf: ../../*.tex ../../trademark.pdf *.tex real_matrix_space.tex graph.pdf
+real_matrix_space.pdf: ../../*.tex ../../trademark.pdf real_matrix_space.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode real_matrix_space.tex
 	../../latexrun real_matrix_space.tex
 	make terms

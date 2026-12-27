@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 natural_fractions.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > natural_fractions.tex
 
-natural_fractions.pdf: ../../*.tex ../../trademark.pdf *.tex natural_fractions.tex graph.pdf
+natural_fractions.pdf: ../../*.tex ../../trademark.pdf natural_fractions.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode natural_fractions.tex
 	../../latexrun natural_fractions.tex
 	make terms

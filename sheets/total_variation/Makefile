@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 total_variation.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > total_variation.tex
 
-total_variation.pdf: ../../*.tex ../../trademark.pdf *.tex total_variation.tex graph.pdf
+total_variation.pdf: ../../*.tex ../../trademark.pdf total_variation.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode total_variation.tex
 	../../latexrun total_variation.tex
 	make terms

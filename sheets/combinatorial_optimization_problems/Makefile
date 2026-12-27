@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 combinatorial_optimization_problems.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > combinatorial_optimization_problems.tex
 
-combinatorial_optimization_problems.pdf: ../../*.tex ../../trademark.pdf *.tex combinatorial_optimization_problems.tex graph.pdf
+combinatorial_optimization_problems.pdf: ../../*.tex ../../trademark.pdf combinatorial_optimization_problems.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode combinatorial_optimization_problems.tex
 	../../latexrun combinatorial_optimization_problems.tex
 	make terms

@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 cardinality.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > cardinality.tex
 
-cardinality.pdf: ../../*.tex ../../trademark.pdf *.tex cardinality.tex graph.pdf
+cardinality.pdf: ../../*.tex ../../trademark.pdf cardinality.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode cardinality.tex
 	../../latexrun cardinality.tex
 	make terms

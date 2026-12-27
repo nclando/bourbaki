@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 undirected_graphs.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > undirected_graphs.tex
 
-undirected_graphs.pdf: ../../*.tex ../../trademark.pdf *.tex undirected_graphs.tex graph.pdf
+undirected_graphs.pdf: ../../*.tex ../../trademark.pdf undirected_graphs.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode undirected_graphs.tex
 	../../latexrun undirected_graphs.tex
 	make terms

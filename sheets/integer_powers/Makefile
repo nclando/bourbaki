@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 integer_powers.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > integer_powers.tex
 
-integer_powers.pdf: ../../*.tex ../../trademark.pdf *.tex integer_powers.tex graph.pdf
+integer_powers.pdf: ../../*.tex ../../trademark.pdf integer_powers.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode integer_powers.tex
 	../../latexrun integer_powers.tex
 	make terms

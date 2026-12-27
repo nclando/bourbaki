@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 range_and_null_space.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > range_and_null_space.tex
 
-range_and_null_space.pdf: ../../*.tex ../../trademark.pdf *.tex range_and_null_space.tex graph.pdf
+range_and_null_space.pdf: ../../*.tex ../../trademark.pdf range_and_null_space.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode range_and_null_space.tex
 	../../latexrun range_and_null_space.tex
 	make terms

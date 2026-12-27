@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 digital_images.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > digital_images.tex
 
-digital_images.pdf: ../../*.tex ../../trademark.pdf *.tex digital_images.tex graph.pdf
+digital_images.pdf: ../../*.tex ../../trademark.pdf digital_images.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode digital_images.tex
 	../../latexrun digital_images.tex
 	make terms

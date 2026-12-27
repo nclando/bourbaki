@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 factorials.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > factorials.tex
 
-factorials.pdf: ../../*.tex ../../trademark.pdf *.tex factorials.tex graph.pdf
+factorials.pdf: ../../*.tex ../../trademark.pdf factorials.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode factorials.tex
 	../../latexrun factorials.tex
 	make terms

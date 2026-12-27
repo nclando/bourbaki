@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 matrix_product_inverses.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > matrix_product_inverses.tex
 
-matrix_product_inverses.pdf: ../../*.tex ../../trademark.pdf *.tex matrix_product_inverses.tex graph.pdf
+matrix_product_inverses.pdf: ../../*.tex ../../trademark.pdf matrix_product_inverses.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode matrix_product_inverses.tex
 	../../latexrun matrix_product_inverses.tex
 	make terms

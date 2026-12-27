@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 directed_shortest_path_problems.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > directed_shortest_path_problems.tex
 
-directed_shortest_path_problems.pdf: ../../*.tex ../../trademark.pdf *.tex directed_shortest_path_problems.tex graph.pdf
+directed_shortest_path_problems.pdf: ../../*.tex ../../trademark.pdf directed_shortest_path_problems.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode directed_shortest_path_problems.tex
 	../../latexrun directed_shortest_path_problems.tex
 	make terms

@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 real_similarity_transformations.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > real_similarity_transformations.tex
 
-real_similarity_transformations.pdf: ../../*.tex ../../trademark.pdf *.tex real_similarity_transformations.tex graph.pdf
+real_similarity_transformations.pdf: ../../*.tex ../../trademark.pdf real_similarity_transformations.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode real_similarity_transformations.tex
 	../../latexrun real_similarity_transformations.tex
 	make terms

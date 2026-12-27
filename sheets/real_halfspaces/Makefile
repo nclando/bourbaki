@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 real_halfspaces.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > real_halfspaces.tex
 
-real_halfspaces.pdf: ../../*.tex ../../trademark.pdf *.tex real_halfspaces.tex graph.pdf
+real_halfspaces.pdf: ../../*.tex ../../trademark.pdf real_halfspaces.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode real_halfspaces.tex
 	../../latexrun real_halfspaces.tex
 	make terms

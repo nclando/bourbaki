@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 number_of_disjoint_unions.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > number_of_disjoint_unions.tex
 
-number_of_disjoint_unions.pdf: ../../*.tex ../../trademark.pdf *.tex number_of_disjoint_unions.tex graph.pdf
+number_of_disjoint_unions.pdf: ../../*.tex ../../trademark.pdf number_of_disjoint_unions.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode number_of_disjoint_unions.tex
 	../../latexrun number_of_disjoint_unions.tex
 	make terms

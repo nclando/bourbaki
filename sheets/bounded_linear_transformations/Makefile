@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 bounded_linear_transformations.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > bounded_linear_transformations.tex
 
-bounded_linear_transformations.pdf: ../../*.tex ../../trademark.pdf *.tex bounded_linear_transformations.tex graph.pdf
+bounded_linear_transformations.pdf: ../../*.tex ../../trademark.pdf bounded_linear_transformations.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode bounded_linear_transformations.tex
 	../../latexrun bounded_linear_transformations.tex
 	make terms

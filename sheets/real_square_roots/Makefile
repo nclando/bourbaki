@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 real_square_roots.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > real_square_roots.tex
 
-real_square_roots.pdf: ../../*.tex ../../trademark.pdf *.tex real_square_roots.tex graph.pdf
+real_square_roots.pdf: ../../*.tex ../../trademark.pdf real_square_roots.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode real_square_roots.tex
 	../../latexrun real_square_roots.tex
 	make terms

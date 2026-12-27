@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 number_partitions.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > number_partitions.tex
 
-number_partitions.pdf: ../../*.tex ../../trademark.pdf *.tex number_partitions.tex graph.pdf
+number_partitions.pdf: ../../*.tex ../../trademark.pdf number_partitions.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode number_partitions.tex
 	../../latexrun number_partitions.tex
 	make terms

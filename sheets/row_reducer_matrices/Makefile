@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 row_reducer_matrices.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > row_reducer_matrices.tex
 
-row_reducer_matrices.pdf: ../../*.tex ../../trademark.pdf *.tex row_reducer_matrices.tex graph.pdf
+row_reducer_matrices.pdf: ../../*.tex ../../trademark.pdf row_reducer_matrices.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode row_reducer_matrices.tex
 	../../latexrun row_reducer_matrices.tex
 	make terms

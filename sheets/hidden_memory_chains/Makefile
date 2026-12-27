@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 hidden_memory_chains.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > hidden_memory_chains.tex
 
-hidden_memory_chains.pdf: ../../*.tex ../../trademark.pdf *.tex hidden_memory_chains.tex graph.pdf
+hidden_memory_chains.pdf: ../../*.tex ../../trademark.pdf hidden_memory_chains.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode hidden_memory_chains.tex
 	../../latexrun hidden_memory_chains.tex
 	make terms

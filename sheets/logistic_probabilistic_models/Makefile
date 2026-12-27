@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 logistic_probabilistic_models.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > logistic_probabilistic_models.tex
 
-logistic_probabilistic_models.pdf: ../../*.tex ../../trademark.pdf *.tex logistic_probabilistic_models.tex graph.pdf
+logistic_probabilistic_models.pdf: ../../*.tex ../../trademark.pdf logistic_probabilistic_models.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode logistic_probabilistic_models.tex
 	../../latexrun logistic_probabilistic_models.tex
 	make terms

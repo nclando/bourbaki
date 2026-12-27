@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 real_affine_transformations.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > real_affine_transformations.tex
 
-real_affine_transformations.pdf: ../../*.tex ../../trademark.pdf *.tex real_affine_transformations.tex graph.pdf
+real_affine_transformations.pdf: ../../*.tex ../../trademark.pdf real_affine_transformations.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode real_affine_transformations.tex
 	../../latexrun real_affine_transformations.tex
 	make terms

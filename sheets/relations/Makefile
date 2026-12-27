@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 relations.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > relations.tex
 
-relations.pdf: ../../*.tex ../../trademark.pdf *.tex relations.tex graph.pdf
+relations.pdf: ../../*.tex ../../trademark.pdf relations.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode relations.tex
 	../../latexrun relations.tex
 	make terms

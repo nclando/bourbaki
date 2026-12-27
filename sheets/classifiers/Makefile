@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 classifiers.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > classifiers.tex
 
-classifiers.pdf: ../../*.tex ../../trademark.pdf *.tex classifiers.tex graph.pdf
+classifiers.pdf: ../../*.tex ../../trademark.pdf classifiers.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode classifiers.tex
 	../../latexrun classifiers.tex
 	make terms

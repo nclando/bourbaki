@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 independent_sigma_algebras.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > independent_sigma_algebras.tex
 
-independent_sigma_algebras.pdf: ../../*.tex ../../trademark.pdf *.tex independent_sigma_algebras.tex graph.pdf
+independent_sigma_algebras.pdf: ../../*.tex ../../trademark.pdf independent_sigma_algebras.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode independent_sigma_algebras.tex
 	../../latexrun independent_sigma_algebras.tex
 	make terms

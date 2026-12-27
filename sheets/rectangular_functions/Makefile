@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 rectangular_functions.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > rectangular_functions.tex
 
-rectangular_functions.pdf: ../../*.tex ../../trademark.pdf *.tex rectangular_functions.tex graph.pdf
+rectangular_functions.pdf: ../../*.tex ../../trademark.pdf rectangular_functions.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode rectangular_functions.tex
 	../../latexrun rectangular_functions.tex
 	make terms

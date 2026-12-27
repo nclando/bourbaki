@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 maximum_likelihood_distributions.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > maximum_likelihood_distributions.tex
 
-maximum_likelihood_distributions.pdf: ../../*.tex ../../trademark.pdf *.tex maximum_likelihood_distributions.tex graph.pdf
+maximum_likelihood_distributions.pdf: ../../*.tex ../../trademark.pdf maximum_likelihood_distributions.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode maximum_likelihood_distributions.tex
 	../../latexrun maximum_likelihood_distributions.tex
 	make terms

@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 complex_distance.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > complex_distance.tex
 
-complex_distance.pdf: ../../*.tex ../../trademark.pdf *.tex complex_distance.tex graph.pdf
+complex_distance.pdf: ../../*.tex ../../trademark.pdf complex_distance.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode complex_distance.tex
 	../../latexrun complex_distance.tex
 	make terms

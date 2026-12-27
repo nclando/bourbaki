@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 logarithm.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > logarithm.tex
 
-logarithm.pdf: ../../*.tex ../../trademark.pdf *.tex logarithm.tex graph.pdf
+logarithm.pdf: ../../*.tex ../../trademark.pdf logarithm.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode logarithm.tex
 	../../latexrun logarithm.tex
 	make terms

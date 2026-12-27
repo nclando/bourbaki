@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 trees.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > trees.tex
 
-trees.pdf: ../../*.tex ../../trademark.pdf *.tex trees.tex graph.pdf
+trees.pdf: ../../*.tex ../../trademark.pdf trees.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode trees.tex
 	../../latexrun trees.tex
 	make terms

@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 random_variable_sigma_algebras.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > random_variable_sigma_algebras.tex
 
-random_variable_sigma_algebras.pdf: ../../*.tex ../../trademark.pdf *.tex random_variable_sigma_algebras.tex graph.pdf
+random_variable_sigma_algebras.pdf: ../../*.tex ../../trademark.pdf random_variable_sigma_algebras.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode random_variable_sigma_algebras.tex
 	../../latexrun random_variable_sigma_algebras.tex
 	make terms

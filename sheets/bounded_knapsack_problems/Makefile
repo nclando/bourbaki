@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 bounded_knapsack_problems.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > bounded_knapsack_problems.tex
 
-bounded_knapsack_problems.pdf: ../../*.tex ../../trademark.pdf *.tex bounded_knapsack_problems.tex graph.pdf
+bounded_knapsack_problems.pdf: ../../*.tex ../../trademark.pdf bounded_knapsack_problems.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode bounded_knapsack_problems.tex
 	../../latexrun bounded_knapsack_problems.tex
 	make terms

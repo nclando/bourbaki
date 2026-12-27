@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 marked_graphs.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > marked_graphs.tex
 
-marked_graphs.pdf: ../../*.tex ../../trademark.pdf *.tex marked_graphs.tex graph.pdf
+marked_graphs.pdf: ../../*.tex ../../trademark.pdf marked_graphs.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode marked_graphs.tex
 	../../latexrun marked_graphs.tex
 	make terms

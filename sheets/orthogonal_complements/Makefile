@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 orthogonal_complements.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > orthogonal_complements.tex
 
-orthogonal_complements.pdf: ../../*.tex ../../trademark.pdf *.tex orthogonal_complements.tex graph.pdf
+orthogonal_complements.pdf: ../../*.tex ../../trademark.pdf orthogonal_complements.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode orthogonal_complements.tex
 	../../latexrun orthogonal_complements.tex
 	make terms

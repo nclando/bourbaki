@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 set_complements.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > set_complements.tex
 
-set_complements.pdf: ../../*.tex ../../trademark.pdf *.tex set_complements.tex graph.pdf
+set_complements.pdf: ../../*.tex ../../trademark.pdf set_complements.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode set_complements.tex
 	../../latexrun set_complements.tex
 	make terms

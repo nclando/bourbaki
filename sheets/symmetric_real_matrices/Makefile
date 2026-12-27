@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 symmetric_real_matrices.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > symmetric_real_matrices.tex
 
-symmetric_real_matrices.pdf: ../../*.tex ../../trademark.pdf *.tex symmetric_real_matrices.tex graph.pdf
+symmetric_real_matrices.pdf: ../../*.tex ../../trademark.pdf symmetric_real_matrices.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode symmetric_real_matrices.tex
 	../../latexrun symmetric_real_matrices.tex
 	make terms

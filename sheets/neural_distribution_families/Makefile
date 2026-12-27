@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 neural_distribution_families.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > neural_distribution_families.tex
 
-neural_distribution_families.pdf: ../../*.tex ../../trademark.pdf *.tex neural_distribution_families.tex graph.pdf
+neural_distribution_families.pdf: ../../*.tex ../../trademark.pdf neural_distribution_families.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode neural_distribution_families.tex
 	../../latexrun neural_distribution_families.tex
 	make terms

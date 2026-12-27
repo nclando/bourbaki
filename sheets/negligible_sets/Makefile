@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 negligible_sets.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > negligible_sets.tex
 
-negligible_sets.pdf: ../../*.tex ../../trademark.pdf *.tex negligible_sets.tex graph.pdf
+negligible_sets.pdf: ../../*.tex ../../trademark.pdf negligible_sets.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode negligible_sets.tex
 	../../latexrun negligible_sets.tex
 	make terms

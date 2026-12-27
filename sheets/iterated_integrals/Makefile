@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 iterated_integrals.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > iterated_integrals.tex
 
-iterated_integrals.pdf: ../../*.tex ../../trademark.pdf *.tex iterated_integrals.tex graph.pdf
+iterated_integrals.pdf: ../../*.tex ../../trademark.pdf iterated_integrals.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode iterated_integrals.tex
 	../../latexrun iterated_integrals.tex
 	make terms

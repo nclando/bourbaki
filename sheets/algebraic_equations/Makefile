@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 algebraic_equations.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > algebraic_equations.tex
 
-algebraic_equations.pdf: ../../*.tex ../../trademark.pdf *.tex algebraic_equations.tex graph.pdf
+algebraic_equations.pdf: ../../*.tex ../../trademark.pdf algebraic_equations.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode algebraic_equations.tex
 	../../latexrun algebraic_equations.tex
 	make terms

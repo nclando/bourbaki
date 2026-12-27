@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 complex_measures.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > complex_measures.tex
 
-complex_measures.pdf: ../../*.tex ../../trademark.pdf *.tex complex_measures.tex graph.pdf
+complex_measures.pdf: ../../*.tex ../../trademark.pdf complex_measures.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode complex_measures.tex
 	../../latexrun complex_measures.tex
 	make terms

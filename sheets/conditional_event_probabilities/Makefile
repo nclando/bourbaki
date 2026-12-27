@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 conditional_event_probabilities.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > conditional_event_probabilities.tex
 
-conditional_event_probabilities.pdf: ../../*.tex ../../trademark.pdf *.tex conditional_event_probabilities.tex graph.pdf
+conditional_event_probabilities.pdf: ../../*.tex ../../trademark.pdf conditional_event_probabilities.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode conditional_event_probabilities.tex
 	../../latexrun conditional_event_probabilities.tex
 	make terms

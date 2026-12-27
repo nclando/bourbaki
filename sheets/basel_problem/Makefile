@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 basel_problem.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > basel_problem.tex
 
-basel_problem.pdf: ../../*.tex ../../trademark.pdf *.tex basel_problem.tex graph.pdf
+basel_problem.pdf: ../../*.tex ../../trademark.pdf basel_problem.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode basel_problem.tex
 	../../latexrun basel_problem.tex
 	make terms

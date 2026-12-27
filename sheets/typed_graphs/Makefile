@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 typed_graphs.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > typed_graphs.tex
 
-typed_graphs.pdf: ../../*.tex ../../trademark.pdf *.tex typed_graphs.tex graph.pdf
+typed_graphs.pdf: ../../*.tex ../../trademark.pdf typed_graphs.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode typed_graphs.tex
 	../../latexrun typed_graphs.tex
 	make terms

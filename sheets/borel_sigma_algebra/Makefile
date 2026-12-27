@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 borel_sigma_algebra.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > borel_sigma_algebra.tex
 
-borel_sigma_algebra.pdf: ../../*.tex ../../trademark.pdf *.tex borel_sigma_algebra.tex graph.pdf
+borel_sigma_algebra.pdf: ../../*.tex ../../trademark.pdf borel_sigma_algebra.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode borel_sigma_algebra.tex
 	../../latexrun borel_sigma_algebra.tex
 	make terms

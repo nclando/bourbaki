@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 outcome_variables.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > outcome_variables.tex
 
-outcome_variables.pdf: ../../*.tex ../../trademark.pdf *.tex outcome_variables.tex graph.pdf
+outcome_variables.pdf: ../../*.tex ../../trademark.pdf outcome_variables.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode outcome_variables.tex
 	../../latexrun outcome_variables.tex
 	make terms

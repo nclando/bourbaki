@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 monoid_subset_products.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > monoid_subset_products.tex
 
-monoid_subset_products.pdf: ../../*.tex ../../trademark.pdf *.tex monoid_subset_products.tex graph.pdf
+monoid_subset_products.pdf: ../../*.tex ../../trademark.pdf monoid_subset_products.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode monoid_subset_products.tex
 	../../latexrun monoid_subset_products.tex
 	make terms

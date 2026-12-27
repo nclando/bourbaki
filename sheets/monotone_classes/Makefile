@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 monotone_classes.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > monotone_classes.tex
 
-monotone_classes.pdf: ../../*.tex ../../trademark.pdf *.tex monotone_classes.tex graph.pdf
+monotone_classes.pdf: ../../*.tex ../../trademark.pdf monotone_classes.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode monotone_classes.tex
 	../../latexrun monotone_classes.tex
 	make terms

@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 eRM_learns_finite_realizable_classes.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > eRM_learns_finite_realizable_classes.tex
 
-eRM_learns_finite_realizable_classes.pdf: ../../*.tex ../../trademark.pdf *.tex eRM_learns_finite_realizable_classes.tex graph.pdf
+eRM_learns_finite_realizable_classes.pdf: ../../*.tex ../../trademark.pdf eRM_learns_finite_realizable_classes.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode eRM_learns_finite_realizable_classes.tex
 	../../latexrun eRM_learns_finite_realizable_classes.tex
 	make terms

@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 matrix_rings.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > matrix_rings.tex
 
-matrix_rings.pdf: ../../*.tex ../../trademark.pdf *.tex matrix_rings.tex graph.pdf
+matrix_rings.pdf: ../../*.tex ../../trademark.pdf matrix_rings.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode matrix_rings.tex
 	../../latexrun matrix_rings.tex
 	make terms

@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 sigma_algebras.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > sigma_algebras.tex
 
-sigma_algebras.pdf: ../../*.tex ../../trademark.pdf *.tex sigma_algebras.tex graph.pdf
+sigma_algebras.pdf: ../../*.tex ../../trademark.pdf sigma_algebras.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode sigma_algebras.tex
 	../../latexrun sigma_algebras.tex
 	make terms

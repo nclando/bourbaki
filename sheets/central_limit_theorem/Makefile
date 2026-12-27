@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 central_limit_theorem.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > central_limit_theorem.tex
 
-central_limit_theorem.pdf: ../../*.tex ../../trademark.pdf *.tex central_limit_theorem.tex graph.pdf
+central_limit_theorem.pdf: ../../*.tex ../../trademark.pdf central_limit_theorem.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode central_limit_theorem.tex
 	../../latexrun central_limit_theorem.tex
 	make terms

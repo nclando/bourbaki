@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 real_convex_sets_and_halfspaces.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > real_convex_sets_and_halfspaces.tex
 
-real_convex_sets_and_halfspaces.pdf: ../../*.tex ../../trademark.pdf *.tex real_convex_sets_and_halfspaces.tex graph.pdf
+real_convex_sets_and_halfspaces.pdf: ../../*.tex ../../trademark.pdf real_convex_sets_and_halfspaces.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode real_convex_sets_and_halfspaces.tex
 	../../latexrun real_convex_sets_and_halfspaces.tex
 	make terms

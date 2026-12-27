@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 natural_powers.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > natural_powers.tex
 
-natural_powers.pdf: ../../*.tex ../../trademark.pdf *.tex natural_powers.tex graph.pdf
+natural_powers.pdf: ../../*.tex ../../trademark.pdf natural_powers.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode natural_powers.tex
 	../../latexrun natural_powers.tex
 	make terms

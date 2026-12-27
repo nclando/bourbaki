@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 real-valued_outcome_variables.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > real-valued_outcome_variables.tex
 
-real-valued_outcome_variables.pdf: ../../*.tex ../../trademark.pdf *.tex real-valued_outcome_variables.tex graph.pdf
+real-valued_outcome_variables.pdf: ../../*.tex ../../trademark.pdf real-valued_outcome_variables.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode real-valued_outcome_variables.tex
 	../../latexrun real-valued_outcome_variables.tex
 	make terms

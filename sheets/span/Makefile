@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 span.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > span.tex
 
-span.pdf: ../../*.tex ../../trademark.pdf *.tex span.tex graph.pdf
+span.pdf: ../../*.tex ../../trademark.pdf span.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode span.tex
 	../../latexrun span.tex
 	make terms

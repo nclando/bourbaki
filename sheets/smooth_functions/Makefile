@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 smooth_functions.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > smooth_functions.tex
 
-smooth_functions.pdf: ../../*.tex ../../trademark.pdf *.tex smooth_functions.tex graph.pdf
+smooth_functions.pdf: ../../*.tex ../../trademark.pdf smooth_functions.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode smooth_functions.tex
 	../../latexrun smooth_functions.tex
 	make terms

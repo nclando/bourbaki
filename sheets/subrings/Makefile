@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 subrings.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > subrings.tex
 
-subrings.pdf: ../../*.tex ../../trademark.pdf *.tex subrings.tex graph.pdf
+subrings.pdf: ../../*.tex ../../trademark.pdf subrings.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode subrings.tex
 	../../latexrun subrings.tex
 	make terms

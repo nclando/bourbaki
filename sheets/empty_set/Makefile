@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 empty_set.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > empty_set.tex
 
-empty_set.pdf: ../../*.tex ../../trademark.pdf *.tex empty_set.tex graph.pdf
+empty_set.pdf: ../../*.tex ../../trademark.pdf empty_set.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode empty_set.tex
 	../../latexrun empty_set.tex
 	make terms

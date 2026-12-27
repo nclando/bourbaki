@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 digital_naturals.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > digital_naturals.tex
 
-digital_naturals.pdf: ../../*.tex ../../trademark.pdf *.tex digital_naturals.tex graph.pdf
+digital_naturals.pdf: ../../*.tex ../../trademark.pdf digital_naturals.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode digital_naturals.tex
 	../../latexrun digital_naturals.tex
 	make terms

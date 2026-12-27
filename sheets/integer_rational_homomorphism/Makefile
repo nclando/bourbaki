@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 integer_rational_homomorphism.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > integer_rational_homomorphism.tex
 
-integer_rational_homomorphism.pdf: ../../*.tex ../../trademark.pdf *.tex integer_rational_homomorphism.tex graph.pdf
+integer_rational_homomorphism.pdf: ../../*.tex ../../trademark.pdf integer_rational_homomorphism.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode integer_rational_homomorphism.tex
 	../../latexrun integer_rational_homomorphism.tex
 	make terms

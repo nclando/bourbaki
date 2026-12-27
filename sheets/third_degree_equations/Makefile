@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 third_degree_equations.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > third_degree_equations.tex
 
-third_degree_equations.pdf: ../../*.tex ../../trademark.pdf *.tex third_degree_equations.tex graph.pdf
+third_degree_equations.pdf: ../../*.tex ../../trademark.pdf third_degree_equations.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode third_degree_equations.tex
 	../../latexrun third_degree_equations.tex
 	make terms

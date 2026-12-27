@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 matrix_permanents.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > matrix_permanents.tex
 
-matrix_permanents.pdf: ../../*.tex ../../trademark.pdf *.tex matrix_permanents.tex graph.pdf
+matrix_permanents.pdf: ../../*.tex ../../trademark.pdf matrix_permanents.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode matrix_permanents.tex
 	../../latexrun matrix_permanents.tex
 	make terms

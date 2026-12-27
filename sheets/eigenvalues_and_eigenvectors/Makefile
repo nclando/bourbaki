@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 eigenvalues_and_eigenvectors.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > eigenvalues_and_eigenvectors.tex
 
-eigenvalues_and_eigenvectors.pdf: ../../*.tex ../../trademark.pdf *.tex eigenvalues_and_eigenvectors.tex graph.pdf
+eigenvalues_and_eigenvectors.pdf: ../../*.tex ../../trademark.pdf eigenvalues_and_eigenvectors.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode eigenvalues_and_eigenvectors.tex
 	../../latexrun eigenvalues_and_eigenvectors.tex
 	make terms

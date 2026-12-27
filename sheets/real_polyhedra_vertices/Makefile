@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 real_polyhedra_vertices.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > real_polyhedra_vertices.tex
 
-real_polyhedra_vertices.pdf: ../../*.tex ../../trademark.pdf *.tex real_polyhedra_vertices.tex graph.pdf
+real_polyhedra_vertices.pdf: ../../*.tex ../../trademark.pdf real_polyhedra_vertices.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode real_polyhedra_vertices.tex
 	../../latexrun real_polyhedra_vertices.tex
 	make terms

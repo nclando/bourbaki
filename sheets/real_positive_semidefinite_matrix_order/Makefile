@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 real_positive_semidefinite_matrix_order.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > real_positive_semidefinite_matrix_order.tex
 
-real_positive_semidefinite_matrix_order.pdf: ../../*.tex ../../trademark.pdf *.tex real_positive_semidefinite_matrix_order.tex graph.pdf
+real_positive_semidefinite_matrix_order.pdf: ../../*.tex ../../trademark.pdf real_positive_semidefinite_matrix_order.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode real_positive_semidefinite_matrix_order.tex
 	../../latexrun real_positive_semidefinite_matrix_order.tex
 	make terms

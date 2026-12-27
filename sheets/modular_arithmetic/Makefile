@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 modular_arithmetic.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > modular_arithmetic.tex
 
-modular_arithmetic.pdf: ../../*.tex ../../trademark.pdf *.tex modular_arithmetic.tex graph.pdf
+modular_arithmetic.pdf: ../../*.tex ../../trademark.pdf modular_arithmetic.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode modular_arithmetic.tex
 	../../latexrun modular_arithmetic.tex
 	make terms

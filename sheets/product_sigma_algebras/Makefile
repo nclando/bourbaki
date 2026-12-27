@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 product_sigma_algebras.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > product_sigma_algebras.tex
 
-product_sigma_algebras.pdf: ../../*.tex ../../trademark.pdf *.tex product_sigma_algebras.tex graph.pdf
+product_sigma_algebras.pdf: ../../*.tex ../../trademark.pdf product_sigma_algebras.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode product_sigma_algebras.tex
 	../../latexrun product_sigma_algebras.tex
 	make terms

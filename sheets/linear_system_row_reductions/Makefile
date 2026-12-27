@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 linear_system_row_reductions.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > linear_system_row_reductions.tex
 
-linear_system_row_reductions.pdf: ../../*.tex ../../trademark.pdf *.tex linear_system_row_reductions.tex graph.pdf
+linear_system_row_reductions.pdf: ../../*.tex ../../trademark.pdf linear_system_row_reductions.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode linear_system_row_reductions.tex
 	../../latexrun linear_system_row_reductions.tex
 	make terms

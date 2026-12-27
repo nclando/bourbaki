@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 pAC_learnable_hypotheses.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > pAC_learnable_hypotheses.tex
 
-pAC_learnable_hypotheses.pdf: ../../*.tex ../../trademark.pdf *.tex pAC_learnable_hypotheses.tex graph.pdf
+pAC_learnable_hypotheses.pdf: ../../*.tex ../../trademark.pdf pAC_learnable_hypotheses.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode pAC_learnable_hypotheses.tex
 	../../latexrun pAC_learnable_hypotheses.tex
 	make terms

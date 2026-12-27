@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 normal_correlation.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > normal_correlation.tex
 
-normal_correlation.pdf: ../../*.tex ../../trademark.pdf *.tex normal_correlation.tex graph.pdf
+normal_correlation.pdf: ../../*.tex ../../trademark.pdf normal_correlation.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode normal_correlation.tex
 	../../latexrun normal_correlation.tex
 	make terms

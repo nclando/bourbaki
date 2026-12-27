@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 plane_distance.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > plane_distance.tex
 
-plane_distance.pdf: ../../*.tex ../../trademark.pdf *.tex plane_distance.tex graph.pdf
+plane_distance.pdf: ../../*.tex ../../trademark.pdf plane_distance.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode plane_distance.tex
 	../../latexrun plane_distance.tex
 	make terms

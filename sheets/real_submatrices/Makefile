@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 real_submatrices.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > real_submatrices.tex
 
-real_submatrices.pdf: ../../*.tex ../../trademark.pdf *.tex real_submatrices.tex graph.pdf
+real_submatrices.pdf: ../../*.tex ../../trademark.pdf real_submatrices.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode real_submatrices.tex
 	../../latexrun real_submatrices.tex
 	make terms

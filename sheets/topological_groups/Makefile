@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 topological_groups.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > topological_groups.tex
 
-topological_groups.pdf: ../../*.tex ../../trademark.pdf *.tex topological_groups.tex graph.pdf
+topological_groups.pdf: ../../*.tex ../../trademark.pdf topological_groups.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode topological_groups.tex
 	../../latexrun topological_groups.tex
 	make terms

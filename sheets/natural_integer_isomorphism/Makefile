@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 natural_integer_isomorphism.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > natural_integer_isomorphism.tex
 
-natural_integer_isomorphism.pdf: ../../*.tex ../../trademark.pdf *.tex natural_integer_isomorphism.tex graph.pdf
+natural_integer_isomorphism.pdf: ../../*.tex ../../trademark.pdf natural_integer_isomorphism.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode natural_integer_isomorphism.tex
 	../../latexrun natural_integer_isomorphism.tex
 	make terms

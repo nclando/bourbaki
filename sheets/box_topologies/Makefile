@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 box_topologies.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > box_topologies.tex
 
-box_topologies.pdf: ../../*.tex ../../trademark.pdf *.tex box_topologies.tex graph.pdf
+box_topologies.pdf: ../../*.tex ../../trademark.pdf box_topologies.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode box_topologies.tex
 	../../latexrun box_topologies.tex
 	make terms

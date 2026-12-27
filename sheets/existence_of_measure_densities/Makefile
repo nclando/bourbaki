@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 existence_of_measure_densities.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > existence_of_measure_densities.tex
 
-existence_of_measure_densities.pdf: ../../*.tex ../../trademark.pdf *.tex existence_of_measure_densities.tex graph.pdf
+existence_of_measure_densities.pdf: ../../*.tex ../../trademark.pdf existence_of_measure_densities.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode existence_of_measure_densities.tex
 	../../latexrun existence_of_measure_densities.tex
 	make terms

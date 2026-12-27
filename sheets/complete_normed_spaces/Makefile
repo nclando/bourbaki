@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 complete_normed_spaces.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > complete_normed_spaces.tex
 
-complete_normed_spaces.pdf: ../../*.tex ../../trademark.pdf *.tex complete_normed_spaces.tex graph.pdf
+complete_normed_spaces.pdf: ../../*.tex ../../trademark.pdf complete_normed_spaces.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode complete_normed_spaces.tex
 	../../latexrun complete_normed_spaces.tex
 	make terms

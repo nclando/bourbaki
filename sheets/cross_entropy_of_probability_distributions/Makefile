@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 cross_entropy_of_probability_distributions.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > cross_entropy_of_probability_distributions.tex
 
-cross_entropy_of_probability_distributions.pdf: ../../*.tex ../../trademark.pdf *.tex cross_entropy_of_probability_distributions.tex graph.pdf
+cross_entropy_of_probability_distributions.pdf: ../../*.tex ../../trademark.pdf cross_entropy_of_probability_distributions.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode cross_entropy_of_probability_distributions.tex
 	../../latexrun cross_entropy_of_probability_distributions.tex
 	make terms

@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 diffeomorphisms.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > diffeomorphisms.tex
 
-diffeomorphisms.pdf: ../../*.tex ../../trademark.pdf *.tex diffeomorphisms.tex graph.pdf
+diffeomorphisms.pdf: ../../*.tex ../../trademark.pdf diffeomorphisms.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode diffeomorphisms.tex
 	../../latexrun diffeomorphisms.tex
 	make terms

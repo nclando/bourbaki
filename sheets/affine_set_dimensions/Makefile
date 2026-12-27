@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 affine_set_dimensions.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > affine_set_dimensions.tex
 
-affine_set_dimensions.pdf: ../../*.tex ../../trademark.pdf *.tex affine_set_dimensions.tex graph.pdf
+affine_set_dimensions.pdf: ../../*.tex ../../trademark.pdf affine_set_dimensions.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode affine_set_dimensions.tex
 	../../latexrun affine_set_dimensions.tex
 	make terms

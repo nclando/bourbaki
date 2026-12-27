@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 real_vectors.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > real_vectors.tex
 
-real_vectors.pdf: ../../*.tex ../../trademark.pdf *.tex real_vectors.tex graph.pdf
+real_vectors.pdf: ../../*.tex ../../trademark.pdf real_vectors.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode real_vectors.tex
 	../../latexrun real_vectors.tex
 	make terms

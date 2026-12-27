@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 almost_sure_events.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > almost_sure_events.tex
 
-almost_sure_events.pdf: ../../*.tex ../../trademark.pdf *.tex almost_sure_events.tex graph.pdf
+almost_sure_events.pdf: ../../*.tex ../../trademark.pdf almost_sure_events.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode almost_sure_events.tex
 	../../latexrun almost_sure_events.tex
 	make terms

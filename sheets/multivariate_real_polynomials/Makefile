@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 multivariate_real_polynomials.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > multivariate_real_polynomials.tex
 
-multivariate_real_polynomials.pdf: ../../*.tex ../../trademark.pdf *.tex multivariate_real_polynomials.tex graph.pdf
+multivariate_real_polynomials.pdf: ../../*.tex ../../trademark.pdf multivariate_real_polynomials.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode multivariate_real_polynomials.tex
 	../../latexrun multivariate_real_polynomials.tex
 	make terms

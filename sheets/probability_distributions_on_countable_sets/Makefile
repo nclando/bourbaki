@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 probability_distributions_on_countable_sets.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > probability_distributions_on_countable_sets.tex
 
-probability_distributions_on_countable_sets.pdf: ../../*.tex ../../trademark.pdf *.tex probability_distributions_on_countable_sets.tex graph.pdf
+probability_distributions_on_countable_sets.pdf: ../../*.tex ../../trademark.pdf probability_distributions_on_countable_sets.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode probability_distributions_on_countable_sets.tex
 	../../latexrun probability_distributions_on_countable_sets.tex
 	make terms

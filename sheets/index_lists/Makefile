@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 index_lists.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > index_lists.tex
 
-index_lists.pdf: ../../*.tex ../../trademark.pdf *.tex index_lists.tex graph.pdf
+index_lists.pdf: ../../*.tex ../../trademark.pdf index_lists.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode index_lists.tex
 	../../latexrun index_lists.tex
 	make terms

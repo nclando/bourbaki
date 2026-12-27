@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 matrix_rank.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > matrix_rank.tex
 
-matrix_rank.pdf: ../../*.tex ../../trademark.pdf *.tex matrix_rank.tex graph.pdf
+matrix_rank.pdf: ../../*.tex ../../trademark.pdf matrix_rank.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode matrix_rank.tex
 	../../latexrun matrix_rank.tex
 	make terms

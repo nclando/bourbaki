@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 isomorphisms.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > isomorphisms.tex
 
-isomorphisms.pdf: ../../*.tex ../../trademark.pdf *.tex isomorphisms.tex graph.pdf
+isomorphisms.pdf: ../../*.tex ../../trademark.pdf isomorphisms.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode isomorphisms.tex
 	../../latexrun isomorphisms.tex
 	make terms

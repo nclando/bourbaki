@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 quantizations.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > quantizations.tex
 
-quantizations.pdf: ../../*.tex ../../trademark.pdf *.tex quantizations.tex graph.pdf
+quantizations.pdf: ../../*.tex ../../trademark.pdf quantizations.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode quantizations.tex
 	../../latexrun quantizations.tex
 	make terms

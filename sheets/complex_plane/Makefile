@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 complex_plane.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > complex_plane.tex
 
-complex_plane.pdf: ../../*.tex ../../trademark.pdf *.tex complex_plane.tex graph.pdf
+complex_plane.pdf: ../../*.tex ../../trademark.pdf complex_plane.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode complex_plane.tex
 	../../latexrun complex_plane.tex
 	make terms

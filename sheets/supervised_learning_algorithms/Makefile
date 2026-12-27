@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 supervised_learning_algorithms.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > supervised_learning_algorithms.tex
 
-supervised_learning_algorithms.pdf: ../../*.tex ../../trademark.pdf *.tex supervised_learning_algorithms.tex graph.pdf
+supervised_learning_algorithms.pdf: ../../*.tex ../../trademark.pdf supervised_learning_algorithms.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode supervised_learning_algorithms.tex
 	../../latexrun supervised_learning_algorithms.tex
 	make terms

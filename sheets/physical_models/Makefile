@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 physical_models.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > physical_models.tex
 
-physical_models.pdf: ../../*.tex ../../trademark.pdf *.tex physical_models.tex graph.pdf
+physical_models.pdf: ../../*.tex ../../trademark.pdf physical_models.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode physical_models.tex
 	../../latexrun physical_models.tex
 	make terms

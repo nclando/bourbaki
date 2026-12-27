@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 barycentric_coordinates.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > barycentric_coordinates.tex
 
-barycentric_coordinates.pdf: ../../*.tex ../../trademark.pdf *.tex barycentric_coordinates.tex graph.pdf
+barycentric_coordinates.pdf: ../../*.tex ../../trademark.pdf barycentric_coordinates.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode barycentric_coordinates.tex
 	../../latexrun barycentric_coordinates.tex
 	make terms

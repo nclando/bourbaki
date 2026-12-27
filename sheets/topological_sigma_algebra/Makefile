@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 topological_sigma_algebra.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > topological_sigma_algebra.tex
 
-topological_sigma_algebra.pdf: ../../*.tex ../../trademark.pdf *.tex topological_sigma_algebra.tex graph.pdf
+topological_sigma_algebra.pdf: ../../*.tex ../../trademark.pdf topological_sigma_algebra.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode topological_sigma_algebra.tex
 	../../latexrun topological_sigma_algebra.tex
 	make terms

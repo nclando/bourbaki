@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 supervised_probabilistic_data_models.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > supervised_probabilistic_data_models.tex
 
-supervised_probabilistic_data_models.pdf: ../../*.tex ../../trademark.pdf *.tex supervised_probabilistic_data_models.tex graph.pdf
+supervised_probabilistic_data_models.pdf: ../../*.tex ../../trademark.pdf supervised_probabilistic_data_models.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode supervised_probabilistic_data_models.tex
 	../../latexrun supervised_probabilistic_data_models.tex
 	make terms

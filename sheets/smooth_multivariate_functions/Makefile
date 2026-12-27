@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 smooth_multivariate_functions.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > smooth_multivariate_functions.tex
 
-smooth_multivariate_functions.pdf: ../../*.tex ../../trademark.pdf *.tex smooth_multivariate_functions.tex graph.pdf
+smooth_multivariate_functions.pdf: ../../*.tex ../../trademark.pdf smooth_multivariate_functions.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode smooth_multivariate_functions.tex
 	../../latexrun smooth_multivariate_functions.tex
 	make terms

@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 introduction.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > introduction.tex
 
-introduction.pdf: ../../*.tex ../../trademark.pdf *.tex introduction.tex graph.pdf
+introduction.pdf: ../../*.tex ../../trademark.pdf introduction.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode introduction.tex
 	../../latexrun introduction.tex
 	make terms

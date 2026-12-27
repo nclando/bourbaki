@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 dimension_reducers.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > dimension_reducers.tex
 
-dimension_reducers.pdf: ../../*.tex ../../trademark.pdf *.tex dimension_reducers.tex graph.pdf
+dimension_reducers.pdf: ../../*.tex ../../trademark.pdf dimension_reducers.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode dimension_reducers.tex
 	../../latexrun dimension_reducers.tex
 	make terms

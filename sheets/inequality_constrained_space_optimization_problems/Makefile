@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 inequality_constrained_space_optimization_problems.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > inequality_constrained_space_optimization_problems.tex
 
-inequality_constrained_space_optimization_problems.pdf: ../../*.tex ../../trademark.pdf *.tex inequality_constrained_space_optimization_problems.tex graph.pdf
+inequality_constrained_space_optimization_problems.pdf: ../../*.tex ../../trademark.pdf inequality_constrained_space_optimization_problems.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode inequality_constrained_space_optimization_problems.tex
 	../../latexrun inequality_constrained_space_optimization_problems.tex
 	make terms

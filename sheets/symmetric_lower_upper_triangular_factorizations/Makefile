@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 symmetric_lower_upper_triangular_factorizations.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > symmetric_lower_upper_triangular_factorizations.tex
 
-symmetric_lower_upper_triangular_factorizations.pdf: ../../*.tex ../../trademark.pdf *.tex symmetric_lower_upper_triangular_factorizations.tex graph.pdf
+symmetric_lower_upper_triangular_factorizations.pdf: ../../*.tex ../../trademark.pdf symmetric_lower_upper_triangular_factorizations.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode symmetric_lower_upper_triangular_factorizations.tex
 	../../latexrun symmetric_lower_upper_triangular_factorizations.tex
 	make terms

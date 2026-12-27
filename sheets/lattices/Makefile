@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 lattices.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > lattices.tex
 
-lattices.pdf: ../../*.tex ../../trademark.pdf *.tex lattices.tex graph.pdf
+lattices.pdf: ../../*.tex ../../trademark.pdf lattices.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode lattices.tex
 	../../latexrun lattices.tex
 	make terms

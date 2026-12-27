@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 affinely_independent_vectors.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > affinely_independent_vectors.tex
 
-affinely_independent_vectors.pdf: ../../*.tex ../../trademark.pdf *.tex affinely_independent_vectors.tex graph.pdf
+affinely_independent_vectors.pdf: ../../*.tex ../../trademark.pdf affinely_independent_vectors.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode affinely_independent_vectors.tex
 	../../latexrun affinely_independent_vectors.tex
 	make terms

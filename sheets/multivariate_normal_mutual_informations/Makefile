@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 multivariate_normal_mutual_informations.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > multivariate_normal_mutual_informations.tex
 
-multivariate_normal_mutual_informations.pdf: ../../*.tex ../../trademark.pdf *.tex multivariate_normal_mutual_informations.tex graph.pdf
+multivariate_normal_mutual_informations.pdf: ../../*.tex ../../trademark.pdf multivariate_normal_mutual_informations.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode multivariate_normal_mutual_informations.tex
 	../../latexrun multivariate_normal_mutual_informations.tex
 	make terms

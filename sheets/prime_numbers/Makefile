@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 prime_numbers.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > prime_numbers.tex
 
-prime_numbers.pdf: ../../*.tex ../../trademark.pdf *.tex prime_numbers.tex graph.pdf
+prime_numbers.pdf: ../../*.tex ../../trademark.pdf prime_numbers.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode prime_numbers.tex
 	../../latexrun prime_numbers.tex
 	make terms

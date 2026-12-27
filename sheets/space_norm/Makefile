@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 space_norm.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > space_norm.tex
 
-space_norm.pdf: ../../*.tex ../../trademark.pdf *.tex space_norm.tex graph.pdf
+space_norm.pdf: ../../*.tex ../../trademark.pdf space_norm.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode space_norm.tex
 	../../latexrun space_norm.tex
 	make terms

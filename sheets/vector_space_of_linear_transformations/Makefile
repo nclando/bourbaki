@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 vector_space_of_linear_transformations.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > vector_space_of_linear_transformations.tex
 
-vector_space_of_linear_transformations.pdf: ../../*.tex ../../trademark.pdf *.tex vector_space_of_linear_transformations.tex graph.pdf
+vector_space_of_linear_transformations.pdf: ../../*.tex ../../trademark.pdf vector_space_of_linear_transformations.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode vector_space_of_linear_transformations.tex
 	../../latexrun vector_space_of_linear_transformations.tex
 	make terms

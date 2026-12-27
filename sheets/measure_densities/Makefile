@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 measure_densities.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > measure_densities.tex
 
-measure_densities.pdf: ../../*.tex ../../trademark.pdf *.tex measure_densities.tex graph.pdf
+measure_densities.pdf: ../../*.tex ../../trademark.pdf measure_densities.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode measure_densities.tex
 	../../latexrun measure_densities.tex
 	make terms

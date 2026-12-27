@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 complex_limits.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > complex_limits.tex
 
-complex_limits.pdf: ../../*.tex ../../trademark.pdf *.tex complex_limits.tex graph.pdf
+complex_limits.pdf: ../../*.tex ../../trademark.pdf complex_limits.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode complex_limits.tex
 	../../latexrun complex_limits.tex
 	make terms

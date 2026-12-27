@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 vector-valued_multivariate_functions.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > vector-valued_multivariate_functions.tex
 
-vector-valued_multivariate_functions.pdf: ../../*.tex ../../trademark.pdf *.tex vector-valued_multivariate_functions.tex graph.pdf
+vector-valued_multivariate_functions.pdf: ../../*.tex ../../trademark.pdf vector-valued_multivariate_functions.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode vector-valued_multivariate_functions.tex
 	../../latexrun vector-valued_multivariate_functions.tex
 	make terms

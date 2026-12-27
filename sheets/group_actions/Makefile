@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 group_actions.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > group_actions.tex
 
-group_actions.pdf: ../../*.tex ../../trademark.pdf *.tex group_actions.tex graph.pdf
+group_actions.pdf: ../../*.tex ../../trademark.pdf group_actions.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode group_actions.tex
 	../../latexrun group_actions.tex
 	make terms

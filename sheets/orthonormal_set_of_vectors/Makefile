@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 orthonormal_set_of_vectors.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > orthonormal_set_of_vectors.tex
 
-orthonormal_set_of_vectors.pdf: ../../*.tex ../../trademark.pdf *.tex orthonormal_set_of_vectors.tex graph.pdf
+orthonormal_set_of_vectors.pdf: ../../*.tex ../../trademark.pdf orthonormal_set_of_vectors.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode orthonormal_set_of_vectors.tex
 	../../latexrun orthonormal_set_of_vectors.tex
 	make terms

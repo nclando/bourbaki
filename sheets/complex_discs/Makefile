@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 complex_discs.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > complex_discs.tex
 
-complex_discs.pdf: ../../*.tex ../../trademark.pdf *.tex complex_discs.tex graph.pdf
+complex_discs.pdf: ../../*.tex ../../trademark.pdf complex_discs.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode complex_discs.tex
 	../../latexrun complex_discs.tex
 	make terms

@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 set_products.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > set_products.tex
 
-set_products.pdf: ../../*.tex ../../trademark.pdf *.tex set_products.tex graph.pdf
+set_products.pdf: ../../*.tex ../../trademark.pdf set_products.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode set_products.tex
 	../../latexrun set_products.tex
 	make terms

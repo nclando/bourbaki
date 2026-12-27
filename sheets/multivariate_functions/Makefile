@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 multivariate_functions.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > multivariate_functions.tex
 
-multivariate_functions.pdf: ../../*.tex ../../trademark.pdf *.tex multivariate_functions.tex graph.pdf
+multivariate_functions.pdf: ../../*.tex ../../trademark.pdf multivariate_functions.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode multivariate_functions.tex
 	../../latexrun multivariate_functions.tex
 	make terms

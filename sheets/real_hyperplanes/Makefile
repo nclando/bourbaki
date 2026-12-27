@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 real_hyperplanes.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > real_hyperplanes.tex
 
-real_hyperplanes.pdf: ../../*.tex ../../trademark.pdf *.tex real_hyperplanes.tex graph.pdf
+real_hyperplanes.pdf: ../../*.tex ../../trademark.pdf real_hyperplanes.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode real_hyperplanes.tex
 	../../latexrun real_hyperplanes.tex
 	make terms

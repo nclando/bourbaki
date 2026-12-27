@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 submodular_functions.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > submodular_functions.tex
 
-submodular_functions.pdf: ../../*.tex ../../trademark.pdf *.tex submodular_functions.tex graph.pdf
+submodular_functions.pdf: ../../*.tex ../../trademark.pdf submodular_functions.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode submodular_functions.tex
 	../../latexrun submodular_functions.tex
 	make terms

@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 matrix_scalar_product.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > matrix_scalar_product.tex
 
-matrix_scalar_product.pdf: ../../*.tex ../../trademark.pdf *.tex matrix_scalar_product.tex graph.pdf
+matrix_scalar_product.pdf: ../../*.tex ../../trademark.pdf matrix_scalar_product.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode matrix_scalar_product.tex
 	../../latexrun matrix_scalar_product.tex
 	make terms

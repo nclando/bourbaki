@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 uncertain_events.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > uncertain_events.tex
 
-uncertain_events.pdf: ../../*.tex ../../trademark.pdf *.tex uncertain_events.tex graph.pdf
+uncertain_events.pdf: ../../*.tex ../../trademark.pdf uncertain_events.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode uncertain_events.tex
 	../../latexrun uncertain_events.tex
 	make terms

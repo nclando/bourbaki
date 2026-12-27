@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 subset_systems.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > subset_systems.tex
 
-subset_systems.pdf: ../../*.tex ../../trademark.pdf *.tex subset_systems.tex graph.pdf
+subset_systems.pdf: ../../*.tex ../../trademark.pdf subset_systems.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode subset_systems.tex
 	../../latexrun subset_systems.tex
 	make terms

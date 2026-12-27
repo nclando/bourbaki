@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 consistent_inductors.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > consistent_inductors.tex
 
-consistent_inductors.pdf: ../../*.tex ../../trademark.pdf *.tex consistent_inductors.tex graph.pdf
+consistent_inductors.pdf: ../../*.tex ../../trademark.pdf consistent_inductors.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode consistent_inductors.tex
 	../../latexrun consistent_inductors.tex
 	make terms

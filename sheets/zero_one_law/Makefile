@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 zero_one_law.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > zero_one_law.tex
 
-zero_one_law.pdf: ../../*.tex ../../trademark.pdf *.tex zero_one_law.tex graph.pdf
+zero_one_law.pdf: ../../*.tex ../../trademark.pdf zero_one_law.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode zero_one_law.tex
 	../../latexrun zero_one_law.tex
 	make terms

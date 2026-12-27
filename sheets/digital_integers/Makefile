@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 digital_integers.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > digital_integers.tex
 
-digital_integers.pdf: ../../*.tex ../../trademark.pdf *.tex digital_integers.tex graph.pdf
+digital_integers.pdf: ../../*.tex ../../trademark.pdf digital_integers.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode digital_integers.tex
 	../../latexrun digital_integers.tex
 	make terms

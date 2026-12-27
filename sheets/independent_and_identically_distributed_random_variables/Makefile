@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 independent_and_identically_distributed_random_variables.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > independent_and_identically_distributed_random_variables.tex
 
-independent_and_identically_distributed_random_variables.pdf: ../../*.tex ../../trademark.pdf *.tex independent_and_identically_distributed_random_variables.tex graph.pdf
+independent_and_identically_distributed_random_variables.pdf: ../../*.tex ../../trademark.pdf independent_and_identically_distributed_random_variables.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode independent_and_identically_distributed_random_variables.tex
 	../../latexrun independent_and_identically_distributed_random_variables.tex
 	make terms

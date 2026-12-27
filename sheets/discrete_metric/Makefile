@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 discrete_metric.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > discrete_metric.tex
 
-discrete_metric.pdf: ../../*.tex ../../trademark.pdf *.tex discrete_metric.tex graph.pdf
+discrete_metric.pdf: ../../*.tex ../../trademark.pdf discrete_metric.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode discrete_metric.tex
 	../../latexrun discrete_metric.tex
 	make terms

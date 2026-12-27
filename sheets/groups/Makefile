@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 groups.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > groups.tex
 
-groups.pdf: ../../*.tex ../../trademark.pdf *.tex groups.tex graph.pdf
+groups.pdf: ../../*.tex ../../trademark.pdf groups.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode groups.tex
 	../../latexrun groups.tex
 	make terms

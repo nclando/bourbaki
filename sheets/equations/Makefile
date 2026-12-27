@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 equations.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > equations.tex
 
-equations.pdf: ../../*.tex ../../trademark.pdf *.tex equations.tex graph.pdf
+equations.pdf: ../../*.tex ../../trademark.pdf equations.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode equations.tex
 	../../latexrun equations.tex
 	make terms

@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 interchangeable_measures.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > interchangeable_measures.tex
 
-interchangeable_measures.pdf: ../../*.tex ../../trademark.pdf *.tex interchangeable_measures.tex graph.pdf
+interchangeable_measures.pdf: ../../*.tex ../../trademark.pdf interchangeable_measures.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode interchangeable_measures.tex
 	../../latexrun interchangeable_measures.tex
 	make terms

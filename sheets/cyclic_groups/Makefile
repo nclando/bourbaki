@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 cyclic_groups.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > cyclic_groups.tex
 
-cyclic_groups.pdf: ../../*.tex ../../trademark.pdf *.tex cyclic_groups.tex graph.pdf
+cyclic_groups.pdf: ../../*.tex ../../trademark.pdf cyclic_groups.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode cyclic_groups.tex
 	../../latexrun cyclic_groups.tex
 	make terms

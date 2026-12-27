@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 real_positive_semidefinite_matrix_cone.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > real_positive_semidefinite_matrix_cone.tex
 
-real_positive_semidefinite_matrix_cone.pdf: ../../*.tex ../../trademark.pdf *.tex real_positive_semidefinite_matrix_cone.tex graph.pdf
+real_positive_semidefinite_matrix_cone.pdf: ../../*.tex ../../trademark.pdf real_positive_semidefinite_matrix_cone.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode real_positive_semidefinite_matrix_cone.tex
 	../../latexrun real_positive_semidefinite_matrix_cone.tex
 	make terms

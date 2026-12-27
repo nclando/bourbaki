@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 complex_conjugates_and_moduli.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > complex_conjugates_and_moduli.tex
 
-complex_conjugates_and_moduli.pdf: ../../*.tex ../../trademark.pdf *.tex complex_conjugates_and_moduli.tex graph.pdf
+complex_conjugates_and_moduli.pdf: ../../*.tex ../../trademark.pdf complex_conjugates_and_moduli.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode complex_conjugates_and_moduli.tex
 	../../latexrun complex_conjugates_and_moduli.tex
 	make terms

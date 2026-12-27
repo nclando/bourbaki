@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 multisets.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > multisets.tex
 
-multisets.pdf: ../../*.tex ../../trademark.pdf *.tex multisets.tex graph.pdf
+multisets.pdf: ../../*.tex ../../trademark.pdf multisets.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode multisets.tex
 	../../latexrun multisets.tex
 	make terms

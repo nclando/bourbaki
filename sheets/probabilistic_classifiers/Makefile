@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 probabilistic_classifiers.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > probabilistic_classifiers.tex
 
-probabilistic_classifiers.pdf: ../../*.tex ../../trademark.pdf *.tex probabilistic_classifiers.tex graph.pdf
+probabilistic_classifiers.pdf: ../../*.tex ../../trademark.pdf probabilistic_classifiers.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode probabilistic_classifiers.tex
 	../../latexrun probabilistic_classifiers.tex
 	make terms

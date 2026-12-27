@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 real_convex_cones.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > real_convex_cones.tex
 
-real_convex_cones.pdf: ../../*.tex ../../trademark.pdf *.tex real_convex_cones.tex graph.pdf
+real_convex_cones.pdf: ../../*.tex ../../trademark.pdf real_convex_cones.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode real_convex_cones.tex
 	../../latexrun real_convex_cones.tex
 	make terms

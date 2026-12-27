@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 data_fitting.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > data_fitting.tex
 
-data_fitting.pdf: ../../*.tex ../../trademark.pdf *.tex data_fitting.tex graph.pdf
+data_fitting.pdf: ../../*.tex ../../trademark.pdf data_fitting.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode data_fitting.tex
 	../../latexrun data_fitting.tex
 	make terms

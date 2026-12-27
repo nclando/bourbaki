@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 equivalent_sets.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > equivalent_sets.tex
 
-equivalent_sets.pdf: ../../*.tex ../../trademark.pdf *.tex equivalent_sets.tex graph.pdf
+equivalent_sets.pdf: ../../*.tex ../../trademark.pdf equivalent_sets.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode equivalent_sets.tex
 	../../latexrun equivalent_sets.tex
 	make terms

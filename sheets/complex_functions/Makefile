@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 complex_functions.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > complex_functions.tex
 
-complex_functions.pdf: ../../*.tex ../../trademark.pdf *.tex complex_functions.tex graph.pdf
+complex_functions.pdf: ../../*.tex ../../trademark.pdf complex_functions.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode complex_functions.tex
 	../../latexrun complex_functions.tex
 	make terms

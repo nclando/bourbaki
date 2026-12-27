@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 partially_directed_graphs.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > partially_directed_graphs.tex
 
-partially_directed_graphs.pdf: ../../*.tex ../../trademark.pdf *.tex partially_directed_graphs.tex graph.pdf
+partially_directed_graphs.pdf: ../../*.tex ../../trademark.pdf partially_directed_graphs.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode partially_directed_graphs.tex
 	../../latexrun partially_directed_graphs.tex
 	make terms

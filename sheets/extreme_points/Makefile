@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 extreme_points.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > extreme_points.tex
 
-extreme_points.pdf: ../../*.tex ../../trademark.pdf *.tex extreme_points.tex graph.pdf
+extreme_points.pdf: ../../*.tex ../../trademark.pdf extreme_points.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode extreme_points.tex
 	../../latexrun extreme_points.tex
 	make terms

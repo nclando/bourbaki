@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 predictors.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > predictors.tex
 
-predictors.pdf: ../../*.tex ../../trademark.pdf *.tex predictors.tex graph.pdf
+predictors.pdf: ../../*.tex ../../trademark.pdf predictors.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode predictors.tex
 	../../latexrun predictors.tex
 	make terms

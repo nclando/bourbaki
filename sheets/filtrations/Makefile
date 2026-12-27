@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 filtrations.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > filtrations.tex
 
-filtrations.pdf: ../../*.tex ../../trademark.pdf *.tex filtrations.tex graph.pdf
+filtrations.pdf: ../../*.tex ../../trademark.pdf filtrations.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode filtrations.tex
 	../../latexrun filtrations.tex
 	make terms

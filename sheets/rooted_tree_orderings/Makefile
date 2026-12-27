@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 rooted_tree_orderings.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > rooted_tree_orderings.tex
 
-rooted_tree_orderings.pdf: ../../*.tex ../../trademark.pdf *.tex rooted_tree_orderings.tex graph.pdf
+rooted_tree_orderings.pdf: ../../*.tex ../../trademark.pdf rooted_tree_orderings.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode rooted_tree_orderings.tex
 	../../latexrun rooted_tree_orderings.tex
 	make terms

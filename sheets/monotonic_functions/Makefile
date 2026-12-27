@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 monotonic_functions.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > monotonic_functions.tex
 
-monotonic_functions.pdf: ../../*.tex ../../trademark.pdf *.tex monotonic_functions.tex graph.pdf
+monotonic_functions.pdf: ../../*.tex ../../trademark.pdf monotonic_functions.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode monotonic_functions.tex
 	../../latexrun monotonic_functions.tex
 	make terms

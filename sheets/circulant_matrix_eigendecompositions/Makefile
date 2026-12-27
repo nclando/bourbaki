@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 circulant_matrix_eigendecompositions.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > circulant_matrix_eigendecompositions.tex
 
-circulant_matrix_eigendecompositions.pdf: ../../*.tex ../../trademark.pdf *.tex circulant_matrix_eigendecompositions.tex graph.pdf
+circulant_matrix_eigendecompositions.pdf: ../../*.tex ../../trademark.pdf circulant_matrix_eigendecompositions.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode circulant_matrix_eigendecompositions.tex
 	../../latexrun circulant_matrix_eigendecompositions.tex
 	make terms

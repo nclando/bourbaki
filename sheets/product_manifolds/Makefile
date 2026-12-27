@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 product_manifolds.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > product_manifolds.tex
 
-product_manifolds.pdf: ../../*.tex ../../trademark.pdf *.tex product_manifolds.tex graph.pdf
+product_manifolds.pdf: ../../*.tex ../../trademark.pdf product_manifolds.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode product_manifolds.tex
 	../../latexrun product_manifolds.tex
 	make terms

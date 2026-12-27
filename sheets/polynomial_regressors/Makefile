@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 polynomial_regressors.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > polynomial_regressors.tex
 
-polynomial_regressors.pdf: ../../*.tex ../../trademark.pdf *.tex polynomial_regressors.tex graph.pdf
+polynomial_regressors.pdf: ../../*.tex ../../trademark.pdf polynomial_regressors.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode polynomial_regressors.tex
 	../../latexrun polynomial_regressors.tex
 	make terms

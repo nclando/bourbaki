@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 n-dimensional_half-lines.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > n-dimensional_half-lines.tex
 
-n-dimensional_half-lines.pdf: ../../*.tex ../../trademark.pdf *.tex n-dimensional_half-lines.tex graph.pdf
+n-dimensional_half-lines.pdf: ../../*.tex ../../trademark.pdf n-dimensional_half-lines.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode n-dimensional_half-lines.tex
 	../../latexrun n-dimensional_half-lines.tex
 	make terms

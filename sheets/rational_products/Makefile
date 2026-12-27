@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 rational_products.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > rational_products.tex
 
-rational_products.pdf: ../../*.tex ../../trademark.pdf *.tex rational_products.tex graph.pdf
+rational_products.pdf: ../../*.tex ../../trademark.pdf rational_products.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode rational_products.tex
 	../../latexrun rational_products.tex
 	make terms

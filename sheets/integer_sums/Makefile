@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 integer_sums.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > integer_sums.tex
 
-integer_sums.pdf: ../../*.tex ../../trademark.pdf *.tex integer_sums.tex graph.pdf
+integer_sums.pdf: ../../*.tex ../../trademark.pdf integer_sums.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode integer_sums.tex
 	../../latexrun integer_sums.tex
 	make terms

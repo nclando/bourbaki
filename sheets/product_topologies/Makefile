@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 product_topologies.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > product_topologies.tex
 
-product_topologies.pdf: ../../*.tex ../../trademark.pdf *.tex product_topologies.tex graph.pdf
+product_topologies.pdf: ../../*.tex ../../trademark.pdf product_topologies.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode product_topologies.tex
 	../../latexrun product_topologies.tex
 	make terms

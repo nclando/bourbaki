@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 hypothesis_classes.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > hypothesis_classes.tex
 
-hypothesis_classes.pdf: ../../*.tex ../../trademark.pdf *.tex hypothesis_classes.tex graph.pdf
+hypothesis_classes.pdf: ../../*.tex ../../trademark.pdf hypothesis_classes.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode hypothesis_classes.tex
 	../../latexrun hypothesis_classes.tex
 	make terms

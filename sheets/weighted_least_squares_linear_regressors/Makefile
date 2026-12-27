@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 weighted_least_squares_linear_regressors.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > weighted_least_squares_linear_regressors.tex
 
-weighted_least_squares_linear_regressors.pdf: ../../*.tex ../../trademark.pdf *.tex weighted_least_squares_linear_regressors.tex graph.pdf
+weighted_least_squares_linear_regressors.pdf: ../../*.tex ../../trademark.pdf weighted_least_squares_linear_regressors.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode weighted_least_squares_linear_regressors.tex
 	../../latexrun weighted_least_squares_linear_regressors.tex
 	make terms

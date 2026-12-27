@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 subgroups.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > subgroups.tex
 
-subgroups.pdf: ../../*.tex ../../trademark.pdf *.tex subgroups.tex graph.pdf
+subgroups.pdf: ../../*.tex ../../trademark.pdf subgroups.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode subgroups.tex
 	../../latexrun subgroups.tex
 	make terms

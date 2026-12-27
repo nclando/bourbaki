@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 convergence_in_measure.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > convergence_in_measure.tex
 
-convergence_in_measure.pdf: ../../*.tex ../../trademark.pdf *.tex convergence_in_measure.tex graph.pdf
+convergence_in_measure.pdf: ../../*.tex ../../trademark.pdf convergence_in_measure.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode convergence_in_measure.tex
 	../../latexrun convergence_in_measure.tex
 	make terms

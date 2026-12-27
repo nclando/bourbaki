@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 canonical_maps.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > canonical_maps.tex
 
-canonical_maps.pdf: ../../*.tex ../../trademark.pdf *.tex canonical_maps.tex graph.pdf
+canonical_maps.pdf: ../../*.tex ../../trademark.pdf canonical_maps.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode canonical_maps.tex
 	../../latexrun canonical_maps.tex
 	make terms

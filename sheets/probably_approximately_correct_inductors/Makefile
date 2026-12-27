@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 probably_approximately_correct_inductors.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > probably_approximately_correct_inductors.tex
 
-probably_approximately_correct_inductors.pdf: ../../*.tex ../../trademark.pdf *.tex probably_approximately_correct_inductors.tex graph.pdf
+probably_approximately_correct_inductors.pdf: ../../*.tex ../../trademark.pdf probably_approximately_correct_inductors.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode probably_approximately_correct_inductors.tex
 	../../latexrun probably_approximately_correct_inductors.tex
 	make terms

@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 undirected_paths.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > undirected_paths.tex
 
-undirected_paths.pdf: ../../*.tex ../../trademark.pdf *.tex undirected_paths.tex graph.pdf
+undirected_paths.pdf: ../../*.tex ../../trademark.pdf undirected_paths.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode undirected_paths.tex
 	../../latexrun undirected_paths.tex
 	make terms

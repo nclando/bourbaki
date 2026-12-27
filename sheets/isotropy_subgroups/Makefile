@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 isotropy_subgroups.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > isotropy_subgroups.tex
 
-isotropy_subgroups.pdf: ../../*.tex ../../trademark.pdf *.tex isotropy_subgroups.tex graph.pdf
+isotropy_subgroups.pdf: ../../*.tex ../../trademark.pdf isotropy_subgroups.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode isotropy_subgroups.tex
 	../../latexrun isotropy_subgroups.tex
 	make terms

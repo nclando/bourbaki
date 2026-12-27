@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 length_measure.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > length_measure.tex
 
-length_measure.pdf: ../../*.tex ../../trademark.pdf *.tex length_measure.tex graph.pdf
+length_measure.pdf: ../../*.tex ../../trademark.pdf length_measure.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode length_measure.tex
 	../../latexrun length_measure.tex
 	make terms

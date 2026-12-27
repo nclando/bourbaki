@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 mutual_information.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > mutual_information.tex
 
-mutual_information.pdf: ../../*.tex ../../trademark.pdf *.tex mutual_information.tex graph.pdf
+mutual_information.pdf: ../../*.tex ../../trademark.pdf mutual_information.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode mutual_information.tex
 	../../latexrun mutual_information.tex
 	make terms

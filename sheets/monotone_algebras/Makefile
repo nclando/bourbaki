@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 monotone_algebras.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > monotone_algebras.tex
 
-monotone_algebras.pdf: ../../*.tex ../../trademark.pdf *.tex monotone_algebras.tex graph.pdf
+monotone_algebras.pdf: ../../*.tex ../../trademark.pdf monotone_algebras.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode monotone_algebras.tex
 	../../latexrun monotone_algebras.tex
 	make terms

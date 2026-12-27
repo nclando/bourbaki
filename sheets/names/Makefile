@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 names.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > names.tex
 
-names.pdf: ../../*.tex ../../trademark.pdf *.tex names.tex graph.pdf
+names.pdf: ../../*.tex ../../trademark.pdf names.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode names.tex
 	../../latexrun names.tex
 	make terms

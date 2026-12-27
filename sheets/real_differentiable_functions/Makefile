@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 real_differentiable_functions.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > real_differentiable_functions.tex
 
-real_differentiable_functions.pdf: ../../*.tex ../../trademark.pdf *.tex real_differentiable_functions.tex graph.pdf
+real_differentiable_functions.pdf: ../../*.tex ../../trademark.pdf real_differentiable_functions.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode real_differentiable_functions.tex
 	../../latexrun real_differentiable_functions.tex
 	make terms

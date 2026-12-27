@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 venn_diagrams.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > venn_diagrams.tex
 
-venn_diagrams.pdf: ../../*.tex ../../trademark.pdf *.tex venn_diagrams.tex graph.pdf
+venn_diagrams.pdf: ../../*.tex ../../trademark.pdf venn_diagrams.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode venn_diagrams.tex
 	../../latexrun venn_diagrams.tex
 	make terms

@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 matrix_transpose.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > matrix_transpose.tex
 
-matrix_transpose.pdf: ../../*.tex ../../trademark.pdf *.tex matrix_transpose.tex graph.pdf
+matrix_transpose.pdf: ../../*.tex ../../trademark.pdf matrix_transpose.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode matrix_transpose.tex
 	../../latexrun matrix_transpose.tex
 	make terms

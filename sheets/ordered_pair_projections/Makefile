@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 ordered_pair_projections.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > ordered_pair_projections.tex
 
-ordered_pair_projections.pdf: ../../*.tex ../../trademark.pdf *.tex ordered_pair_projections.tex graph.pdf
+ordered_pair_projections.pdf: ../../*.tex ../../trademark.pdf ordered_pair_projections.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode ordered_pair_projections.tex
 	../../latexrun ordered_pair_projections.tex
 	make terms

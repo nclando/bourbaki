@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 log-linear_probability_distributions.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > log-linear_probability_distributions.tex
 
-log-linear_probability_distributions.pdf: ../../*.tex ../../trademark.pdf *.tex log-linear_probability_distributions.tex graph.pdf
+log-linear_probability_distributions.pdf: ../../*.tex ../../trademark.pdf log-linear_probability_distributions.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode log-linear_probability_distributions.tex
 	../../latexrun log-linear_probability_distributions.tex
 	make terms

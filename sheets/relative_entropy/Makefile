@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 relative_entropy.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > relative_entropy.tex
 
-relative_entropy.pdf: ../../*.tex ../../trademark.pdf *.tex relative_entropy.tex graph.pdf
+relative_entropy.pdf: ../../*.tex ../../trademark.pdf relative_entropy.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode relative_entropy.tex
 	../../latexrun relative_entropy.tex
 	make terms

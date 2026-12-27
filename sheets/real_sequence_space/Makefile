@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 real_sequence_space.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > real_sequence_space.tex
 
-real_sequence_space.pdf: ../../*.tex ../../trademark.pdf *.tex real_sequence_space.tex graph.pdf
+real_sequence_space.pdf: ../../*.tex ../../trademark.pdf real_sequence_space.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode real_sequence_space.tex
 	../../latexrun real_sequence_space.tex
 	make terms

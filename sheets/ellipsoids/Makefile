@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 ellipsoids.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > ellipsoids.tex
 
-ellipsoids.pdf: ../../*.tex ../../trademark.pdf *.tex ellipsoids.tex graph.pdf
+ellipsoids.pdf: ../../*.tex ../../trademark.pdf ellipsoids.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode ellipsoids.tex
 	../../latexrun ellipsoids.tex
 	make terms

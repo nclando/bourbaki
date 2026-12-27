@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 combined_orders.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > combined_orders.tex
 
-combined_orders.pdf: ../../*.tex ../../trademark.pdf *.tex combined_orders.tex graph.pdf
+combined_orders.pdf: ../../*.tex ../../trademark.pdf combined_orders.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode combined_orders.tex
 	../../latexrun combined_orders.tex
 	make terms

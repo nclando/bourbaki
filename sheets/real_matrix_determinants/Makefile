@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 real_matrix_determinants.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > real_matrix_determinants.tex
 
-real_matrix_determinants.pdf: ../../*.tex ../../trademark.pdf *.tex real_matrix_determinants.tex graph.pdf
+real_matrix_determinants.pdf: ../../*.tex ../../trademark.pdf real_matrix_determinants.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode real_matrix_determinants.tex
 	../../latexrun real_matrix_determinants.tex
 	make terms

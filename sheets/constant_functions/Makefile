@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 constant_functions.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > constant_functions.tex
 
-constant_functions.pdf: ../../*.tex ../../trademark.pdf *.tex constant_functions.tex graph.pdf
+constant_functions.pdf: ../../*.tex ../../trademark.pdf constant_functions.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode constant_functions.tex
 	../../latexrun constant_functions.tex
 	make terms

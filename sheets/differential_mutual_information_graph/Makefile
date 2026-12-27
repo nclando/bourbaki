@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 differential_mutual_information_graph.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > differential_mutual_information_graph.tex
 
-differential_mutual_information_graph.pdf: ../../*.tex ../../trademark.pdf *.tex differential_mutual_information_graph.tex graph.pdf
+differential_mutual_information_graph.pdf: ../../*.tex ../../trademark.pdf differential_mutual_information_graph.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode differential_mutual_information_graph.tex
 	../../latexrun differential_mutual_information_graph.tex
 	make terms

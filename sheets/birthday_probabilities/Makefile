@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 birthday_probabilities.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > birthday_probabilities.tex
 
-birthday_probabilities.pdf: ../../*.tex ../../trademark.pdf *.tex birthday_probabilities.tex graph.pdf
+birthday_probabilities.pdf: ../../*.tex ../../trademark.pdf birthday_probabilities.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode birthday_probabilities.tex
 	../../latexrun birthday_probabilities.tex
 	make terms

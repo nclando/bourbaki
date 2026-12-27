@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 empirical_cumulative_distribution_functions.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > empirical_cumulative_distribution_functions.tex
 
-empirical_cumulative_distribution_functions.pdf: ../../*.tex ../../trademark.pdf *.tex empirical_cumulative_distribution_functions.tex graph.pdf
+empirical_cumulative_distribution_functions.pdf: ../../*.tex ../../trademark.pdf empirical_cumulative_distribution_functions.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode empirical_cumulative_distribution_functions.tex
 	../../latexrun empirical_cumulative_distribution_functions.tex
 	make terms

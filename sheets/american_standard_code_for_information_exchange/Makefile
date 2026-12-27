@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 american_standard_code_for_information_exchange.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > american_standard_code_for_information_exchange.tex
 
-american_standard_code_for_information_exchange.pdf: ../../*.tex ../../trademark.pdf *.tex american_standard_code_for_information_exchange.tex graph.pdf
+american_standard_code_for_information_exchange.pdf: ../../*.tex ../../trademark.pdf american_standard_code_for_information_exchange.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode american_standard_code_for_information_exchange.tex
 	../../latexrun american_standard_code_for_information_exchange.tex
 	make terms

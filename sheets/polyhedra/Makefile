@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 polyhedra.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > polyhedra.tex
 
-polyhedra.pdf: ../../*.tex ../../trademark.pdf *.tex polyhedra.tex graph.pdf
+polyhedra.pdf: ../../*.tex ../../trademark.pdf polyhedra.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode polyhedra.tex
 	../../latexrun polyhedra.tex
 	make terms

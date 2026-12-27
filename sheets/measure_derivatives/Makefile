@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 measure_derivatives.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > measure_derivatives.tex
 
-measure_derivatives.pdf: ../../*.tex ../../trademark.pdf *.tex measure_derivatives.tex graph.pdf
+measure_derivatives.pdf: ../../*.tex ../../trademark.pdf measure_derivatives.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode measure_derivatives.tex
 	../../latexrun measure_derivatives.tex
 	make terms

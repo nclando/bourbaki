@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 integer_arithmetic_and_order.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > integer_arithmetic_and_order.tex
 
-integer_arithmetic_and_order.pdf: ../../*.tex ../../trademark.pdf *.tex integer_arithmetic_and_order.tex graph.pdf
+integer_arithmetic_and_order.pdf: ../../*.tex ../../trademark.pdf integer_arithmetic_and_order.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode integer_arithmetic_and_order.tex
 	../../latexrun integer_arithmetic_and_order.tex
 	make terms

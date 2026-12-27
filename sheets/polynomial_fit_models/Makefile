@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 polynomial_fit_models.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > polynomial_fit_models.tex
 
-polynomial_fit_models.pdf: ../../*.tex ../../trademark.pdf *.tex polynomial_fit_models.tex graph.pdf
+polynomial_fit_models.pdf: ../../*.tex ../../trademark.pdf polynomial_fit_models.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode polynomial_fit_models.tex
 	../../latexrun polynomial_fit_models.tex
 	make terms

@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 equality_constrained_space_optimization_problems.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > equality_constrained_space_optimization_problems.tex
 
-equality_constrained_space_optimization_problems.pdf: ../../*.tex ../../trademark.pdf *.tex equality_constrained_space_optimization_problems.tex graph.pdf
+equality_constrained_space_optimization_problems.pdf: ../../*.tex ../../trademark.pdf equality_constrained_space_optimization_problems.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode equality_constrained_space_optimization_problems.tex
 	../../latexrun equality_constrained_space_optimization_problems.tex
 	make terms

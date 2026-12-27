@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 matrix_squares.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > matrix_squares.tex
 
-matrix_squares.pdf: ../../*.tex ../../trademark.pdf *.tex matrix_squares.tex graph.pdf
+matrix_squares.pdf: ../../*.tex ../../trademark.pdf matrix_squares.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode matrix_squares.tex
 	../../latexrun matrix_squares.tex
 	make terms

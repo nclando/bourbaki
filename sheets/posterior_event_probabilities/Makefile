@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 posterior_event_probabilities.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > posterior_event_probabilities.tex
 
-posterior_event_probabilities.pdf: ../../*.tex ../../trademark.pdf *.tex posterior_event_probabilities.tex graph.pdf
+posterior_event_probabilities.pdf: ../../*.tex ../../trademark.pdf posterior_event_probabilities.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode posterior_event_probabilities.tex
 	../../latexrun posterior_event_probabilities.tex
 	make terms

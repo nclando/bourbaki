@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 greatest_lower_bounds.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > greatest_lower_bounds.tex
 
-greatest_lower_bounds.pdf: ../../*.tex ../../trademark.pdf *.tex greatest_lower_bounds.tex graph.pdf
+greatest_lower_bounds.pdf: ../../*.tex ../../trademark.pdf greatest_lower_bounds.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode greatest_lower_bounds.tex
 	../../latexrun greatest_lower_bounds.tex
 	make terms

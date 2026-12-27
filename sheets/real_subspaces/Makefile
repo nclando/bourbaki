@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 real_subspaces.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > real_subspaces.tex
 
-real_subspaces.pdf: ../../*.tex ../../trademark.pdf *.tex real_subspaces.tex graph.pdf
+real_subspaces.pdf: ../../*.tex ../../trademark.pdf real_subspaces.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode real_subspaces.tex
 	../../latexrun real_subspaces.tex
 	make terms

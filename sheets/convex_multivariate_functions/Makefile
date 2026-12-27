@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 convex_multivariate_functions.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > convex_multivariate_functions.tex
 
-convex_multivariate_functions.pdf: ../../*.tex ../../trademark.pdf *.tex convex_multivariate_functions.tex graph.pdf
+convex_multivariate_functions.pdf: ../../*.tex ../../trademark.pdf convex_multivariate_functions.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode convex_multivariate_functions.tex
 	../../latexrun convex_multivariate_functions.tex
 	make terms

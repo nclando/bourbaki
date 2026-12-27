@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 topological_neighborhoods.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > topological_neighborhoods.tex
 
-topological_neighborhoods.pdf: ../../*.tex ../../trademark.pdf *.tex topological_neighborhoods.tex graph.pdf
+topological_neighborhoods.pdf: ../../*.tex ../../trademark.pdf topological_neighborhoods.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode topological_neighborhoods.tex
 	../../latexrun topological_neighborhoods.tex
 	make terms

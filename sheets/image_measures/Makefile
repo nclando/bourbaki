@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 image_measures.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > image_measures.tex
 
-image_measures.pdf: ../../*.tex ../../trademark.pdf *.tex image_measures.tex graph.pdf
+image_measures.pdf: ../../*.tex ../../trademark.pdf image_measures.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode image_measures.tex
 	../../latexrun image_measures.tex
 	make terms

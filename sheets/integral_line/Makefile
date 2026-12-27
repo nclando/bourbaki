@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 integral_line.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > integral_line.tex
 
-integral_line.pdf: ../../*.tex ../../trademark.pdf *.tex integral_line.tex graph.pdf
+integral_line.pdf: ../../*.tex ../../trademark.pdf integral_line.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode integral_line.tex
 	../../latexrun integral_line.tex
 	make terms

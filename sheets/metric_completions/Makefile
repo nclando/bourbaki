@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 metric_completions.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > metric_completions.tex
 
-metric_completions.pdf: ../../*.tex ../../trademark.pdf *.tex metric_completions.tex graph.pdf
+metric_completions.pdf: ../../*.tex ../../trademark.pdf metric_completions.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode metric_completions.tex
 	../../latexrun metric_completions.tex
 	make terms

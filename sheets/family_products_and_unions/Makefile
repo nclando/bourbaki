@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 family_products_and_unions.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > family_products_and_unions.tex
 
-family_products_and_unions.pdf: ../../*.tex ../../trademark.pdf *.tex family_products_and_unions.tex graph.pdf
+family_products_and_unions.pdf: ../../*.tex ../../trademark.pdf family_products_and_unions.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode family_products_and_unions.tex
 	../../latexrun family_products_and_unions.tex
 	make terms

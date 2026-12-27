@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 lower_upper_triangular_factorizations.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > lower_upper_triangular_factorizations.tex
 
-lower_upper_triangular_factorizations.pdf: ../../*.tex ../../trademark.pdf *.tex lower_upper_triangular_factorizations.tex graph.pdf
+lower_upper_triangular_factorizations.pdf: ../../*.tex ../../trademark.pdf lower_upper_triangular_factorizations.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode lower_upper_triangular_factorizations.tex
 	../../latexrun lower_upper_triangular_factorizations.tex
 	make terms

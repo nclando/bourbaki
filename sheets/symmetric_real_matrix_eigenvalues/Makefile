@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 symmetric_real_matrix_eigenvalues.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > symmetric_real_matrix_eigenvalues.tex
 
-symmetric_real_matrix_eigenvalues.pdf: ../../*.tex ../../trademark.pdf *.tex symmetric_real_matrix_eigenvalues.tex graph.pdf
+symmetric_real_matrix_eigenvalues.pdf: ../../*.tex ../../trademark.pdf symmetric_real_matrix_eigenvalues.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode symmetric_real_matrix_eigenvalues.tex
 	../../latexrun symmetric_real_matrix_eigenvalues.tex
 	make terms

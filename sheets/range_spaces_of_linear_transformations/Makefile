@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 range_spaces_of_linear_transformations.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > range_spaces_of_linear_transformations.tex
 
-range_spaces_of_linear_transformations.pdf: ../../*.tex ../../trademark.pdf *.tex range_spaces_of_linear_transformations.tex graph.pdf
+range_spaces_of_linear_transformations.pdf: ../../*.tex ../../trademark.pdf range_spaces_of_linear_transformations.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode range_spaces_of_linear_transformations.tex
 	../../latexrun range_spaces_of_linear_transformations.tex
 	make terms

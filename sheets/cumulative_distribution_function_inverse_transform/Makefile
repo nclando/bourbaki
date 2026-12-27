@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 cumulative_distribution_function_inverse_transform.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > cumulative_distribution_function_inverse_transform.tex
 
-cumulative_distribution_function_inverse_transform.pdf: ../../*.tex ../../trademark.pdf *.tex cumulative_distribution_function_inverse_transform.tex graph.pdf
+cumulative_distribution_function_inverse_transform.pdf: ../../*.tex ../../trademark.pdf cumulative_distribution_function_inverse_transform.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode cumulative_distribution_function_inverse_transform.tex
 	../../latexrun cumulative_distribution_function_inverse_transform.tex
 	make terms

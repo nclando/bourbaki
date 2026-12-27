@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 common_growth_classes.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > common_growth_classes.tex
 
-common_growth_classes.pdf: ../../*.tex ../../trademark.pdf *.tex common_growth_classes.tex graph.pdf
+common_growth_classes.pdf: ../../*.tex ../../trademark.pdf common_growth_classes.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode common_growth_classes.tex
 	../../latexrun common_growth_classes.tex
 	make terms

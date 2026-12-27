@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 real_optimizers.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > real_optimizers.tex
 
-real_optimizers.pdf: ../../*.tex ../../trademark.pdf *.tex real_optimizers.tex graph.pdf
+real_optimizers.pdf: ../../*.tex ../../trademark.pdf real_optimizers.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode real_optimizers.tex
 	../../latexrun real_optimizers.tex
 	make terms

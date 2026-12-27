@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 scaled_sets.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > scaled_sets.tex
 
-scaled_sets.pdf: ../../*.tex ../../trademark.pdf *.tex scaled_sets.tex graph.pdf
+scaled_sets.pdf: ../../*.tex ../../trademark.pdf scaled_sets.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode scaled_sets.tex
 	../../latexrun scaled_sets.tex
 	make terms

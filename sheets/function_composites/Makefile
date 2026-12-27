@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 function_composites.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > function_composites.tex
 
-function_composites.pdf: ../../*.tex ../../trademark.pdf *.tex function_composites.tex graph.pdf
+function_composites.pdf: ../../*.tex ../../trademark.pdf function_composites.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode function_composites.tex
 	../../latexrun function_composites.tex
 	make terms

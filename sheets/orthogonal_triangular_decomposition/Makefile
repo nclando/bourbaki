@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 orthogonal_triangular_decomposition.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > orthogonal_triangular_decomposition.tex
 
-orthogonal_triangular_decomposition.pdf: ../../*.tex ../../trademark.pdf *.tex orthogonal_triangular_decomposition.tex graph.pdf
+orthogonal_triangular_decomposition.pdf: ../../*.tex ../../trademark.pdf orthogonal_triangular_decomposition.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode orthogonal_triangular_decomposition.tex
 	../../latexrun orthogonal_triangular_decomposition.tex
 	make terms

@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 space_vector_angles.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > space_vector_angles.tex
 
-space_vector_angles.pdf: ../../*.tex ../../trademark.pdf *.tex space_vector_angles.tex graph.pdf
+space_vector_angles.pdf: ../../*.tex ../../trademark.pdf space_vector_angles.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode space_vector_angles.tex
 	../../latexrun space_vector_angles.tex
 	make terms

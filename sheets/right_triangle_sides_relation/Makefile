@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 right_triangle_sides_relation.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > right_triangle_sides_relation.tex
 
-right_triangle_sides_relation.pdf: ../../*.tex ../../trademark.pdf *.tex right_triangle_sides_relation.tex graph.pdf
+right_triangle_sides_relation.pdf: ../../*.tex ../../trademark.pdf right_triangle_sides_relation.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode right_triangle_sides_relation.tex
 	../../latexrun right_triangle_sides_relation.tex
 	make terms

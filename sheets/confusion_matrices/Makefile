@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 confusion_matrices.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > confusion_matrices.tex
 
-confusion_matrices.pdf: ../../*.tex ../../trademark.pdf *.tex confusion_matrices.tex graph.pdf
+confusion_matrices.pdf: ../../*.tex ../../trademark.pdf confusion_matrices.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode confusion_matrices.tex
 	../../latexrun confusion_matrices.tex
 	make terms

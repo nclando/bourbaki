@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 complex_exponential.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > complex_exponential.tex
 
-complex_exponential.pdf: ../../*.tex ../../trademark.pdf *.tex complex_exponential.tex graph.pdf
+complex_exponential.pdf: ../../*.tex ../../trademark.pdf complex_exponential.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode complex_exponential.tex
 	../../latexrun complex_exponential.tex
 	make terms

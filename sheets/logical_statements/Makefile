@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 logical_statements.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > logical_statements.tex
 
-logical_statements.pdf: ../../*.tex ../../trademark.pdf *.tex logical_statements.tex graph.pdf
+logical_statements.pdf: ../../*.tex ../../trademark.pdf logical_statements.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode logical_statements.tex
 	../../latexrun logical_statements.tex
 	make terms

@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 monotone_sequences.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > monotone_sequences.tex
 
-monotone_sequences.pdf: ../../*.tex ../../trademark.pdf *.tex monotone_sequences.tex graph.pdf
+monotone_sequences.pdf: ../../*.tex ../../trademark.pdf monotone_sequences.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode monotone_sequences.tex
 	../../latexrun monotone_sequences.tex
 	make terms

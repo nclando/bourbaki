@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 topological_fields.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > topological_fields.tex
 
-topological_fields.pdf: ../../*.tex ../../trademark.pdf *.tex topological_fields.tex graph.pdf
+topological_fields.pdf: ../../*.tex ../../trademark.pdf topological_fields.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode topological_fields.tex
 	../../latexrun topological_fields.tex
 	make terms

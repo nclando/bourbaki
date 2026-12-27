@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 loss_functions.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > loss_functions.tex
 
-loss_functions.pdf: ../../*.tex ../../trademark.pdf *.tex loss_functions.tex graph.pdf
+loss_functions.pdf: ../../*.tex ../../trademark.pdf loss_functions.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode loss_functions.tex
 	../../latexrun loss_functions.tex
 	make terms

@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 bounded_linear_norm.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > bounded_linear_norm.tex
 
-bounded_linear_norm.pdf: ../../*.tex ../../trademark.pdf *.tex bounded_linear_norm.tex graph.pdf
+bounded_linear_norm.pdf: ../../*.tex ../../trademark.pdf bounded_linear_norm.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode bounded_linear_norm.tex
 	../../latexrun bounded_linear_norm.tex
 	make terms

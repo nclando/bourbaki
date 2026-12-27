@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 tail_measure_lower_bound.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > tail_measure_lower_bound.tex
 
-tail_measure_lower_bound.pdf: ../../*.tex ../../trademark.pdf *.tex tail_measure_lower_bound.tex graph.pdf
+tail_measure_lower_bound.pdf: ../../*.tex ../../trademark.pdf tail_measure_lower_bound.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode tail_measure_lower_bound.tex
 	../../latexrun tail_measure_lower_bound.tex
 	make terms

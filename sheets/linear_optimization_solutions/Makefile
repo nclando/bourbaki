@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 linear_optimization_solutions.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > linear_optimization_solutions.tex
 
-linear_optimization_solutions.pdf: ../../*.tex ../../trademark.pdf *.tex linear_optimization_solutions.tex graph.pdf
+linear_optimization_solutions.pdf: ../../*.tex ../../trademark.pdf linear_optimization_solutions.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode linear_optimization_solutions.tex
 	../../latexrun linear_optimization_solutions.tex
 	make terms

@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 topological_boundaries.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > topological_boundaries.tex
 
-topological_boundaries.pdf: ../../*.tex ../../trademark.pdf *.tex topological_boundaries.tex graph.pdf
+topological_boundaries.pdf: ../../*.tex ../../trademark.pdf topological_boundaries.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode topological_boundaries.tex
 	../../latexrun topological_boundaries.tex
 	make terms

@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 real_convex_bodies.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > real_convex_bodies.tex
 
-real_convex_bodies.pdf: ../../*.tex ../../trademark.pdf *.tex real_convex_bodies.tex graph.pdf
+real_convex_bodies.pdf: ../../*.tex ../../trademark.pdf real_convex_bodies.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode real_convex_bodies.tex
 	../../latexrun real_convex_bodies.tex
 	make terms

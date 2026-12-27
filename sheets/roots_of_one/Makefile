@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 roots_of_one.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > roots_of_one.tex
 
-roots_of_one.pdf: ../../*.tex ../../trademark.pdf *.tex roots_of_one.tex graph.pdf
+roots_of_one.pdf: ../../*.tex ../../trademark.pdf roots_of_one.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode roots_of_one.tex
 	../../latexrun roots_of_one.tex
 	make terms

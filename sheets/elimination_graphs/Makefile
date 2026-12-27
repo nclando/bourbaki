@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 elimination_graphs.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > elimination_graphs.tex
 
-elimination_graphs.pdf: ../../*.tex ../../trademark.pdf *.tex elimination_graphs.tex graph.pdf
+elimination_graphs.pdf: ../../*.tex ../../trademark.pdf elimination_graphs.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode elimination_graphs.tex
 	../../latexrun elimination_graphs.tex
 	make terms

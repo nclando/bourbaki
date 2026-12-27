@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 vectors.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > vectors.tex
 
-vectors.pdf: ../../*.tex ../../trademark.pdf *.tex vectors.tex graph.pdf
+vectors.pdf: ../../*.tex ../../trademark.pdf vectors.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode vectors.tex
 	../../latexrun vectors.tex
 	make terms

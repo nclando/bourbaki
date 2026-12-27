@@ -15,7 +15,7 @@ macros.tex: sheet.lit
 complete_inner_product_decomposition.tex: sheet.tex macros.tex
 	bbk sheet -mode c -in sheet.tex > complete_inner_product_decomposition.tex
 
-complete_inner_product_decomposition.pdf: ../../*.tex ../../trademark.pdf *.tex complete_inner_product_decomposition.tex graph.pdf
+complete_inner_product_decomposition.pdf: ../../*.tex ../../trademark.pdf complete_inner_product_decomposition.tex graph.pdf
 	# pdflatex --file-line-error -interaction=nonstopmode complete_inner_product_decomposition.tex
 	../../latexrun complete_inner_product_decomposition.tex
 	make terms
