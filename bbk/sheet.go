@@ -6,9 +6,11 @@ import (
 	"fmt"
 	"io"
 	"io/fs"
+	"maps"
 	"os"
 	"path"
 	"regexp"
+	"slices"
 	"strings"
 	"text/template"
 
@@ -227,6 +229,19 @@ func ParseTerms(s *Sheet) ([]string, error) {
 
 type SheetSet struct {
 	Sheets map[string]*Sheet
+}
+
+// CheckPrerequisites reports every declared prerequisite missing from the set.
+func (ss *SheetSet) CheckPrerequisites() error {
+	var missing []error
+	for _, name := range slices.Sorted(maps.Keys(ss.Sheets)) {
+		for _, need := range ss.Sheets[name].Config.Needs {
+			if _, ok := ss.Sheets[need]; !ok {
+				missing = append(missing, fmt.Errorf("%s/sheet.lit: missing prerequisite %q", name, need))
+			}
+		}
+	}
+	return errors.Join(missing...)
 }
 
 type SheetsDir struct {

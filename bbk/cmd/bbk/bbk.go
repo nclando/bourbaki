@@ -165,7 +165,8 @@ func helpMain(s *state) {
 
 const checkHelp = `bbk check
 
-Parse all sheets. Run from sheets directory.
+Parse all sheets and check that each prerequisite names an existing sheet.
+Run from the sheets directory.
 
 Examples
   - bbk check
@@ -178,7 +179,9 @@ func checkMain(s *state) {
 	if err != nil {
 		log.Fatal(err)
 	}
-	//	log.Printf("%+v", ss.Sheets)
+	if err := ss.CheckPrerequisites(); err != nil {
+		s.error(" %v", err)
+	}
 	s.info("%d sheets parsed in %s", len(ss.Sheets), time.Now().Sub(st).String())
 }
 
