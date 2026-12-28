@@ -64,19 +64,18 @@ name: sets
 -->
 ¶ ⦊
   ‖ See <a href="/sheets/ordered_pairs.html#Definition">Ordered Pairs</a>,
-    <a href="./objects.html?view=old">Objects</a> and \sheetref{objects}{Objects}. ⦉
+    <a href="./objects.html?view=old">Objects</a> and <a href="/sheets/objects.html">Objects</a>. ⦉
   ‖ <a href="#Notation">Notation</a> and <a href="/sheets/sets.html">Sets</a>. ⦉
 ⦉
 <a href="https://example.org/sheets/other.html">External</a>
 <a href="//example.org/sheets/other.html">External</a>
 <a href="/about.html">About</a>
-<code>\sheetref{example}{Example}</code>
-‖ ❲% \sheetref{draft}{Draft}❳ ⦉
-<!-- <a href="/sheets/draft.html">Draft</a> \sheetref{draft}{Draft} -->
+<code><a href="/sheets/example.html">Example</a></code>
+<!-- <a href="/sheets/draft.html">Draft</a> -->
 `)},
 		"objects/sheet.lit":       {Data: []byte("<!--yaml\nname: objects\n-->\n")},
 		"ordered_pairs/sheet.lit": {Data: []byte("<!--yaml\nname: ordered_pairs\n-->\n")},
-		"relations/sheet.lit":     {Data: []byte("<!--yaml\nname: relations\n-->\n‖ \\sheetref{ordered_pairs}{Ordered Pairs} ⦉")},
+		"relations/sheet.lit":     {Data: []byte("<!--yaml\nname: relations\n-->\n<a href='/sheets/ordered_pairs.html'>Ordered Pairs</a>")},
 	}
 	ss, err := ParseSheetSet(sheets)
 	if err != nil {
@@ -102,7 +101,7 @@ func TestBrokenCrossReferencePaths(t *testing.T) {
 name: uniform_densities
 -->
 <a href='sheets/uniform_densities.html'>Uniform Densities</a>
-‖ \sheetref{uniform densities}{Uniform Densities} ⦉
+<a href='/sheets/uniform%20densities.html'>Uniform Densities</a>
 `)},
 	})
 	if err != nil {

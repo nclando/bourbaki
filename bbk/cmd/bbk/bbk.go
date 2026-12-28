@@ -167,7 +167,7 @@ func helpMain(s *state) {
 const checkHelp = `bbk check
 
 Parse all sheets and check for missing or circular prerequisites
-and broken sheet cross-references (local HTML links and \sheetref).
+and broken links to local sheet pages.
 In a cycle, each arrow points from a sheet to one of its prerequisites.
 Run from the sheets directory.
 

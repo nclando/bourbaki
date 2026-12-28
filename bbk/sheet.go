@@ -273,7 +273,7 @@ func (ss *SheetSet) CheckPrerequisites() error {
 	return errors.Join(problems...)
 }
 
-// CheckCrossReferences checks links against all sheets, including those
+// CheckCrossReferences checks Lit links against all sheets, including those
 // outside the referring sheet's prerequisites.
 func (ss *SheetSet) CheckCrossReferences() error {
 	var problems []error
@@ -286,8 +286,6 @@ func (ss *SheetSet) CheckCrossReferences() error {
 	}
 	return errors.Join(problems...)
 }
-
-var sheetRef = regexp.MustCompile(`\\sheetref\s*\{([^{}]*)\}`)
 
 // The site publishes every sheet at /sheets/<name>.html. Resolve relative
 // links from that directory and check the path independently of any fragment.
@@ -324,23 +322,8 @@ func sheetReferences(root *lit.Node) []string {
 				}
 			}
 		}
-		for c := n.FirstChild; c != nil; {
-			if c.Type != lit.TokenNode {
-				visit(c)
-				c = c.NextSibling
-				continue
-			}
-			// Lit splits a TeX command and its argument into adjacent tokens.
-			var text strings.Builder
-			for c != nil && c.Type == lit.TokenNode {
-				if c.Token.Type != lit.OpaqueToken || !strings.HasPrefix(strings.TrimSpace(c.Token.Value), "%") {
-					text.WriteString(lit.Val(c.Token, false))
-				}
-				c = c.NextSibling
-			}
-			for _, match := range sheetRef.FindAllStringSubmatch(text.String(), -1) {
-				refs[match[1]] = true
-			}
+		for c := n.FirstChild; c != nil; c = c.NextSibling {
+			visit(c)
 		}
 	}
 	visit(root)
