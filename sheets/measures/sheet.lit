@@ -3,7 +3,7 @@ name: measures
 needs:
     - sigma_algebras
     - extended_real_numbers
-    - length_measure
+    - length_common_notions
 refs:
     - halmos/measure_theory/chapter_02
 wikipedia: https://en.wikipedia.org/wiki/Measure_(mathematics)
