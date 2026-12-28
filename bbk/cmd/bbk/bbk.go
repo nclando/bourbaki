@@ -7,6 +7,7 @@ import (
 	"compress/gzip"
 	"encoding/csv"
 	"encoding/json"
+	"errors"
 	"flag"
 	"fmt"
 	"io"
@@ -165,7 +166,8 @@ func helpMain(s *state) {
 
 const checkHelp = `bbk check
 
-Parse all sheets and check for missing or circular prerequisites.
+Parse all sheets and check for missing or circular prerequisites
+and broken links to local sheet pages.
 In a cycle, each arrow points from a sheet to one of its prerequisites.
 Run from the sheets directory.
 
@@ -180,7 +182,7 @@ func checkMain(s *state) {
 	if err != nil {
 		log.Fatal(err)
 	}
-	if err := ss.CheckPrerequisites(); err != nil {
+	if err := errors.Join(ss.CheckPrerequisites(), ss.CheckCrossReferences()); err != nil {
 		s.error(" %v", err)
 	}
 	s.info("%d sheets parsed in %s", len(ss.Sheets), time.Now().Sub(st).String())
