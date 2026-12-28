@@ -28,7 +28,7 @@ refs:
     ⦉⦉
 
   ‖ This set exists by the principle of specification (see␣
-    <a href='sheets/set_specification.html'>
+    <a href='/sheets/set_specification.html'>
       ‖ Set Specification ⦉
     </a>
     ). ⦉
@@ -38,7 +38,7 @@ refs:
   ‖ So the dependence on $C$ does not matter. ⦉
 
   ‖ It is unique by the axiom of extension (see␣
-    <a href='/sheets/set_equation.html'>
+    <a href='/sheets/set_equality.html'>
       ‖ Set Equality ⦉
     </a>
     ). ⦉

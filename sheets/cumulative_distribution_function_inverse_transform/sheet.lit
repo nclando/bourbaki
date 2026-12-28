@@ -26,7 +26,11 @@ needs:
 <statement type='remark'>
   ‖ The conclusion is equivalent to the following: $Y$ has a
     density and that density is the the standard unform density
-    (see \sheetref{uniform densities}{Uniform Densities}). ⦉
+    (see␣
+    <a href='/sheets/uniform_densities.html'>
+      ‖ Uniform Densities ⦉
+    </a>
+    ). ⦉
 </statement>
 <proof>
   ‖ Express $\rvcdf{Y}(γ) = 𝗣[Y ≤ γ] = 𝗣(\inv{Y}([0, γ]))$ ⦉

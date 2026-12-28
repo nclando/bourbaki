@@ -37,9 +37,11 @@ needs:
 ¶ ⦊
   ‖ Suppose we want to model a coin flipped $n$ times. ⦉
 
-  ‖ Supposing the coin is fair (see
-    \sheetref{probability_distribtuions}{Probability Distributions}) we
-    might use our probability distribution $p: \set{0, 1} → [0,
+  ‖ Supposing the coin is fair (see␣
+    <a href='/sheets/outcome_probabilities.html'>
+      ‖ Outcome Probabilities ⦉
+    </a>
+    ) we might use our probability distribution $p: \set{0, 1} → [0,
     1]$ which assigned $p(0) = p(1) = \nicefrac{1}{2}$. ⦉
 
   ‖ Then the probability of obtaining a sequence of flips $x ∈

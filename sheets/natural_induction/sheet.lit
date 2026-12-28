@@ -37,9 +37,9 @@ refs:
   ‖ First, we define the set $S$ to be the set of natural
     numbers for which the property holds. ⦉
 
-  ‖ This step uses the principle of selection (see␣
-    <a href='/sheets/set_selection.html'>
-      ‖ Set Selection ⦉
+  ‖ This step uses the principle of specification (see␣
+    <a href='/sheets/set_specification.html'>
+      ‖ Set Specification ⦉
     </a>
     ) and ensures that $S ⊂ ω$. ⦉
 

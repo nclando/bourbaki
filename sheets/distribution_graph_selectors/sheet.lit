@@ -18,7 +18,11 @@ needs:
   ‖ Let $S ⊂ \set{1, …, n}$. ⦉
 
   ‖ Let $x^1, …, x^n$ be a dataset in $A_S = ∏_{j ∈ S} A_j$
-    (see \sheetref{function_graphs}{Function Graphs}). ⦉
+    (see␣
+    <a href='/sheets/typed_graphs.html'>
+      ‖ Typed Graphs ⦉
+    </a>
+    ). ⦉
 ⦉
 
 ¶ ⦊
