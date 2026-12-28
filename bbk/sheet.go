@@ -7,6 +7,7 @@ import (
 	"io"
 	"io/fs"
 	"maps"
+	"net/url"
 	"os"
 	"path"
 	"regexp"
@@ -270,6 +271,80 @@ func (ss *SheetSet) CheckPrerequisites() error {
 		visit(name)
 	}
 	return errors.Join(problems...)
+}
+
+// CheckCrossReferences checks links against all sheets, including those
+// outside the referring sheet's prerequisites.
+func (ss *SheetSet) CheckCrossReferences() error {
+	var problems []error
+	for _, name := range slices.Sorted(maps.Keys(ss.Sheets)) {
+		for _, target := range sheetReferences(ss.Sheets[name].LitNode) {
+			if _, ok := ss.Sheets[target]; !ok {
+				problems = append(problems, fmt.Errorf("%s/sheet.lit: broken cross-reference %q", name, target))
+			}
+		}
+	}
+	return errors.Join(problems...)
+}
+
+var sheetRef = regexp.MustCompile(`\\sheetref\s*\{([^{}]*)\}`)
+
+// The site publishes every sheet at /sheets/<name>.html. Resolve relative
+// links from that directory and check the path independently of any fragment.
+func sheetLinkTarget(href string) (string, bool) {
+	base := url.URL{Path: "/sheets/"}
+	u, err := base.Parse(strings.TrimSpace(href))
+	if err != nil || u.IsAbs() || u.Host != "" {
+		return "", false
+	}
+	p, ok := strings.CutPrefix(u.Path, "/sheets/")
+	if !ok {
+		return "", false
+	}
+	return strings.CutSuffix(p, ".html")
+}
+
+func sheetReferences(root *lit.Node) []string {
+	refs := make(map[string]bool)
+	var visit func(*lit.Node)
+	visit = func(n *lit.Node) {
+		if n == nil {
+			return
+		}
+		switch n.Type {
+		case lit.CommentNode, lit.CodeNode, lit.PreNode:
+			return
+		case lit.LinkNode:
+			for _, attr := range n.Attr {
+				if attr.Key != "href" {
+					continue
+				}
+				if target, ok := sheetLinkTarget(attr.Val); ok {
+					refs[target] = true
+				}
+			}
+		}
+		for c := n.FirstChild; c != nil; {
+			if c.Type != lit.TokenNode {
+				visit(c)
+				c = c.NextSibling
+				continue
+			}
+			// Lit splits a TeX command and its argument into adjacent tokens.
+			var text strings.Builder
+			for c != nil && c.Type == lit.TokenNode {
+				if c.Token.Type != lit.OpaqueToken || !strings.HasPrefix(strings.TrimSpace(c.Token.Value), "%") {
+					text.WriteString(lit.Val(c.Token, false))
+				}
+				c = c.NextSibling
+			}
+			for _, match := range sheetRef.FindAllStringSubmatch(text.String(), -1) {
+				refs[match[1]] = true
+			}
+		}
+	}
+	visit(root)
+	return slices.Sorted(maps.Keys(refs))
 }
 
 type SheetsDir struct {

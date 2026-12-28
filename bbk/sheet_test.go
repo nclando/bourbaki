@@ -56,3 +56,61 @@ circular prerequisite: a -> b -> c -> a`
 		t.Fatalf("CheckPrerequisites() = %v, want %s", err, want)
 	}
 }
+
+func TestCheckCrossReferences(t *testing.T) {
+	sheets := fstest.MapFS{
+		"sets/sheet.lit": {Data: []byte(`<!--yaml
+name: sets
+-->
+¶ ⦊
+  ‖ See <a href="/sheets/ordered_pairs.html#Definition">Ordered Pairs</a>,
+    <a href="./objects.html?view=old">Objects</a> and \sheetref{objects}{Objects}. ⦉
+  ‖ <a href="#Notation">Notation</a> and <a href="/sheets/sets.html">Sets</a>. ⦉
+⦉
+<a href="https://example.org/sheets/other.html">External</a>
+<a href="//example.org/sheets/other.html">External</a>
+<a href="/about.html">About</a>
+<code>\sheetref{example}{Example}</code>
+‖ ❲% \sheetref{draft}{Draft}❳ ⦉
+<!-- <a href="/sheets/draft.html">Draft</a> \sheetref{draft}{Draft} -->
+`)},
+		"objects/sheet.lit":       {Data: []byte("<!--yaml\nname: objects\n-->\n")},
+		"ordered_pairs/sheet.lit": {Data: []byte("<!--yaml\nname: ordered_pairs\n-->\n")},
+		"relations/sheet.lit":     {Data: []byte("<!--yaml\nname: relations\n-->\n‖ \\sheetref{ordered_pairs}{Ordered Pairs} ⦉")},
+	}
+	ss, err := ParseSheetSet(sheets)
+	if err != nil {
+		t.Fatal(err)
+	}
+	if err := ss.CheckCrossReferences(); err != nil {
+		t.Fatal(err)
+	}
+
+	delete(ss.Sheets, "objects")
+	delete(ss.Sheets, "ordered_pairs")
+	const want = `relations/sheet.lit: broken cross-reference "ordered_pairs"
+sets/sheet.lit: broken cross-reference "objects"
+sets/sheet.lit: broken cross-reference "ordered_pairs"`
+	if err := ss.CheckCrossReferences(); err == nil || err.Error() != want {
+		t.Fatalf("CheckCrossReferences() = %v, want %s", err, want)
+	}
+}
+
+func TestBrokenCrossReferencePaths(t *testing.T) {
+	ss, err := ParseSheetSet(fstest.MapFS{
+		"uniform_densities/sheet.lit": {Data: []byte(`<!--yaml
+name: uniform_densities
+-->
+<a href='sheets/uniform_densities.html'>Uniform Densities</a>
+‖ \sheetref{uniform densities}{Uniform Densities} ⦉
+`)},
+	})
+	if err != nil {
+		t.Fatal(err)
+	}
+	const want = `uniform_densities/sheet.lit: broken cross-reference "sheets/uniform_densities"
+uniform_densities/sheet.lit: broken cross-reference "uniform densities"`
+	if err := ss.CheckCrossReferences(); err == nil || err.Error() != want {
+		t.Fatalf("CheckCrossReferences() = %v, want %s", err, want)
+	}
+}
