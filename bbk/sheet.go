@@ -231,17 +231,45 @@ type SheetSet struct {
 	Sheets map[string]*Sheet
 }
 
-// CheckPrerequisites reports every declared prerequisite missing from the set.
+// CheckPrerequisites reports missing prerequisites and circular dependency paths.
 func (ss *SheetSet) CheckPrerequisites() error {
-	var missing []error
-	for _, name := range slices.Sorted(maps.Keys(ss.Sheets)) {
+	var problems []error
+	names := slices.Sorted(maps.Keys(ss.Sheets))
+	for _, name := range names {
 		for _, need := range ss.Sheets[name].Config.Needs {
 			if _, ok := ss.Sheets[need]; !ok {
-				missing = append(missing, fmt.Errorf("%s/sheet.lit: missing prerequisite %q", name, need))
+				problems = append(problems, fmt.Errorf("%s/sheet.lit: missing prerequisite %q", name, need))
 			}
 		}
 	}
-	return errors.Join(missing...)
+
+	// Only a return to the current path closes a cycle. A completed sheet
+	// can safely be shared by several branches of the prerequisite graph.
+	var path []string
+	active := make(map[string]int)
+	done := make(map[string]bool)
+	var visit func(string)
+	visit = func(name string) {
+		if done[name] || ss.Sheets[name] == nil {
+			return
+		}
+		if i, ok := active[name]; ok {
+			problems = append(problems, fmt.Errorf("circular prerequisite: %s -> %s", strings.Join(path[i:], " -> "), name))
+			return
+		}
+		active[name] = len(path)
+		path = append(path, name)
+		for _, need := range ss.Sheets[name].Config.Needs {
+			visit(need)
+		}
+		path = path[:len(path)-1]
+		delete(active, name)
+		done[name] = true
+	}
+	for _, name := range names {
+		visit(name)
+	}
+	return errors.Join(problems...)
 }
 
 type SheetsDir struct {
