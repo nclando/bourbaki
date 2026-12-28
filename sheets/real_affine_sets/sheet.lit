@@ -1,7 +1,6 @@
 <!--yaml
 name: real_affine_sets
 needs:
-    - n-dimensional_lines
     - real_affine_combinations
 refs:
     - rockafeller/section_1/affine_sets

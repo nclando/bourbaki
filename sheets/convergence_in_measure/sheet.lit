@@ -1,8 +1,6 @@
 <!--yaml
 name: convergence_in_measure
 needs:
-    - real_limits
-    - absolute_value
     - measures
 -->
 

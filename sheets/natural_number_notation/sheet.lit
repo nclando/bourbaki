@@ -1,7 +1,6 @@
 <!--yaml
 name: natural_number_notation
 needs:
-    - lists
     - natural_powers
     - natural_summation
 -->

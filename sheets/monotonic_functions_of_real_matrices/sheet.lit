@@ -4,7 +4,6 @@ needs:
     - monotonic_functions
     - real_positive_semidefinite_matrix_order
     - matrix_scalar_product
-    - real_inner_product_norms
     - real_matrix_inverses
 refs:
     - pukelsheim2004optimal∕1.11

@@ -2,7 +2,6 @@
 name: optimal_classifiers
 needs:
     - classifier_errors
-    - combined_orders
     - multiobjective_optimization_problems
 -->
 

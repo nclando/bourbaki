@@ -3,7 +3,6 @@ name: maximum_likelihood_multivariate_normals
 needs:
     - maximum_likelihood_normals
     - multivariate_normals
-    - matrix_transpose
 -->
 
 § Why ⦉

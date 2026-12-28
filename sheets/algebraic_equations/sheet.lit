@@ -1,9 +1,7 @@
 <!--yaml
 name: algebraic_equations
 needs:
-    - natural_equations
     - first_degree_equations
-    - real_polynomials
 refs:
     - yellow/p266
 wikipedia: https://en.wikipedia.org/wiki/Algebraic_equation

@@ -3,7 +3,6 @@ name: matrix-vector_products
 needs:
     - matrices
     - real_matrix-vector_products
-    - vectors_as_matrices
     - linear_combinations
 -->
 

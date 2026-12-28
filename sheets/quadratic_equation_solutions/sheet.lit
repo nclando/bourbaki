@@ -1,7 +1,6 @@
 <!--yaml
 name: quadratic_equation_solutions
 needs:
-    - natural_equations
     - real_square_roots
     - first_degree_equations
 refs:

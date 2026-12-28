@@ -2,7 +2,6 @@
 name: isometries
 needs:
     - metrics
-    - function_inverses
 -->
 
 § Why ⦉

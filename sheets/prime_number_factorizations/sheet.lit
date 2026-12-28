@@ -1,7 +1,6 @@
 <!--yaml
 name: prime_number_factorizations
 needs:
-    - prime_numbers
     - number_factorizations
 wikipedia: https://en.wikipedia.org/wiki/Fundamental_theorem_of_arithmetic
 -->

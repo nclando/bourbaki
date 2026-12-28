@@ -1,8 +1,6 @@
 <!--yaml
 name: real_linear_transformations
 needs:
-    - n-dimensional_space
-    - vector-valued_multivariate_functions
     - multivariate_vector_linear_functions
 refs:
     - rockafeller/1

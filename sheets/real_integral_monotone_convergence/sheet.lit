@@ -2,7 +2,6 @@
 name: real_integral_monotone_convergence
 needs:
     - real_integrals
-    - absolute_value
 -->
 
 § Why ⦉

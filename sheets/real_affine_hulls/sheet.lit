@@ -2,7 +2,6 @@
 name: real_affine_hulls
 needs:
     - real_affine_sets
-    - real_affine_combinations
 -->
 
 § Definition ⦉

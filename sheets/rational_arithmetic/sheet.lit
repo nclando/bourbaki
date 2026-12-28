@@ -3,7 +3,6 @@ name: rational_arithmetic
 needs:
     - rational_products
     - rational_sums
-    - integer_arithmetic
 -->
 
 § Why ⦉

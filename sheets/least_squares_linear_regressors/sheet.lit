@@ -1,7 +1,6 @@
 <!--yaml
 name: least_squares_linear_regressors
 needs:
-    - matrix_transpose
     - real_matrix_inverses
     - loss_functions
     - norms

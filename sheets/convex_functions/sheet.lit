@@ -2,7 +2,6 @@
 name: convex_functions
 needs:
     - convex_multivariate_functions
-    - vectors
     - norms
     - convex_sets
 wikipedia: https://en.wikipedia.org/wiki/Convex_function#Strongly_convex_functions

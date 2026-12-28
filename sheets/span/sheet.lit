@@ -2,7 +2,6 @@
 name: span
 needs:
     - vector_subspaces
-    - real_vectors_span
 -->
 
 § Why ⦉

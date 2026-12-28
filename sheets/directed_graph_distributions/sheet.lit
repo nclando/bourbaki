@@ -2,7 +2,6 @@
 name: directed_graph_distributions
 needs:
     - hidden_memory_chains
-    - directed_graphs
     - rooted_tree_distributions
     - index_lists
 -->

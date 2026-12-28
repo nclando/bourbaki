@@ -2,8 +2,6 @@
 name: normal_matrices
 needs:
     - eigenvalue_decomposition
-    - orthogonal_matrices
-    - symmetric_matrices
     - antisymmetric_matrices
     - complex_matrices
 -->

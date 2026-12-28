@@ -1,8 +1,6 @@
 <!--yaml
 name: probability_vectors
 needs:
-    - outcome_probabilities
-    - real_vectors
     - real_inner_product
     - outcome_variable_expectation
 -->

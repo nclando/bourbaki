@@ -2,9 +2,7 @@
 name: matrix_determinants
 needs:
     - matrices
-    - permutations
     - real_matrix_determinants
-    - rings
 -->
 
 § Why ⦉

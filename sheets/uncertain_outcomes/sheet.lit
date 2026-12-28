@@ -2,8 +2,6 @@
 name: uncertain_outcomes
 needs:
     - natural_numbers
-    - pair_intersections
-    - pair_unions
     - set_products
 -->
 

@@ -1,7 +1,6 @@
 <!--yaml
 name: real_matrix_nullspace
 needs:
-    - real_matrices
     - real_vector_angles
     - orthogonal_real_subspaces
     - real_subspace_dimensions

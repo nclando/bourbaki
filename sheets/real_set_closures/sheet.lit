@@ -1,7 +1,6 @@
 <!--yaml
 name: real_set_closures
 needs:
-    - real_numbers
     - real_limits
 -->
 

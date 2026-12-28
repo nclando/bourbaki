@@ -1,7 +1,6 @@
 <!--yaml
 name: logarithm
 needs:
-    - real_numbers
     - exponential_function
 -->
 

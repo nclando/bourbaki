@@ -1,7 +1,6 @@
 <!--yaml
 name: closest_point_property
 needs:
-    - complete_metric_spaces
     - complete_real_inner_product_spaces
 -->
 

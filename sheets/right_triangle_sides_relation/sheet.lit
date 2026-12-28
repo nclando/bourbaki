@@ -1,7 +1,6 @@
 <!--yaml
 name: right_triangle_sides_relation
 needs:
-    - geometry
     - real_squares
 -->
 

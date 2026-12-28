@@ -3,7 +3,6 @@ name: rotate_scale_rotate_decomposition
 needs:
     - complex_numbers
     - orthogonal_matrices
-    - matrix_transpose
     - ellipsoids
 -->
 

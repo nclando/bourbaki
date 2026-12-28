@@ -1,8 +1,6 @@
 <!--yaml
 name: group_embeddings
 needs:
-    - group_homomorphisms
-    - subgroups
     - group_kernels
 -->
 

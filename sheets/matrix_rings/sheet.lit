@@ -3,7 +3,6 @@ name: matrix_rings
 needs:
     - matrix_determinants
     - real_matrix-matrix_products
-    - real_matrices
 -->
 
 § Why ⦉

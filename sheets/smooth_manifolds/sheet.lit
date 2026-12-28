@@ -1,7 +1,6 @@
 <!--yaml
 name: smooth_manifolds
 needs:
-    - smooth_functions
     - real_neighborhoods
     - diffeomorphisms
 refs:

@@ -1,7 +1,6 @@
 <!--yaml
 name: row_reducer_matrices
 needs:
-    - real_matrices
     - linear_system_row_reductions
     - triangular_matrices
 -->

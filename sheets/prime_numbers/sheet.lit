@@ -1,7 +1,6 @@
 <!--yaml
 name: prime_numbers
 needs:
-    - natural_numbers
     - natural_products
 wikipedia: https://en.wikipedia.org/wiki/Prime_number
 -->

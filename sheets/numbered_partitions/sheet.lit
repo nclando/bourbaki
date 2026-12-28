@@ -1,8 +1,6 @@
 <!--yaml
 name: numbered_partitions
 needs:
-    - set_partitions
-    - lists
     - multisets
 refs:
     - hwang/rothblum/1

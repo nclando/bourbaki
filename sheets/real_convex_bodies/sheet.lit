@@ -1,7 +1,6 @@
 <!--yaml
 name: real_convex_bodies
 needs:
-    - topological_interiors
     - real_convex_sets
 wikipedia: https://en.wikipedia.org/wiki/Convex_body
 -->

@@ -2,7 +2,6 @@
 name: real_spectrahedra
 needs:
     - real_positive_semidefinite_matrix_cone
-    - real_affine_sets
 -->
 
 § Definition ⦉

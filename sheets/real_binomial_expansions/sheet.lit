@@ -4,7 +4,6 @@ needs:
     - polynomials
     - combinations
     - real_summation
-    - real_arithmetic
 wikipedia: https://en.wikipedia.org/wiki/Binomial_theorem
 -->
 

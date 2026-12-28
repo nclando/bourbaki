@@ -2,7 +2,6 @@
 name: real_space
 needs:
     - real_plane
-    - geometry
 -->
 
 § Why ⦉

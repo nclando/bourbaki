@@ -1,7 +1,6 @@
 <!--yaml
 name: inner_products
 needs:
-    - real_inner_products
     - complex_inner_products
 wikipedia: https://en.wikipedia.org/wiki/Inner_product_space
 -->

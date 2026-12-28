@@ -1,8 +1,6 @@
 <!--yaml
 name: integrable_function_space
 needs:
-    - extended_real_numbers
-    - real_integrals
     - complex_integrals
 -->
 

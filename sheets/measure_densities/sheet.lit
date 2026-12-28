@@ -1,7 +1,6 @@
 <!--yaml
 name: measure_densities
 needs:
-    - measures
     - real_integrals
 -->
 

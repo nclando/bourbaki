@@ -2,7 +2,6 @@
 name: real_positive_semidefinite_matrix_order
 needs:
     - real_positive_semidefinite_matrix_cone
-    - orders
 refs:
     - pukelsheim2004optimal∕01
 -->

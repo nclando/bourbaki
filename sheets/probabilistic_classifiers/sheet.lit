@@ -1,7 +1,6 @@
 <!--yaml
 name: probabilistic_classifiers
 needs:
-    - classifiers
     - outcome_probabilities
     - list_classifiers
 -->

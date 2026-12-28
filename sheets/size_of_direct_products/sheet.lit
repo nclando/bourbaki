@@ -2,7 +2,6 @@
 name: size_of_direct_products
 needs:
     - number_of_set_products
-    - direct_products
     - lists
     - finite_set_examples
 -->

@@ -2,7 +2,6 @@
 name: real_integral_limit_inferior_bound
 needs:
     - real_integrals
-    - extended_real_numbers
 -->
 
 § Result ⦉

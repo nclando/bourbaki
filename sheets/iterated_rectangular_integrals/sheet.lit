@@ -2,7 +2,6 @@
 name: iterated_rectangular_integrals
 needs:
     - real_integrals
-    - extended_real_numbers
 -->
 
 § Why ⦉

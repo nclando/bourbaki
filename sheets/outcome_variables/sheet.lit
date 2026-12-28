@@ -1,8 +1,6 @@
 <!--yaml
 name: outcome_variables
 needs:
-    - uncertain_outcomes
-    - uncertain_events
     - event_probabilities
 -->
 

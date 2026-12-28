@@ -2,9 +2,7 @@
 name: index_matrices
 needs:
     - index_lists
-    - matrices
     - permutation_matrices
-    - matrix_transpose
 -->
 
 § Why ⦉

@@ -2,7 +2,6 @@
 name: third_degree_equations
 needs:
     - quadratic_equation_solutions
-    - real_numbers
 wikipedia: https://en.wikipedia.org/wiki/Cubic_equation
 -->
 

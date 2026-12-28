@@ -1,7 +1,6 @@
 <!--yaml
 name: real_matrix_space
 needs:
-    - vectors
     - vector_subspaces
     - symmetric_matrices
 -->

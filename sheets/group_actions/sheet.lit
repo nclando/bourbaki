@@ -1,7 +1,6 @@
 <!--yaml
 name: group_actions
 needs:
-    - groups
     - group_homomorphisms
     - permutations
 -->

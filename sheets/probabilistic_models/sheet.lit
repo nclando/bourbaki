@@ -1,7 +1,6 @@
 <!--yaml
 name: probabilistic_models
 needs:
-    - probability_measures
     - real-valued_random_variable_expectation
 refs:
     - diaconis/1988/sufficiency as symmetry

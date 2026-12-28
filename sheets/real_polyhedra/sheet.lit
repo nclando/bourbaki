@@ -3,7 +3,6 @@ name: real_polyhedra
 needs:
     - real_halfspaces
     - real_balls
-    - affine_set_dimensions
     - topological_interiors
 refs:
     - combinaopt/p51

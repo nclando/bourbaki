@@ -1,8 +1,6 @@
 <!--yaml
 name: linear_functionals
 needs:
-    - functionals
-    - complex_numbers
     - sequence_spaces
     - second_derivatives
     - null

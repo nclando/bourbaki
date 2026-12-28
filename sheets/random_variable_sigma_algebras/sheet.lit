@@ -2,7 +2,6 @@
 name: random_variable_sigma_algebras
 needs:
     - random_variables
-    - sigma_algebras
 -->
 
 § Why ⦉

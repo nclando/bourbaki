@@ -1,7 +1,6 @@
 <!--yaml
 name: normal_operators
 needs:
-    - operators
     - self-adjoint_operators
 refs:
     - axler/p212

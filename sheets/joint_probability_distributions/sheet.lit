@@ -2,7 +2,6 @@
 name: joint_probability_distributions
 needs:
     - outcome_probabilities
-    - lists
 -->
 
 § Why ⦉

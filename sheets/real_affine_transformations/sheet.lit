@@ -2,7 +2,6 @@
 name: real_affine_transformations
 needs:
     - real_affine_combinations
-    - n-dimensional_space
 -->
 
 § Definition ⦉

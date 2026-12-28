@@ -1,9 +1,7 @@
 <!--yaml
 name: convergence_in_probability
 needs:
-    - real_limits
     - convergence_in_measure
-    - absolute_value
 -->
 
 § Why ⦉

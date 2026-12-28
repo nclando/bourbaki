@@ -2,7 +2,6 @@
 name: split_graphs
 needs:
     - chordal_graphs
-    - set_partitions
 -->
 
 § Why ⦉

@@ -1,8 +1,6 @@
 <!--yaml
 name: decision_processes
 needs:
-    - set_numbers
-    - lists
     - outcome_probabilities
 -->
 

@@ -2,8 +2,6 @@
 name: complete_fields
 needs:
     - least_upper_bounds
-    - rational_order
-    - real_order
 -->
 
 § Why ⦉

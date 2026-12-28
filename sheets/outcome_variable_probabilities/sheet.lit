@@ -2,7 +2,6 @@
 name: outcome_variable_probabilities
 needs:
     - outcome_variables
-    - set_partitions
 -->
 
 § Why ⦉

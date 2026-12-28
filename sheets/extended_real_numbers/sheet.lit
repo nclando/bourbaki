@@ -2,7 +2,6 @@
 name: extended_real_numbers
 needs:
     - real_limits
-    - operations
 refs:
     - paul_halmos/measure_theory/0_prerequisites
     - rockafeller/p24

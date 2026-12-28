@@ -1,7 +1,6 @@
 <!--yaml
 name: plane_vector_angles
 needs:
-    - plane_vectors
     - plane_norm
 -->
 

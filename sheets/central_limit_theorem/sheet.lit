@@ -1,7 +1,6 @@
 <!--yaml
 name: central_limit_theorem
 needs:
-    - random_variables
     - real-valued_random_variable_variance
 -->
 

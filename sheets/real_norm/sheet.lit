@@ -3,7 +3,6 @@ name: real_norm
 needs:
     - real_vectors
     - space_norm
-    - absolute_value
 -->
 
 § Why ⦉

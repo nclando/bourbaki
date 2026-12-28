@@ -1,7 +1,6 @@
 <!--yaml
 name: real_halfspaces
 needs:
-    - real_inner_product
     - vectors_as_matrices
     - real_hyperplanes
 refs:

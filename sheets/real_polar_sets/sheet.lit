@@ -1,8 +1,6 @@
 <!--yaml
 name: real_polar_sets
 needs:
-    - n-dimensional_space
-    - real_inner_product
     - real_convex_sets
 refs:
     - barvinok/chapter_04
