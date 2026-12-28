@@ -19,7 +19,7 @@ refs:
 
   ‖ A ❬linear representation❭ $ρ: G → GL(V)$ of $G$ in $V$ is
     a␣
-    <a href='/sheets/homomorphisms.html'>
+    <a href='/sheets/group_homomorphisms.html'>
       ‖ group homomorphism ⦉
     </a>
     ␣from $G$ to the general linear group $GL(V)$. ⦉

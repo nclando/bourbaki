@@ -42,8 +42,8 @@ needs:
   ‖ A special case of norm weighted least squares with a
     weighted norm is the usual weighted least squares problem
     (see␣
-    <a href='/sheets/weighted_least_squares_linear_predictors.html'>
-      ‖ Weighted Least Squares Linear Predictors ⦉
+    <a href='/sheets/weighted_least_squares_linear_regressors.html'>
+      ‖ Weighted Least Squares Linear Regressors ⦉
     </a>
     ). ⦉
 

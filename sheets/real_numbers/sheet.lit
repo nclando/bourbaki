@@ -33,9 +33,9 @@ needs:
 ‖ The ❬set of real numbers❭ is the set of all rational cuts. ⦉
 
 ‖ This set exists by an application of the principle of
-  selection (see␣
-  <a href='/sheets/set_selection.html'>
-    ‖ Set Selection ⦉
+  specification (see␣
+  <a href='/sheets/set_specification.html'>
+    ‖ Set Specification ⦉
   </a>
   ) to the power set (see␣
   <a href='/sheets/set_powers.html'>
