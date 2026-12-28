@@ -1,7 +1,7 @@
 <!--yaml
 name: convex_real_cones
 needs:
-    - convex_real_cones
+    - real_cones
     - real_convex_sets
 refs:
     - cvx/2.1.5
