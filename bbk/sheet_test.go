@@ -1,10 +1,59 @@
 package bbk
 
 import (
+	"os"
+	"path/filepath"
 	"slices"
+	"strings"
 	"testing"
 	"testing/fstest"
 )
+
+func TestParseSheetEmptyName(t *testing.T) {
+	for _, header := range []string{"needs: []", "name:", `name: ""`, `name: "  "`} {
+		input := "<!--yaml\n" + header + "\n-->\n"
+		if _, err := ParseSheet(strings.NewReader(input)); err == nil || err.Error() != "sheet name must not be empty" {
+			t.Errorf("ParseSheet(%q) error = %v, want empty name error", header, err)
+		}
+	}
+}
+
+func TestParseSheetSetEmptyName(t *testing.T) {
+	sheets := fstest.MapFS{
+		"sets/sheet.lit": {Data: []byte("<!--yaml\nname: \"\"\n-->\n")},
+	}
+	const want = "sets/sheet.lit: sheet name must not be empty"
+	if _, err := ParseSheetSet(sheets); err == nil || err.Error() != want {
+		t.Fatalf("ParseSheetSet error = %v, want %s", err, want)
+	}
+}
+
+func TestWriteSheetEmptyName(t *testing.T) {
+	s, err := ParseSheet(strings.NewReader("<!--yaml\nname: sets\n-->\n"))
+	if err != nil {
+		t.Fatal(err)
+	}
+	s.Config.Name = ""
+	var out strings.Builder
+	if err := WriteSheet(&out, s); err == nil || out.Len() != 0 {
+		t.Fatalf("WriteSheet returned %v and wrote %q, want error and no output", err, out.String())
+	}
+
+	dir := t.TempDir()
+	file := filepath.Join(dir, "sheet.lit")
+	if err := os.WriteFile(file, []byte("original"), 0600); err != nil {
+		t.Fatal(err)
+	}
+	if err := OverwriteSheetDir(dir, &SheetDir{Sheet: s}); err == nil {
+		t.Fatal("OverwriteSheetDir accepted an empty name")
+	}
+	if data, err := os.ReadFile(file); err != nil || string(data) != "original" {
+		t.Fatalf("sheet.lit changed: %q, %v", data, err)
+	}
+	if entries, err := os.ReadDir(dir); err != nil || len(entries) != 1 {
+		t.Fatalf("unexpected files after rejected write: %v, %v", entries, err)
+	}
+}
 
 func TestAllNeeds(t *testing.T) {
 	ss := &SheetSet{Sheets: map[string]*Sheet{

@@ -602,6 +602,13 @@ func mv_rm_Main(s *state, overwriteTo bool) {
 	}
 
 	from, to := s.Args[2], s.Args[3]
+	// Reject blank names before removing the source or rewriting other sheets.
+	if err := bbk.ValidateSheetName(from); err != nil {
+		s.error(" source: %v", err)
+	}
+	if err := bbk.ValidateSheetName(to); err != nil {
+		s.error(" destination: %v", err)
+	}
 
 	if err := fs.Parse(s.Args[4:]); err != nil {
 		s.error("parsing flags: %v", err)
@@ -741,6 +748,9 @@ func mkMain(s *state) {
 	}
 
 	name := s.Args[2]
+	if err := bbk.ValidateSheetName(name); err != nil {
+		s.error(" %v", err)
+	}
 
 	if err := fs.Parse(s.Args[3:]); err != nil {
 		s.error("parsing flags: %v", err)
