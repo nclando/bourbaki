@@ -27,7 +27,6 @@ import (
 	"time"
 
 	"github.com/nlandolfi/lit"
-	"github.com/nlandolfi/spin/infra/audit"
 )
 
 // Set using link flags; e.g., -X main.Version=...
@@ -192,32 +191,13 @@ func checkMain(s *state) {
 func serveMain(s *state) {
 	fs := flag.NewFlagSet("sheet", flag.ContinueOnError)
 
-	var (
-		staticDir  = fs.String("static-dir", "/static", "directory of static files")
-		localAudit = fs.Bool("local-audit", false, "only locally log audit")
-		auditURL   = fs.String("audit-url", "https://audit-5rcmpbrboq-uw.a.run.app", "audit service to use")
-	)
-
-	/* TODO: bring back audit log
-	var noKey = &spin.Key{
-		Name: "bbk-no-key",
-		Type: "bbk-no-key",
-	}
-	*/
+	staticDir := fs.String("static-dir", "/static", "directory of static files")
+	// Keep accepting the old flags for existing serve commands.
+	fs.Bool("local-audit", false, "deprecated: audit logging is disabled")
+	fs.String("audit-url", "", "deprecated: audit logging is disabled")
 
 	if err := fs.Parse(os.Args[2:]); err != nil {
 		log.Fatal(err)
-	}
-
-	var auditLogger audit.Logger
-	if *localAudit {
-		auditLogger = &audit.LocalLogger{Logger: log.Default()}
-	} else {
-		auditLogger = audit.NewClient(*auditURL)
-	}
-	as := &audit.Service{
-		Name:   "bbk-serve",
-		Logger: auditLogger,
 	}
 
 	f, err := os.Open(path.Join(*staticDir, "results.json.gzip"))
@@ -236,35 +216,19 @@ func serveMain(s *state) {
 	for _, r := range sd.Results {
 		results[r.Config.Name] = r
 	}
-	srcher := &searcher{sd.Version, bbk.NewSearcher(results, *staticDir), as}
+	srcher := &searcher{sd.Version, bbk.NewSearcher(results, *staticDir)}
 
 	m := http.NewServeMux()
 	m.HandleFunc("/search", srcher.search)
 	m.HandleFunc("/search_json", srcher.search_json)
 
-	fsfs := http.FileServer(http.Dir(*staticDir))
-	m.Handle("/", http.HandlerFunc(func(w http.ResponseWriter, r *http.Request) {
-		fsfs.ServeHTTP(w, r)
-
-		// LOGGING
-		data := map[string]string{
-			"remote-addr": r.RemoteAddr,
-			"url":         r.URL.String(),
-			"version":     sd.Version,
-		}
-		for k, vs := range r.Header {
-			data[k] = strings.Join(vs, ",,")
-		}
-		// TODO: bring back audit log
-		//srcher.AuditLog.Put("get", noKey, data)
-	}))
+	m.Handle("/", http.FileServer(http.Dir(*staticDir)))
 	log.Fatal(http.ListenAndServe(":8080", m))
 }
 
 type searcher struct {
 	Version string
 	*bbk.Searcher
-	AuditLog *audit.Service
 }
 
 func (s *searcher) data(r *http.Request) *SearchData {
@@ -282,21 +246,6 @@ func (s *searcher) data(r *http.Request) *SearchData {
 	return &sd
 }
 
-func (s *searcher) log(action string, sd *SearchData, r *http.Request) {
-	data := map[string]string{
-		"remote-addr":     sd.RemoteAddr,
-		"query":           sd.Query,
-		"rewritten-query": sd.RewrittenQuery,
-		"duration":        fmt.Sprintf("%d", sd.SearchDuration),
-		"version":         sd.Version,
-	}
-	for k, vs := range r.Header {
-		data[k] = strings.Join(vs, ",,")
-	}
-	// TODO: bring back audit log
-	//s.AuditLog.Put("search", noKey, data)
-}
-
 func (s *searcher) search(w http.ResponseWriter, r *http.Request) {
 	sd := s.data(r)
 	searchTemplate := template.Must(
@@ -310,7 +259,6 @@ func (s *searcher) search(w http.ResponseWriter, r *http.Request) {
 		http.Error(w, "internal", 500)
 		log.Fatal(err)
 	}
-	s.log("search", sd, r)
 }
 
 func (s *searcher) search_json(w http.ResponseWriter, r *http.Request) {
@@ -319,7 +267,6 @@ func (s *searcher) search_json(w http.ResponseWriter, r *http.Request) {
 		http.Error(w, "internal", 500)
 		log.Fatal(err)
 	}
-	s.log("search-json", sd, r)
 }
 
 type SearchData struct {
