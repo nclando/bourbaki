@@ -1,8 +1,7 @@
 <!--yaml
 name: length_measure
 needs:
-    - measures
-    - real_line
+    - length_common_notions
 -->
 
 <!-- TODO: motivates meaures, so flip the needs 
