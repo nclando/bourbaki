@@ -259,7 +259,7 @@ type SheetSet struct {
 	Sheets map[string]*Sheet
 }
 
-// CheckPrerequisites reports missing, duplicate, and circular prerequisites.
+// CheckPrerequisites reports missing, duplicate, circular, and redundant prerequisites.
 func (ss *SheetSet) CheckPrerequisites() error {
 	var problems []error
 	names := slices.Sorted(maps.Keys(ss.Sheets))
@@ -284,7 +284,7 @@ func (ss *SheetSet) CheckPrerequisites() error {
 
 	// Only a return to the current path closes a cycle. A completed sheet
 	// can safely be shared by several branches of the prerequisite graph.
-	var path []string
+	var path, order []string
 	active := make(map[string]int)
 	done := make(map[string]bool)
 	var visit func(string)
@@ -304,9 +304,59 @@ func (ss *SheetSet) CheckPrerequisites() error {
 		path = path[:len(path)-1]
 		delete(active, name)
 		done[name] = true
+		order = append(order, name) // prerequisites before dependents
 	}
 	for _, name := range names {
 		visit(name)
+	}
+	// Only suggest removals once the prerequisite graph is valid.
+	if len(problems) > 0 {
+		return errors.Join(problems...)
+	}
+	return checkRedundantPrerequisites(uniqueNeeds, names, order)
+}
+
+func checkRedundantPrerequisites(needs map[string][]string, names, order []string) error {
+	// Keep a shortest path to each reachable prerequisite. Skip redundant
+	// edges so the reported paths still work after all the suggested removals.
+	type step struct {
+		next   string
+		length int
+	}
+	paths := make(map[string]map[string]step)
+	for _, name := range order {
+		paths[name] = make(map[string]step)
+		for _, need := range needs[name] {
+			redundant := slices.ContainsFunc(needs[name], func(other string) bool {
+				_, reachable := paths[other][need]
+				return reachable
+			})
+			if redundant {
+				continue
+			}
+			paths[name][need] = step{need, 1}
+			for target, via := range paths[need] {
+				if best, ok := paths[name][target]; !ok || via.length+1 < best.length {
+					paths[name][target] = step{need, via.length + 1}
+				}
+			}
+		}
+	}
+
+	// Report in sheet name and declaration order, like the other checks.
+	var problems []error
+	for _, name := range names {
+		for _, need := range needs[name] {
+			if paths[name][need].length == 1 {
+				continue
+			}
+			path := []string{name}
+			for at := name; at != need; {
+				at = paths[at][need].next
+				path = append(path, at)
+			}
+			problems = append(problems, fmt.Errorf("%s/sheet.lit: redundant prerequisite %q (%s)", name, need, strings.Join(path, " -> ")))
+		}
 	}
 	return errors.Join(problems...)
 }
