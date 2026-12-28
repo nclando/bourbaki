@@ -1,7 +1,7 @@
 <!--yaml
 name: length_measure
 needs:
-    - measures
+    - length_common_notions
     - real_line
 -->
 
