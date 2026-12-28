@@ -1,9 +1,52 @@
 package bbk
 
 import (
+	"slices"
 	"testing"
 	"testing/fstest"
 )
+
+func TestAllNeeds(t *testing.T) {
+	ss := &SheetSet{Sheets: map[string]*Sheet{
+		"objects":  {},
+		"sets":     {Config: SheetConfig{Needs: []string{"objects"}}},
+		"pairs":    {Config: SheetConfig{Needs: []string{"objects"}}},
+		"lists":    {Config: SheetConfig{Needs: []string{"pairs", "ordinals"}}},
+		"ordinals": {},
+		"other":    {},
+	}}
+	// Initially objects and ordinals are ready. Once pairs is emitted,
+	// lists becomes ready and sorts before sets.
+	want := []string{"objects", "ordinals", "pairs", "lists", "sets"}
+	for _, needs := range [][]string{
+		{"lists", "sets"},
+		{"sets", "lists"},
+		{"objects", "lists", "pairs", "sets"},
+		{"lists", "sets", "sets"},
+	} {
+		sheet := &Sheet{Config: SheetConfig{Needs: needs}}
+		if got := AllNeeds(sheet, ss); !slices.Equal(got, want) {
+			t.Errorf("AllNeeds(%v) = %v, want %v", needs, got, want)
+		}
+	}
+	if got := AllNeeds(ss.Sheets["objects"], ss); got == nil || len(got) != 0 {
+		t.Errorf("AllNeeds(objects) = %#v, want an empty slice", got)
+	}
+}
+
+func TestAllNeedsInvalidGraph(t *testing.T) {
+	ss := &SheetSet{Sheets: map[string]*Sheet{
+		"objects": {},
+		"a":       {Config: SheetConfig{Needs: []string{"b"}}},
+		"b":       {Config: SheetConfig{Needs: []string{"a"}}},
+	}}
+	for _, need := range []string{"missing", "a"} {
+		sheet := &Sheet{Config: SheetConfig{Needs: []string{"objects", need}}}
+		if got := AllNeeds(sheet, ss); got != nil {
+			t.Errorf("AllNeeds with %q = %v, want nil", need, got)
+		}
+	}
+}
 
 func TestCheckPrerequisites(t *testing.T) {
 	sheets := fstest.MapFS{

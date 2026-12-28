@@ -25,30 +25,57 @@ func (s *Sheet) LitHTML() string {
 	return b.String()
 }
 
+// AllNeeds returns each prerequisite once, before any sheet that needs it.
+// Among ready sheets, the lexicographically first name wins.
+// It returns an empty slice for a sheet with no prerequisites and nil
+// if a reachable prerequisite is missing or part of a cycle.
 func AllNeeds(sheet *Sheet, ss *SheetSet) []string {
-	an := make([]string, 0)
-	needs := make([]string, len(sheet.Config.Needs))
-	seen := map[string]bool{}
-	copy(needs, sheet.Config.Needs)
-	for len(needs) > 0 {
-		n := needs[0]
-		needs = needs[1:]
-		if seen[n] {
+	// Build reverse edges for just the prerequisites reachable from sheet.
+	remaining := make(map[string]int)
+	dependents := make(map[string][]string)
+	todo := slices.Clone(sheet.Config.Needs)
+	for len(todo) > 0 {
+		name := todo[len(todo)-1]
+		todo = todo[:len(todo)-1]
+		if _, seen := remaining[name]; seen {
 			continue
 		}
-		seen[n] = true
-		an = append(an, n)
-		for _, nn := range ss.Sheets[n].Config.Needs {
-			needs = append(needs, nn)
+		s := ss.Sheets[name]
+		if s == nil {
+			return nil
+		}
+		remaining[name] = len(s.Config.Needs)
+		for _, need := range s.Config.Needs {
+			dependents[need] = append(dependents[need], name)
+			todo = append(todo, need)
 		}
 	}
 
-	// reverse in place
-	// works?
-	for i, j := 0, len(an)-1; i < j; i, j = i+1, j-1 {
-		an[i], an[j] = an[j], an[i]
+	// Kahn's algorithm: a sheet is ready once all its prerequisites are emitted.
+	var ready []string
+	for name, count := range remaining {
+		if count == 0 {
+			ready = append(ready, name)
+		}
 	}
-	return an
+	slices.Sort(ready)
+	order := make([]string, 0, len(remaining))
+	for len(ready) > 0 {
+		name := ready[0]
+		ready = ready[1:]
+		order = append(order, name)
+		for _, dependent := range dependents[name] {
+			remaining[dependent]--
+			if remaining[dependent] == 0 {
+				i, _ := slices.BinarySearch(ready, dependent)
+				ready = slices.Insert(ready, i, dependent)
+			}
+		}
+	}
+	if len(order) != len(remaining) {
+		return nil // cycle
+	}
+	return order
 }
 
 func MacrosOrEmpty(sheet *Sheet) string {

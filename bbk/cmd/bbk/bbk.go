@@ -982,20 +982,20 @@ func sheetMain(s *state) {
 }
 
 func sheetWriteFile(ss *bbk.SheetSet, sheet *bbk.Sheet) {
+	needs := bbk.AllNeeds(sheet, ss)
+	if needs == nil {
+		log.Fatalf("%s: missing or circular prerequisites; run bbk check in the sheets directory", sheet.Config.Name)
+	}
 	fmt.Fprintln(os.Stdout, "\\input{../../sheet.tex}")
 	fmt.Fprintln(os.Stdout, "\\sbasic")
 	// just inline macros...
-	for _, n := range bbk.AllNeeds(sheet, ss) {
+	for _, n := range needs {
 		need := ss.Sheets[n]
 		if mstring := bbk.MacrosOrEmpty(need); mstring != "" {
 			fmt.Fprintf(os.Stdout, "% macros from %q\n", need.Config.Name)
 			fmt.Fprintln(os.Stdout, mstring)
 		}
 	}
-	//for _, n := range bbk.AllNeeds(sheet, ss) {
-	//		fmt.Fprintf(os.Stdout, "\\input{../%s/macros.tex}\n", n)
-	//	}
-	//fmt.Fprintln(os.Stdout, "\\input{./macros.tex}")
 	if mstring := bbk.MacrosOrEmpty(sheet); mstring != "" {
 		fmt.Fprintf(os.Stdout, "% macros from %q\n", sheet.Config.Name)
 		fmt.Fprintln(os.Stdout, mstring)
