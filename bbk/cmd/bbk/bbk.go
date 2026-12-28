@@ -166,9 +166,10 @@ func helpMain(s *state) {
 
 const checkHelp = `bbk check
 
-Parse all sheets and check for missing, duplicate, or circular prerequisites
-and broken links to local sheet pages.
-In a cycle, each arrow points from a sheet to one of its prerequisites.
+Parse all sheets and check for missing, duplicate, circular, or redundant
+prerequisites and broken links to local sheet pages.
+A prerequisite is redundant if another prerequisite already requires it.
+Each arrow points from a sheet to one of its prerequisites.
 Run from the sheets directory.
 
 Examples

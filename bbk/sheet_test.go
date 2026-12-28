@@ -53,7 +53,7 @@ func TestCheckPrerequisites(t *testing.T) {
 		"objects/sheet.lit":       {Data: []byte("<!--yaml\nname: objects\n-->\n")},
 		"ordered_pairs/sheet.lit": {Data: []byte("<!--yaml\nname: ordered_pairs\n-->\n")},
 		"sets/sheet.lit":          {Data: []byte("<!--yaml\nname: sets\nneeds: [objects]\n-->\n")},
-		"relations/sheet.lit":     {Data: []byte("<!--yaml\nname: relations\nneeds: [sets, ordered_pairs, objects]\n-->\n")},
+		"relations/sheet.lit":     {Data: []byte("<!--yaml\nname: relations\nneeds: [ordered_pairs, objects]\n-->\n")},
 	}
 	ss, err := ParseSheetSet(sheets)
 	if err != nil {
@@ -68,6 +68,26 @@ func TestCheckPrerequisites(t *testing.T) {
 	const want = `relations/sheet.lit: missing prerequisite "ordered_pairs"
 relations/sheet.lit: missing prerequisite "objects"
 sets/sheet.lit: missing prerequisite "objects"`
+	if err := ss.CheckPrerequisites(); err == nil || err.Error() != want {
+		t.Fatalf("CheckPrerequisites() = %v, want %s", err, want)
+	}
+}
+
+func TestRedundantPrerequisites(t *testing.T) {
+	// The shorter path functions -> pairs -> objects uses a redundant
+	// edge itself. Every explanation must survive all the removals.
+	ss := &SheetSet{Sheets: map[string]*Sheet{
+		"objects":   {},
+		"sets":      {Config: SheetConfig{Needs: []string{"objects"}}},
+		"pairs":     {Config: SheetConfig{Needs: []string{"objects"}}},
+		"relations": {Config: SheetConfig{Needs: []string{"sets", "pairs"}}},
+		"functions": {Config: SheetConfig{Needs: []string{"objects", "relations", "pairs"}}},
+		"numbers":   {Config: SheetConfig{Needs: []string{"objects"}}},
+		"tables":    {Config: SheetConfig{Needs: []string{"relations", "numbers", "objects"}}},
+	}}
+	const want = `functions/sheet.lit: redundant prerequisite "objects" (functions -> relations -> sets -> objects)
+functions/sheet.lit: redundant prerequisite "pairs" (functions -> relations -> pairs)
+tables/sheet.lit: redundant prerequisite "objects" (tables -> numbers -> objects)`
 	if err := ss.CheckPrerequisites(); err == nil || err.Error() != want {
 		t.Fatalf("CheckPrerequisites() = %v, want %s", err, want)
 	}
