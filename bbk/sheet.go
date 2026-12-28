@@ -232,14 +232,25 @@ type SheetSet struct {
 	Sheets map[string]*Sheet
 }
 
-// CheckPrerequisites reports missing prerequisites and circular dependency paths.
+// CheckPrerequisites reports missing, duplicate, and circular prerequisites.
 func (ss *SheetSet) CheckPrerequisites() error {
 	var problems []error
 	names := slices.Sorted(maps.Keys(ss.Sheets))
+
+	// Visit each dependency once, preserving the order in the sheet's needs list.
+	uniqueNeeds := make(map[string][]string)
 	for _, name := range names {
+		counts := make(map[string]int)
 		for _, need := range ss.Sheets[name].Config.Needs {
-			if _, ok := ss.Sheets[need]; !ok {
-				problems = append(problems, fmt.Errorf("%s/sheet.lit: missing prerequisite %q", name, need))
+			counts[need]++
+			switch counts[need] {
+			case 1:
+				uniqueNeeds[name] = append(uniqueNeeds[name], need)
+				if _, ok := ss.Sheets[need]; !ok {
+					problems = append(problems, fmt.Errorf("%s/sheet.lit: missing prerequisite %q", name, need))
+				}
+			case 2:
+				problems = append(problems, fmt.Errorf("%s/sheet.lit: duplicate prerequisite %q", name, need))
 			}
 		}
 	}
@@ -260,7 +271,7 @@ func (ss *SheetSet) CheckPrerequisites() error {
 		}
 		active[name] = len(path)
 		path = append(path, name)
-		for _, need := range ss.Sheets[name].Config.Needs {
+		for _, need := range uniqueNeeds[name] {
 			visit(need)
 		}
 		path = path[:len(path)-1]
