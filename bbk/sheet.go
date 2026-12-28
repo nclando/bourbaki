@@ -88,7 +88,7 @@ func MacrosOrEmpty(sheet *Sheet) string {
 }
 
 type SheetConfig struct {
-	Name      string   `yaml:"name",omitempty`
+	Name      string   `yaml:"name"`
 	Needs     []string `yaml:"needs,omitempty"`
 	Refs      []string `yaml:"refs,omitempty"`
 	Wikipedia string   `yaml:"wikipedia,omitempty"`
