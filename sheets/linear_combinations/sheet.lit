@@ -78,8 +78,11 @@ needs:
       ‖ u = a_1v_1 + a_2v_2 + ⋯ + a_nv_n. ⦉
     ⦉⦉
 
-  ‖ We often number (see \sheetref{lists}{Lists}) a set of finite
-    vectors. ⦉
+  ‖ We often number (see␣
+    <a href='/sheets/lists.html'>
+      ‖ Lists ⦉
+    </a>
+    ) a set of finite vectors. ⦉
 
   ‖ In this case, we say “Let $\set{u_1, …, u_n}$ be a
     (finite) set of vectors.” ⦉

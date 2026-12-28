@@ -39,8 +39,11 @@ needs:
 ⦉
 
 ¶ ⦊
-  ‖ Express $\proj_{W(a, U)}(x)$ as $UU^⊤x + (I - UU^⊤)a$ (see
-    \sheetref{projections_on_affine_sets}{Projections on Affine Sets}). ⦉
+  ‖ Express $\proj_{W(a, U)}(x)$ as $UU^⊤x + (I - UU^⊤)a$ (see␣
+    <a href='/sheets/projections_on_affine_sets.html'>
+      ‖ Projections on Affine Sets ⦉
+    </a>
+    ). ⦉
 
   ‖ We want to find $a ∈ 𝗥^n$ and $U ∈ 𝗥^{n × k}$ to
     minimize

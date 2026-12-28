@@ -50,8 +50,11 @@ refs:
     numbers of correct predictions. ⦉
 
   ‖ The off-diagonal entries give the numbers of incorrect
-    predictions for the two types of errors (see
-    \sheetref{classifier_errors}{Classifier Errors}). ⦉
+    predictions for the two types of errors (see␣
+    <a href='/sheets/classifier_errors.html'>
+      ‖ Classifier Errors ⦉
+    </a>
+    ). ⦉
 ⦉
 
 ¶ ⦊
