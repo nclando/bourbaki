@@ -94,6 +94,14 @@ type SheetConfig struct {
 	Wikipedia string   `yaml:"wikipedia,omitempty"`
 }
 
+// ValidateSheetName rejects missing and whitespace-only sheet names.
+func ValidateSheetName(name string) error {
+	if strings.TrimSpace(name) == "" {
+		return errors.New("sheet name must not be empty")
+	}
+	return nil
+}
+
 type Sheet struct {
 	Config SheetConfig
 	// this lit node has its yaml sripped
@@ -105,17 +113,23 @@ type SheetDir struct {
 	MacrosTexFile string
 }
 
-func ParseSheetDir(dir fs.FS) (*SheetDir, error) {
-	var sd SheetDir
-	sf, err := dir.Open("sheet.lit")
+func parseSheetFile(dir fs.FS, filename string) (*Sheet, error) {
+	sf, err := dir.Open(filename)
 	if err != nil {
 		return nil, err
 	}
 	s, err := ParseSheet(sf)
+	closeErr := sf.Close()
 	if err != nil {
-		return nil, err
+		return nil, fmt.Errorf("%s: %w", filename, err)
 	}
-	if err := sf.Close(); err != nil {
+	return s, closeErr
+}
+
+func ParseSheetDir(dir fs.FS) (*SheetDir, error) {
+	var sd SheetDir
+	s, err := parseSheetFile(dir, "sheet.lit")
+	if err != nil {
 		return nil, err
 	}
 	sd.Sheet = s
@@ -136,6 +150,9 @@ func ParseSheetDir(dir fs.FS) (*SheetDir, error) {
 }
 
 func WriteSheet(w io.Writer, s *Sheet) error {
+	if err := ValidateSheetName(s.Config.Name); err != nil {
+		return err
+	}
 	header, err := yaml.Marshal(s.Config)
 	if err != nil {
 		return err
@@ -154,6 +171,11 @@ func WriteSheet(w io.Writer, s *Sheet) error {
 }
 
 func OverwriteSheetDir(dir string, sd *SheetDir) error {
+	// Check before creating the directory or truncating any files.
+	if err := ValidateSheetName(sd.Sheet.Config.Name); err != nil {
+		return err
+	}
+
 	// ensure the dir exists
 	if _, err := os.Stat(dir); errors.Is(err, os.ErrNotExist) {
 		err := os.Mkdir(dir, os.ModePerm)
@@ -216,10 +238,13 @@ func ParseSheet(r io.Reader) (*Sheet, error) {
 		LitNode: n,
 	}
 
-	if n.FirstChild.Type != lit.YAMLNode {
+	if n.FirstChild == nil || n.FirstChild.Type != lit.YAMLNode {
 		return nil, fmt.Errorf("first node should be yaml")
 	}
 	if err := yaml.Unmarshal([]byte(n.FirstChild.Data), &s.Config); err != nil {
+		return nil, err
+	}
+	if err := ValidateSheetName(s.Config.Name); err != nil {
 		return nil, err
 	}
 
@@ -442,7 +467,7 @@ func ParseSheets(dir fs.FS) (*SheetsDir, error) {
 		}
 		sd, err := ParseSheetDir(sdfs)
 		if err != nil {
-			return nil, err
+			return nil, fmt.Errorf("%s: %w", e.Name(), err)
 		}
 		if sd.Sheet.Config.Name != e.Name() {
 			return nil, fmt.Errorf("sheet name: %q doesn't match dir name: %q", sd.Sheet.Config.Name, e.Name())
@@ -472,15 +497,8 @@ func ParseSheetSet(dir fs.FS) (*SheetSet, error) {
 			continue
 		}
 
-		sf, err := dir.Open(path.Join(e.Name(), "sheet.lit"))
+		s, err := parseSheetFile(dir, path.Join(e.Name(), "sheet.lit"))
 		if err != nil {
-			return nil, err
-		}
-		s, err := ParseSheet(sf)
-		if err != nil {
-			return nil, err
-		}
-		if err := sf.Close(); err != nil {
 			return nil, err
 		}
 		if s.Config.Name != e.Name() {

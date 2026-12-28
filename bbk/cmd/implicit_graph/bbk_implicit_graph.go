@@ -41,8 +41,8 @@ func main() {
 		}
 
 		p, err := bbk.ParseSheet(litfile)
-		if p.Config.Name == "" {
-			log.Fatalf("no name for file %v", f)
+		if err != nil {
+			log.Fatalf("%s: %v", litfile.Name(), err)
 		}
 		for _, n := range p.Config.Needs {
 			entries = append(entries,
