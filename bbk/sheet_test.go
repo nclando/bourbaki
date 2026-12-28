@@ -30,6 +30,33 @@ sets/sheet.lit: missing prerequisite "objects"`
 	}
 }
 
+func TestDuplicatePrerequisites(t *testing.T) {
+	ss := &SheetSet{Sheets: map[string]*Sheet{
+		"objects":   {},
+		"sets":      {Config: SheetConfig{Needs: []string{"objects", "objects"}}},
+		"relations": {Config: SheetConfig{Needs: []string{"objects", "sets", "objects", "objects", "sets"}}},
+	}}
+	const want = `relations/sheet.lit: duplicate prerequisite "objects"
+relations/sheet.lit: duplicate prerequisite "sets"
+sets/sheet.lit: duplicate prerequisite "objects"`
+	if err := ss.CheckPrerequisites(); err == nil || err.Error() != want {
+		t.Fatalf("CheckPrerequisites() = %v, want %s", err, want)
+	}
+}
+
+func TestDuplicateMissingAndCircularPrerequisites(t *testing.T) {
+	ss := &SheetSet{Sheets: map[string]*Sheet{
+		"a": {Config: SheetConfig{Needs: []string{"missing", "missing", "a", "a"}}},
+	}}
+	const want = `a/sheet.lit: missing prerequisite "missing"
+a/sheet.lit: duplicate prerequisite "missing"
+a/sheet.lit: duplicate prerequisite "a"
+circular prerequisite: a -> a`
+	if err := ss.CheckPrerequisites(); err == nil || err.Error() != want {
+		t.Fatalf("CheckPrerequisites() = %v, want %s", err, want)
+	}
+}
+
 func TestCircularPrerequisites(t *testing.T) {
 	ss := &SheetSet{Sheets: map[string]*Sheet{
 		"area_measure":      {Config: SheetConfig{Needs: []string{"length_measure"}}},
