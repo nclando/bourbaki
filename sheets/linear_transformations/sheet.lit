@@ -8,7 +8,6 @@ needs:
     - real_polynomial_derivatives
     - derivatives_of_sums
     - derivatives_of_scalar_multiples
-    - real_polynomial_derivatives
     - real_integral_additivity
     - real_integral_homogeneity
 refs:
