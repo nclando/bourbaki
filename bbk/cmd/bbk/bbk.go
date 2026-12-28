@@ -437,7 +437,7 @@ func compileScreenMain(s *state) {
 					filepath.Join(toDir, fi.Name()),
 				)
 				if err != nil {
-					log.Printf("error transferring %s/%s: %v", p, fi.Name(), err)
+					log.Printf("error transferring %s/%s: %v", name, fi.Name(), err)
 				}
 			}
 		}
@@ -993,12 +993,12 @@ func sheetWriteFile(ss *bbk.SheetSet, sheet *bbk.Sheet) {
 	for _, n := range needs {
 		need := ss.Sheets[n]
 		if mstring := bbk.MacrosOrEmpty(need); mstring != "" {
-			fmt.Fprintf(os.Stdout, "% macros from %q\n", need.Config.Name)
+			fmt.Fprintf(os.Stdout, "%% macros from %q\n", need.Config.Name)
 			fmt.Fprintln(os.Stdout, mstring)
 		}
 	}
 	if mstring := bbk.MacrosOrEmpty(sheet); mstring != "" {
-		fmt.Fprintf(os.Stdout, "% macros from %q\n", sheet.Config.Name)
+		fmt.Fprintf(os.Stdout, "%% macros from %q\n", sheet.Config.Name)
 		fmt.Fprintln(os.Stdout, mstring)
 	}
 	fmt.Fprintln(os.Stdout, "\\sstart")
@@ -1190,7 +1190,7 @@ func mustGetAllSheetsOrder(filename string) []string {
 	// get the order
 	f, err := os.Open(filename)
 	if err != nil {
-		log.Fatal("os.Open: %v", err)
+		log.Fatalf("os.Open: %v", err)
 	}
 	defer f.Close()
 
