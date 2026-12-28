@@ -211,7 +211,7 @@ func serveMain(s *state) {
 
 	var auditLogger audit.Logger
 	if *localAudit {
-		auditLogger = &audit.LocalLogger{log.Default()}
+		auditLogger = &audit.LocalLogger{Logger: log.Default()}
 	} else {
 		auditLogger = audit.NewClient(*auditURL)
 	}
@@ -489,7 +489,7 @@ func compileScreenMain(s *state) {
 		}
 	}
 	w := gzip.NewWriter(f)
-	if err := json.NewEncoder(w).Encode(&bbk.SearchData{rs, gitCommit[:9]}); err != nil {
+	if err := json.NewEncoder(w).Encode(&bbk.SearchData{Results: rs, Version: gitCommit[:9]}); err != nil {
 		log.Fatalf("json encoding results: %v", err)
 	}
 	if err := w.Close(); err != nil {
