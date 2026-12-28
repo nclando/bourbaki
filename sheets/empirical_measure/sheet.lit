@@ -1,7 +1,6 @@
 <!--yaml
 name: empirical_measure
 needs:
-    - cardinality
     - empirical_distribution_of_a_dataset
     - probability_measures
 -->

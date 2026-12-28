@@ -1,7 +1,6 @@
 <!--yaml
 name: real_convex_sets_and_halfspaces
 needs:
-    - real_halfspaces
     - real_convex_sets
     - real_polyhedra
 refs:

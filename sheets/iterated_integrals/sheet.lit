@@ -1,8 +1,6 @@
 <!--yaml
 name: iterated_integrals
 needs:
-    - real_integrals
-    - extended_real_numbers
     - iterated_rectangular_integrals
     - negligible_sets
 -->

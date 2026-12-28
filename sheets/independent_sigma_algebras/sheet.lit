@@ -1,7 +1,6 @@
 <!--yaml
 name: independent_sigma_algebras
 needs:
-    - sigma_algebras
     - independent_events
     - probability_measures
 -->

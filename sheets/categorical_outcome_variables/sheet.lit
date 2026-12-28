@@ -2,8 +2,6 @@
 name: categorical_outcome_variables
 needs:
     - outcome_variables
-    - natural_numbers
-    - set_numbers
 wikipedia: https://en.wikipedia.org/wiki/Categorical_variable
 -->
 

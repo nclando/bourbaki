@@ -3,7 +3,6 @@ name: common_growth_classes
 needs:
     - function_growth_classes
     - logarithm
-    - exponential_function
     - polynomials
 -->
 

@@ -1,8 +1,6 @@
 <!--yaml
 name: lattices
 needs:
-    - set_powers
-    - orders
     - least_upper_bounds
     - greatest_lower_bounds
 wikipedia: https://en.wikipedia.org/wiki/Lattice_(order)

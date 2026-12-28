@@ -1,7 +1,6 @@
 <!--yaml
 name: vertex_separators
 needs:
-    - set_differences
     - chordal_graphs
 -->
 

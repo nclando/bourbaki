@@ -1,7 +1,6 @@
 <!--yaml
 name: real_convex_optimization_problems
 needs:
-    - real_convex_sets
     - real_convex_functions
 refs:
     - rockafeller/section_28

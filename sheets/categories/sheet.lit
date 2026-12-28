@@ -1,7 +1,6 @@
 <!--yaml
 name: categories
 needs:
-    - functions
     - group_homomorphisms
 -->
 

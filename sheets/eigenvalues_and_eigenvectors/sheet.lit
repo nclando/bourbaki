@@ -1,8 +1,6 @@
 <!--yaml
 name: eigenvalues_and_eigenvectors
 needs:
-    - real_matrices
-    - real_vectors
     - norms
     - matrix_determinants
     - monic_polynomials

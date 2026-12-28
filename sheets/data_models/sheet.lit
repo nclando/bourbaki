@@ -2,7 +2,6 @@
 name: data_models
 needs:
     - maximum_likelihood_densities
-    - maximum_likelihood_distributions
 refs:
     - sanjay_lall∕introduction_to_machine_learning∕?
 -->

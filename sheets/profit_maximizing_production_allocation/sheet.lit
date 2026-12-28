@@ -2,7 +2,6 @@
 name: profit_maximizing_production_allocation
 needs:
     - optimization_problems
-    - n-dimensional_space
 refs:
     - david_luenberger/optimization_by_vector_space_methods/1.2
 -->

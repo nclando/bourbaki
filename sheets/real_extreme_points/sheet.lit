@@ -2,7 +2,6 @@
 name: real_extreme_points
 needs:
     - real_convex_sets
-    - n-dimensional_line_segments
 refs:
     - barvinok/p51
 wikipedia: https://en.wikipedia.org/wiki/Extreme_point

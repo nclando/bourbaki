@@ -2,9 +2,7 @@
 name: convex_multivariate_functions
 needs:
     - real_convex_functions
-    - n-dimensional_space
     - real_function_epigraphs
-    - extended_real_numbers
     - affine_transformations_of_real_convex_sets
     - function_restrictions_and_extensions
 refs:

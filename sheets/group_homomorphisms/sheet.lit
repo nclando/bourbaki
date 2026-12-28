@@ -3,7 +3,6 @@ name: group_homomorphisms
 needs:
     - monoid_homomorphisms
     - families
-    - function_composites
 -->
 
 § Why ⦉

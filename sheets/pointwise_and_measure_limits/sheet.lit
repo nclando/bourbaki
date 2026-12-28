@@ -1,9 +1,6 @@
 <!--yaml
 name: pointwise_and_measure_limits
 needs:
-    - real_limits
-    - absolute_value
-    - operations
     - convergence_in_measure
 -->
 

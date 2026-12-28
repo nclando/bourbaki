@@ -2,7 +2,6 @@
 name: monoid_subset_products
 needs:
     - monoid_products
-    - set_inclusion
 -->
 
 <!-- lang2002algebra p.6 -->

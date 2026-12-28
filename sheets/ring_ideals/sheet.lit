@@ -1,7 +1,6 @@
 <!--yaml
 name: ring_ideals
 needs:
-    - rings
     - subgroups
 -->
 

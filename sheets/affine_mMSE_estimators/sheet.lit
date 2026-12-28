@@ -3,7 +3,6 @@ name: affine_mMSE_estimators
 needs:
     - norms
     - matrix_trace
-    - matrix_transpose
     - covariance
     - real_matrix_inverses
     - estimators

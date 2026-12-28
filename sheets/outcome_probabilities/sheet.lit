@@ -3,7 +3,6 @@ name: outcome_probabilities
 needs:
     - real_summation
     - uncertain_outcomes
-    - set_numbers
     - real_functions
 -->
 

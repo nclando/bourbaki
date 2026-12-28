@@ -1,7 +1,6 @@
 <!--yaml
 name: typed_graphs
 needs:
-    - function_composites
     - directed_graphs
     - lists
 refs:

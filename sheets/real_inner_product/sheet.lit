@@ -1,7 +1,6 @@
 <!--yaml
 name: real_inner_product
 needs:
-    - n-dimensional_space
     - real_norm
     - space_inner_product
 -->

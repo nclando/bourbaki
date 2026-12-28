@@ -1,7 +1,6 @@
 <!--yaml
 name: matrix_trace
 needs:
-    - real_matrices
     - real_matrix-matrix_products
     - matrix_transpose
 -->

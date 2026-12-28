@@ -1,7 +1,6 @@
 <!--yaml
 name: complex_discs
 needs:
-    - complex_plane
     - complex_distance
 -->
 

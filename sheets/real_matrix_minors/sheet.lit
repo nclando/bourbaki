@@ -1,7 +1,6 @@
 <!--yaml
 name: real_matrix_minors
 needs:
-    - real_matrices
     - real_submatrices
     - real_matrix_determinants
 wikipedia: https://en.wikipedia.org/wiki/Minor_(linear_algebra)

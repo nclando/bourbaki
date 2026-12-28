@@ -1,7 +1,6 @@
 <!--yaml
 name: group_generators
 needs:
-    - groups
     - cyclic_groups
     - subgroups
 -->

@@ -4,7 +4,6 @@ needs:
     - matrix-vector_products
     - linear_transformations
     - vector_space_dimensions
-    - vector_space_bases
 -->
 
 § Why ⦉

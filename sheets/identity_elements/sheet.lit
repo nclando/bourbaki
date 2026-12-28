@@ -1,7 +1,6 @@
 <!--yaml
 name: identity_elements
 needs:
-    - operations
     - element_functions
 -->
 

@@ -1,7 +1,6 @@
 <!--yaml
 name: finite_automata
 needs:
-    - alphabets
     - formal_languages
 refs:
     - sipser

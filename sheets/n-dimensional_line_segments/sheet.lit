@@ -1,7 +1,6 @@
 <!--yaml
 name: n-dimensional_line_segments
 needs:
-    - intervals
     - n-dimensional_lines
 -->
 

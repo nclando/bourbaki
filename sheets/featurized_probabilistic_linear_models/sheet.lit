@@ -2,7 +2,6 @@
 name: featurized_probabilistic_linear_models
 needs:
     - normal_linear_model_regressors
-    - feature_maps
 -->
 
 § Why ⦉

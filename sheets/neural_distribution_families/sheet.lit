@@ -1,7 +1,6 @@
 <!--yaml
 name: neural_distribution_families
 needs:
-    - parameterized_distributions
     - latent_generation_pairs
     - neural_networks
 -->

@@ -1,7 +1,6 @@
 <!--yaml
 name: convex_set_dimensions
 needs:
-    - real_affine_hulls
     - real_convex_sets
 -->
 

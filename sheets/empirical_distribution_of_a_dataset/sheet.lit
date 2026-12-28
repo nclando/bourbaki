@@ -2,7 +2,6 @@
 name: empirical_distribution_of_a_dataset
 needs:
     - outcome_probabilities
-    - set_numbers
 -->
 
 § Why ⦉

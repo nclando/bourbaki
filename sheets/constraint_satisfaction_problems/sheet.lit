@@ -2,7 +2,6 @@
 name: constraint_satisfaction_problems
 needs:
     - lists
-    - finite_sets
     - function_restrictions_and_extensions
 -->
 

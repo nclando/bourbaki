@@ -3,7 +3,6 @@ name: complex_matrices
 needs:
     - complex_arithmetic
     - matrices
-    - real_matrices
 -->
 
 § Definition ⦉

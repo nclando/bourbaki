@@ -1,7 +1,6 @@
 <!--yaml
 name: inverse_elements
 needs:
-    - element_functions
     - function_inverses
     - identity_elements
 -->

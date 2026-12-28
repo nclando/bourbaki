@@ -1,10 +1,7 @@
 <!--yaml
 name: integrable_function_spaces
 needs:
-    - real_integrals
-    - absolute_value
     - integrable_function_space
-    - complex_numbers
 -->
 
 § Why ⦉

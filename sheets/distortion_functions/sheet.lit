@@ -2,7 +2,6 @@
 name: distortion_functions
 needs:
     - quantizations
-    - random_variables
     - real-valued_random_variable_expectation
     - differential_relative_entropy
 refs:

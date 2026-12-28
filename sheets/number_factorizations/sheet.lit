@@ -3,7 +3,6 @@ name: number_factorizations
 needs:
     - lists
     - prime_numbers
-    - natural_numbers
 wikipedia: https://en.wikipedia.org/wiki/Factorization
 -->
 

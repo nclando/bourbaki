@@ -1,7 +1,6 @@
 <!--yaml
 name: real_continuity
 needs:
-    - real_numbers
     - absolute_value
 -->
 

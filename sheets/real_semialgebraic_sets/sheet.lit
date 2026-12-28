@@ -1,7 +1,6 @@
 <!--yaml
 name: real_semialgebraic_sets
 needs:
-    - real_numbers
     - real_algebraic_sets
 -->
 

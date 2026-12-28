@@ -1,7 +1,6 @@
 <!--yaml
 name: real_similarity_transformations
 needs:
-    - real_vectors
     - real_matrices
 -->
 

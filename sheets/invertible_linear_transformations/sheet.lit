@@ -1,8 +1,6 @@
 <!--yaml
 name: invertible_linear_transformations
 needs:
-    - linear_transformations
-    - function_inverses
     - linear_transformation_products
 -->
 

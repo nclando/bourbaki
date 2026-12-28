@@ -1,10 +1,7 @@
 <!--yaml
 name: matrix_similarity
 needs:
-    - real_matrix_inverses
     - permutation_matrices
-    - real_matrices
-    - equivalence_relations
 -->
 
 § Definition ⦉

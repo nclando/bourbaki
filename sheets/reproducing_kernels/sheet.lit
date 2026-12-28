@@ -1,8 +1,6 @@
 <!--yaml
 name: reproducing_kernels
 needs:
-    - complete_real_inner_product_spaces
-    - probability_measures
     - multivariate_normals
     - covariance
     - inner_product_linear_functional_representations

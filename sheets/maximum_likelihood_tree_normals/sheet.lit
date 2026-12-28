@@ -2,7 +2,6 @@
 name: maximum_likelihood_tree_normals
 needs:
     - maximum_likelihood_multivariate_normals
-    - matrix_trace
     - tree_approximators_of_a_normal
 -->
 

@@ -2,7 +2,6 @@
 name: real_egoprox_sequences
 needs:
     - real_limits
-    - absolute_value
 refs:
     - elias_stein∕complex_analysis∕01_preliminaries_to_complex_analysis
 -->

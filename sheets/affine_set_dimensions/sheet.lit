@@ -3,7 +3,6 @@ name: affine_set_dimensions
 needs:
     - real_affine_sets_and_subspaces
     - real_subspace_dimensions
-    - real_affine_hulls
     - affinely_independent_vectors
 refs:
     - rockafeller/1/p4

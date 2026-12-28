@@ -3,7 +3,6 @@ name: maximum_likelihood_distributions
 needs:
     - optimizers
     - outcome_probabilities
-    - lists
 -->
 
 § Why ⦉

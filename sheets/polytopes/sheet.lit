@@ -2,8 +2,6 @@
 name: polytopes
 needs:
     - real_convex_hulls
-    - affinely_independent_vectors
-    - vectors
 -->
 
 § Definition ⦉

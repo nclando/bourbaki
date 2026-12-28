@@ -1,7 +1,6 @@
 <!--yaml
 name: permutations
 needs:
-    - set_numbers
     - groups
     - factorials
 refs:

@@ -1,7 +1,6 @@
 <!--yaml
 name: singular_measures
 needs:
-    - measures
     - variation_measure
 -->
 

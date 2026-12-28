@@ -2,7 +2,6 @@
 name: standard_deviation
 needs:
     - covariance
-    - real_square_roots
 -->
 
 § Definition ⦉

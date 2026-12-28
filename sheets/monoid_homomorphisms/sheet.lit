@@ -2,9 +2,7 @@
 name: monoid_homomorphisms
 needs:
     - groups
-    - rings
     - fields
-    - monoids
     - monoid_products
 -->
 

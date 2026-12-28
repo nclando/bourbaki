@@ -1,7 +1,6 @@
 <!--yaml
 name: nondeterministic_finite_automata
 needs:
-    - finite_automata
     - regular_languages
 -->
 

@@ -1,8 +1,6 @@
 <!--yaml
 name: vectors_as_matrices
 needs:
-    - real_vectors
-    - real_norm
     - real_inner_product
     - real_matrices
 -->

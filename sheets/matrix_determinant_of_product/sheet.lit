@@ -3,7 +3,6 @@ name: matrix_determinant_of_product
 needs:
     - real_matrix_determinants
     - real_matrix-matrix_products
-    - real_matrices
 -->
 
 § Result ⦉

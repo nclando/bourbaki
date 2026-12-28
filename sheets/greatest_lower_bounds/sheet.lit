@@ -2,7 +2,6 @@
 name: greatest_lower_bounds
 needs:
     - real_order
-    - orders
 refs:
     - paul_halmos/naive_set_theory/section_14
 -->

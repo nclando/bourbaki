@@ -3,7 +3,6 @@ name: real_matrices
 needs:
     - real_linear_equations
     - real_vectors
-    - arrays
 -->
 
 § Why ⦉

@@ -1,7 +1,6 @@
 <!--yaml
 name: multisets
 needs:
-    - ordered_pairs
     - number_factorizations
     - natural_summation
 wikipedia: https://en.wikipedia.org/wiki/Multiset
