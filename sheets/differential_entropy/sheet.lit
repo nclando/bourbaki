@@ -7,9 +7,11 @@ needs:
 
 § Why ⦉
 ¶ ⦊
-  ‖ We want to extend our notion of entropy (see
-    \sheetref{discrete_entropy}{Discrete Entropy}) to real-valued
-    (continuous) random variables. ⦉
+  ‖ We want to extend our notion of entropy (see␣
+    <a href='/sheets/discrete_entropy.html'>
+      ‖ Discrete Entropy ⦉
+    </a>
+    ) to real-valued (continuous) random variables. ⦉
 ⦉
 
 § Definition ⦉

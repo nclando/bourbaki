@@ -48,8 +48,11 @@ refs:
     more elements than just those which are elements of a member
     of the the given set of sets. ⦉
 
-  ‖ No matter: apply the axiom of specification (see
-    \sheetref{set_specification}{Set Specification}) to form the set
+  ‖ No matter: apply the axiom of specification (see␣
+    <a href='/sheets/set_specification.html'>
+      ‖ Set Specification ⦉
+    </a>
+    ) to form the set
     which contains only those elements which are appear in at
     least one of any of the sets. ⦉
 

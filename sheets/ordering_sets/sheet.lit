@@ -101,8 +101,11 @@ refs:
 ¶ ⦊
   ‖ There is a certain peculiarity in all these considerations. ⦉
 
-  ‖ Every time we write down a set, we write the names (see
-    \sheetref{names}{Names}) of the elements in some order. ⦉
+  ‖ Every time we write down a set, we write the names (see␣
+    <a href='/sheets/names.html'>
+      ‖ Names ⦉
+    </a>
+    ) of the elements in some order. ⦉
 
   ‖ Indeed, whenever we speak of objects, we must say their
     names in some order. ⦉
