@@ -26,67 +26,99 @@ needs:
 § Result ⦉
 <statement type='proposition'>
   ¶ ⦊
-    ‖ Let $g: 𝗥^n → [0, 1]$ be a density. ⦉
+    ‖ Let $g$ be a density on $𝗥^n$. ⦉
+
+    ‖ Suppose $g$ and its one- and two-dimensional marginals
+      have finite differential entropies. ⦉
 
     ‖ A tree $T$ on $\set{1, …, n}$ is an optimal approximator
       tree if and only if it is a maximal spanning tree of the
-      differential mutual information graph of $q$. ⦉
+      differential mutual information graph of $g$. ⦉
   ⦉
 
   <proof>
     ¶ ⦊
-      ‖ First, denote the optimal approximator of $g$ for tree
-        $T$ by $f^*_T$. Recall
+      ‖ We first fix a tree and find the best density for that
+        tree. Then we compare the minima over all trees. ⦉
+    ⦉
+
+    ¶ ⦊
+      ‖ Root $T$ at vertex $1$ and denote the parent of vertex
+        $i ≠ 1$ by $\pa(i)$. ⦉
+
+      ‖ Recall that for this tree an optimal approximator of $g$ is
         ◇ ⦊
-          ‖ f^*_T = f_1 ∏_{i ≠ 1} f_{i | \pa{i}} ⦉
+          ‖ f^*_T(x) = g_1(x_1) ∏_{i = 2}^n
+            g_{i | \pa(i)}(x_i, x_{\pa(i)}). ⦉
         ⦉⦉
     ⦉
 
     ¶ ⦊
-      ‖ Second, recall $d(g, f) = H(g, f) - H(g)$. ⦉
-
-      ‖ Since $H(g)$ does not depend on $f$, $f$ is a minimizer
-        of $d(g, f)$ if and only if it is a minimizer of $H(g,
-        f)$. ⦉
+      ‖ Since $d(g, f^*_T) = h(g, f^*_T) - h(g)$, it suffices
+        to minimize the differential cross entropy $h(g, f^*_T)$
+        over trees $T$. ⦉
     ⦉
 
     ¶ ⦊
-      ‖ Third, express the cross entropy of $f^*_T$ relative to
-        $g$ as
+      ‖ Taking the logarithm of the product gives one term for
+        each vertex. ⦉
+
+      ‖ For $i ≠ 1$, let $j = \pa(i)$. ⦉
+
+      ‖ Write $I_{ij}$ for the differential mutual information
+        between components $i$ and $j$, the weight of their edge. ⦉
+
+      ‖ Since $g_{ij} = g_{i | j} g_j$, we have almost everywhere
+        under the density $g_{ij}$
+        ◇ ⦊
+          ‖ \log g_{i | j} = \log g_i
+            + \log \frac{g_{ij}}{g_i g_j}. ⦉
+        ⦉⦉
+    ⦉
+
+    ¶ ⦊
+      ‖ The factor $g_{i | j}$ depends only on $x_i$ and $x_j$.
+        Integrating out the other coordinates gives the contribution
+        of vertex $i$ to the cross entropy:
         ◇ ⦊
           ‖ \begin{aligned} ⦉
 
-          ‖ H(q, p^*_T) ＆= h(q_1) - ∑_{j ≠ i} ( \int_{𝗥^d} g(x)
-            \log g_{i | \pa_i}(x_i, x_{\pa_i}) dx ) ᜶ ⦉
+          ‖ ＆ -∫_{𝗥^n} g(x) \log g_{i | j}(x_i, x_j) \,dx ᜶ ⦉
 
-          ‖ ＆= H(q_1) - ∑_{i ≠ 1} ∑_{a ∈ A} q(a) (\log
-            q_{i,\pa_i}(a_i, a_{\pa_i}) - \log q_{\pa{i}}(a_{\pa_i}))
-            ᜶ ⦉
+          ‖ ＆ \quad = -∫_{𝗥^2} g_{ij} \log g_{i | j} ᜶ ⦉
 
-          ‖ ＆= H(q_1) - ∑_{i ≠ 1} ∑_{a ∈ A} q(a)
-            \parens*{\begin{aligned}
-              ＆ \log q_{i,\pa_i}(a_i, a_{\pa_i}) - \log q_{\pa_i}(a_{\pa_i}) ᜶
-              ＆ {}- \log q_i(a_i) + \log q_{i}(a_i)
-            \end{aligned}} ᜶ ⦉
+          ‖ ＆ \quad = -∫_{𝗥^2} g_{ij} \log g_i
+            - ∫_{𝗥^2} g_{ij} \log \frac{g_{ij}}{g_i g_j} ᜶ ⦉
 
-          ‖ ＆= ∑_{i = 1}^{n} H(q_i) - ∑_{i ≠ 1} I(q_i,
-            q_{\pa_i}) ᜶ ⦉
-
-          ‖ ＆= ∑_{i = 1}^{n} H(q_i) - ∑_{\set{i,j} ∈ T} I(q_i,
-            q_{j}) ᜶ ⦉
+          ‖ ＆ \quad = h(g_i) - I_{ij}. ⦉
 
           ‖ \end{aligned} ⦉
-        ⦉
-        where $\pa_i$ denotes the parent of vertex $i$ in $T$
-        ($i = 2, …, n$). ⦉
+        ⦉⦉
 
-      ‖ $H(g_i)$ does not depend on the choice of tree. ⦉
+      ‖ In the last step we integrated $g_{ij}$ over $x_j$ to
+        obtain $g_i$ in the first integral and used the definition
+        of $I_{ij}$ in the second. ⦉
+    ⦉
 
-      ‖ Choosing a tree to minimize the second term in the
-        final expression above is equivalent to choosing a maximal
-        spanning tree from the weighted graph with differential
-        mutual information edge weights; namely, the mutual
-        information graph of $g$. ⦉
+    ¶ ⦊
+      ‖ The root contributes $h(g_1)$ and each edge occurs
+        once, so
+        ◇ ⦊
+          ‖ \begin{aligned} ⦉
+
+          ‖ h(g, f^*_T) ＆= -∫_{𝗥^n} g(x) \log f^*_T(x) \,dx ᜶ ⦉
+
+          ‖ ＆= h(g_1) + ∑_{i = 2}^n (h(g_i) - I_{i,\pa(i)}) ᜶ ⦉
+
+          ‖ ＆= ∑_{i = 1}^n h(g_i) - ∑_{\set{i,j} ∈ T} I_{ij}. ⦉
+
+          ‖ \end{aligned} ⦉
+        ⦉⦉
+
+      ‖ The first sum is independent of $T$. ⦉
+
+      ‖ Thus minimizing the cross entropy is equivalent to
+        maximizing the total edge weight of $T$. ⦉
     ⦉
   </proof>
 </statement>
