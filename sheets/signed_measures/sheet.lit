@@ -88,30 +88,18 @@ wikipedia: https://en.wikipedia.org/wiki/Signed_measure
 
   ‖ Let $μ: 𝒜 → \eri$ be a signed measure. ⦉
 
-  ‖ First, suppose $μ(X)$ is finite, ⦉
+  ‖ For each $A ∈ 𝒜$, the sets $A$ and $X - A$ are disjoint
+    and their union is $X$. ⦉
 
-  ‖ Then by ⦉
+  ‖ By countable additivity, $μ(X) = μ(A) + μ(X - A)$. ⦉
 
-  ‖ Proposition~\ref{prop:finitesignedmeasures} ⦉
+  ‖ If $μ(X)$ is finite, both summands must be finite. ⦉
 
-  ‖ $μ$ is finite for each $A ∈ 𝒜$. ⦉
-  ¶ ⦊
-    ‖ Suppose $μ(X) = ∈fty$. ⦉
+  ‖ If $μ(X) = +∞$, neither summand can be $-∞$. ⦉
 
-    ‖ Let $A ∈ 𝒜$. ⦉
+  ‖ Similarly, if $μ(X) = -∞$, neither summand can be $+∞$. ⦉
 
-    ‖ As before, ⦉
-
-    ‖ $μ(X) = μ(A) + μ(X - A)$. ⦉
-
-    ‖ Since $μ(X) = +∞$, then ⦉
-
-    ‖ both of $μ(A)$ and $μ(X-A)$ ⦉
-
-    ‖ must be either finite or $+∈fty$. ⦉
-
-    ‖ Argue similarly for $μ(X) = -∈fty$. ⦉
-  ⦉
+  ‖ Thus $μ$ cannot take both values. ⦉
 </proof>
 
 <!--macros.tex

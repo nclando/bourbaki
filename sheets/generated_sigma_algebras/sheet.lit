@@ -21,7 +21,7 @@ needs:
     algebra. ⦉
 ⦉
 
-<statement id='intersectsigmalgebras' type='proposition'>
+<statement id='intersectsigmaalgebras' type='proposition'>
   ‖ The intersection of a non-empty set of sigma algebras over
     the same set is a sigma algebra. ⦉
 </statement>
