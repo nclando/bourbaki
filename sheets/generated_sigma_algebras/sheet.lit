@@ -21,7 +21,7 @@ needs:
     algebra. ⦉
 ⦉
 
-<statement id='intersectsigmalgebras' type='proposition'>
+<statement id='intersectsigmaalgebras' type='proposition'>
   ‖ The intersection of a non-empty set of sigma algebras over
     the same set is a sigma algebra. ⦉
 </statement>
@@ -61,7 +61,7 @@ needs:
     ‖ Thus, the set of sigma algebras containing $𝒜$ is not
       empty. ⦉
 
-    ‖ Proposition~\ref{intersectsigmalgebras} implies the
+    ‖ Proposition~\ref{intersectsigmaalgebras} implies the
       intersection of all such sigma algebras (containing $𝒜$) is
       a sigma algebra. ⦉
 
