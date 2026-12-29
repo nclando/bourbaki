@@ -88,13 +88,13 @@ wikipedia: https://en.wikipedia.org/wiki/Signed_measure
 
   ‖ Let $μ: 𝒜 → \eri$ be a signed measure. ⦉
 
-  ‖ First, suppose $μ(X)$ is finite, ⦉
+  ‖ First, suppose $μ(X)$ is finite. ⦉
 
-  ‖ Then by ⦉
-
-  ‖ Proposition~\ref{prop:finitesignedmeasures} ⦉
-
-  ‖ $μ$ is finite for each $A ∈ 𝒜$. ⦉
+  ‖ Then $μ(A)$ is finite for each $A ∈ 𝒜$ (see the proposition in␣
+    <a href='/sheets/finite_signed_measures.html'>
+      ‖ Finite Signed Measures ⦉
+    </a>
+    ). ⦉
   ¶ ⦊
     ‖ Suppose $μ(X) = ∈fty$. ⦉
 

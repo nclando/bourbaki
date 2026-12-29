@@ -61,7 +61,7 @@ needs:
     ‖ Thus, the set of sigma algebras containing $𝒜$ is not
       empty. ⦉
 
-    ‖ Proposition~\ref{intersectsigmaalgebras} implies the
+    ‖ Proposition~\ref{intersectsigmalgebras} implies the
       intersection of all such sigma algebras (containing $𝒜$) is
       a sigma algebra. ⦉
 
