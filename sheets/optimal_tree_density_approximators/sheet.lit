@@ -63,9 +63,11 @@ needs:
             q_{i,\pa_i}(a_i, a_{\pa_i}) - \log q_{\pa{i}}(a_{\pa_i}))
             ᜶ ⦉
 
-          ‖ ＆= H(q_1) - ∑_{i ≠ 1} ∑_{a ∈ A} q(a) (\log
-            q_{i,\pa_i}(a_i, a_{\pa_i}) - \log q_{\pa_i}(a_{\pa_i}) -
-            \log q_i(a_i) + \log q_{i}(a_i) ) ᜶ ⦉
+          ‖ ＆= H(q_1) - ∑_{i ≠ 1} ∑_{a ∈ A} q(a)
+            \parens*{\begin{aligned}
+              ＆ \log q_{i,\pa_i}(a_i, a_{\pa_i}) - \log q_{\pa_i}(a_{\pa_i}) ᜶
+              ＆ {}- \log q_i(a_i) + \log q_{i}(a_i)
+            \end{aligned}} ᜶ ⦉
 
           ‖ ＆= ∑_{i = 1}^{n} H(q_i) - ∑_{i ≠ 1} I(q_i,
             q_{\pa_i}) ᜶ ⦉
